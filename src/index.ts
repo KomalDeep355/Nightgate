@@ -10,6 +10,7 @@ import * as fs from 'fs';
 import { syncBuiltinESMExports } from 'module';
 import * as path from 'path';
 import { DEFAULT_TARGET_REPO_PATH, getSafeEnv } from './utils/safeEnv';
+import { cleanupTerminalMutantTestArtifacts } from './utils/terminal-test-cleanup';
 
 function installWindowsDirectorySyncGuard(): void {
   if (process.platform !== 'win32') return;
@@ -62,6 +63,14 @@ function assertTargetTreeClean(targetRepo: string): void {
   }
 }
 
+function getUntrackedTestPaths(targetRepo: string): string[] {
+  return git(targetRepo, [
+    'status', '--porcelain', '-z', '--untracked-files=all', '--', 'tests'
+  ]).split('\0')
+    .filter(entry => entry.startsWith('?? tests/'))
+    .map(entry => entry.slice(3));
+}
+
 function checkoutMain(targetRepo: string): void {
   git(targetRepo, ['rev-parse', '--verify', 'refs/heads/main']);
   git(targetRepo, ['checkout', 'main']);
@@ -94,9 +103,12 @@ export function branchNameForMutant(id: string): string {
 function recoverInterruptedBranch(
   targetRepo: string,
   knownMutantBranches: string[],
-  knownAttackBranches: string[]
+  knownAttackBranches: string[],
+  terminalMutantIds: string[] = []
 ): boolean {
   const currentBranch = git(targetRepo, ['branch', '--show-current']);
+  cleanupTerminalMutantTestArtifacts(targetRepo, terminalMutantIds, getUntrackedTestPaths(targetRepo));
+
   if (
     (currentBranch.startsWith('mutant/') && knownMutantBranches.includes(currentBranch)) ||
     (currentBranch.startsWith('intruder/') && knownAttackBranches.includes(currentBranch))
@@ -112,35 +124,63 @@ function recoverInterruptedBranch(
   return false;
 }
 
+
 export function cleanupRejectedBranch(targetRepo: string, branch: string): void {
   const changedPaths = git(targetRepo, ['diff', '--name-only', '-z', 'main', '--'])
     .split('\0')
     .filter(Boolean);
+
   if (branchExists(targetRepo, branch)) {
-    const branchPaths = git(targetRepo, ['diff', '--name-only', '-z', `main...${branch}`, '--'])
+    const branchPaths = git(targetRepo, [
+      'diff', '--name-only', '-z', `main...${branch}`, '--'
+    ])
       .split('\0')
       .filter(Boolean);
+
     for (const file of branchPaths) {
       if (!changedPaths.includes(file)) changedPaths.push(file);
     }
   }
+
+  // Only restore paths that actually exist in main.
+  // Branch-only committed files disappear when we switch back to main.
+  const mainTrackedPaths = new Set(
+    git(targetRepo, ['ls-tree', '-r', '--name-only', '-z', 'main'])
+      .split('\0')
+      .filter(Boolean)
+  );
+
+  const restorablePaths = changedPaths.filter(file =>
+    mainTrackedPaths.has(file)
+  );
+
   checkoutMain(targetRepo);
-  if (changedPaths.length) {
-    git(targetRepo, ['restore', '--source=main', '--staged', '--worktree', '--', ...changedPaths]);
+
+  if (restorablePaths.length) {
+    git(targetRepo, [
+      'restore',
+      '--source=main',
+      '--staged',
+      '--worktree',
+      '--',
+      ...restorablePaths
+    ]);
   }
+
   if (branch.startsWith('mutant/')) {
     const mutantId = branch.slice('mutant/'.length);
-    const generatedTest = path.join(targetRepo, 'tests', `test_${mutantId.toLowerCase()}.test.ts`);
-    if (
-      fs.existsSync(generatedTest) &&
-      fs.readFileSync(generatedTest, 'utf8').includes(`NIGHTGATE_MUTANT_ID: ${mutantId}`)
-    ) {
-      fs.unlinkSync(generatedTest);
-    }
+
+    cleanupTerminalMutantTestArtifacts(
+      targetRepo,
+      [mutantId],
+      getUntrackedTestPaths(targetRepo)
+    );
   }
+
   if (branchExists(targetRepo, branch)) {
     git(targetRepo, ['branch', '-D', branch]);
   }
+
   assertTargetTreeClean(targetRepo);
 }
 
@@ -343,7 +383,10 @@ async function main(): Promise<void> {
     if (recoverInterruptedBranch(
       targetRepo,
       savedMutants.map(mutant => mutant.branch).filter((branch): branch is string => Boolean(branch)),
-      intruder.getKnownBranches()
+      intruder.getKnownBranches(),
+      savedMutants
+        .filter(mutant => ['Failed', 'Merged', 'Quarantined'].includes(mutant.status))
+        .map(mutant => mutant.id)
     )) {
       scout.recordRecoveryEvent();
     }

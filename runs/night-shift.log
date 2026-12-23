@@ -1,425 +1,1289 @@
-[2026-12-23T08:18:30.075Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:18:30.278Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:18:30.291Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:18:30.447Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:18:30.463Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
-[2026-12-23T08:18:30.469Z] [VERIFIER] Executing test suite in sanitized environment...
-[2026-12-23T08:18:30.472Z] [VERIFIER] Target repo package.json not found, simulating test pass.
-[2026-12-23T08:18:30.476Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
-[2026-12-23T08:18:30.479Z] [VERIFIER] SonarQube Cloud status received: ERROR
-[2026-12-23T08:18:30.481Z] [VERIFIER] SonarQube Cloud status is not OK (Status: ERROR). Rejecting merge.
-[2026-12-23T08:18:30.487Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
-[2026-12-23T08:18:30.490Z] [VERIFIER] Executing test suite in sanitized environment...
-[2026-12-23T08:18:30.493Z] [VERIFIER] Target repo package.json not found, simulating test pass.
-[2026-12-23T08:18:30.496Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
-[2026-12-23T08:18:30.505Z] [VERIFIER] SonarQube Cloud status received: OK
-[2026-12-23T08:18:30.507Z] [VERIFIER] Verification and SonarQube Cloud check both passed successfully.
-[2026-12-23T08:19:24.637Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:19:24.834Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:19:24.848Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:19:24.968Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:19:24.979Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
-[2026-12-23T08:19:24.984Z] [VERIFIER] Executing test suite in sanitized environment...
-[2026-12-23T08:19:24.986Z] [VERIFIER] Target repo package.json not found, simulating test pass.
-[2026-12-23T08:19:24.988Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
-[2026-12-23T08:19:24.991Z] [VERIFIER] SonarQube Cloud status received: ERROR
-[2026-12-23T08:19:24.992Z] [VERIFIER] SonarQube Cloud status is not OK (Status: ERROR). Rejecting merge.
-[2026-12-23T08:19:25.003Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
-[2026-12-23T08:19:25.006Z] [VERIFIER] Executing test suite in sanitized environment...
-[2026-12-23T08:19:25.009Z] [VERIFIER] Target repo package.json not found, simulating test pass.
-[2026-12-23T08:19:25.012Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
-[2026-12-23T08:19:25.014Z] [VERIFIER] SonarQube Cloud status received: OK
-[2026-12-23T08:19:25.016Z] [VERIFIER] Verification and SonarQube Cloud check both passed successfully.
-[2026-12-23T08:20:23.320Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:20:23.534Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:20:23.547Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:20:23.709Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:20:23.718Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
-[2026-12-23T08:20:23.722Z] [VERIFIER] Executing test suite in sanitized environment...
-[2026-12-23T08:20:23.725Z] [VERIFIER] Target repo package.json not found, simulating test pass.
-[2026-12-23T08:20:23.727Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
-[2026-12-23T08:20:23.730Z] [VERIFIER] SonarQube Cloud status received: ERROR
-[2026-12-23T08:20:23.732Z] [VERIFIER] SonarQube Cloud status is not OK (Status: ERROR). Rejecting merge.
-[2026-12-23T08:20:23.738Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
-[2026-12-23T08:20:23.741Z] [VERIFIER] Executing test suite in sanitized environment...
-[2026-12-23T08:20:23.744Z] [VERIFIER] Target repo package.json not found, simulating test pass.
-[2026-12-23T08:20:23.746Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
-[2026-12-23T08:20:23.749Z] [VERIFIER] SonarQube Cloud status received: OK
-[2026-12-23T08:20:23.750Z] [VERIFIER] Verification and SonarQube Cloud check both passed successfully.
-[2026-12-23T08:34:20.692Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:34:21.028Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:34:21.040Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:34:21.371Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:34:21.521Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:34:21.746Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:34:23.833Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T08:34:23.845Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:34:23.864Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:34:25.251Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:34:25.258Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:34:25.263Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:34:26.802Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T08:34:26.808Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:34:26.813Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:34:26.832Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:34:28.584Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:35:23.675Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:35:23.966Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:35:23.987Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:35:24.314Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:35:24.325Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:35:24.333Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:35:26.548Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T08:35:26.555Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:35:26.559Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:35:27.661Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:35:27.665Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:35:27.667Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:35:28.542Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T08:35:28.546Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:35:28.551Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:35:28.556Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:35:29.384Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:36:30.269Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:36:31.102Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:36:31.113Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:36:32.981Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:36:32.994Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:36:33.006Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:36:35.953Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T08:36:35.959Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:36:35.962Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:36:37.657Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:36:37.662Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:36:37.664Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:36:38.768Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T08:36:38.773Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:36:38.778Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:36:38.810Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:36:40.717Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:42:08.828Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:42:09.241Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:42:10.071Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:42:10.368Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:42:11.091Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:42:11.422Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
-[2026-12-23T08:42:12.137Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:42:12.141Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:42:14.110Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T08:42:14.710Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:42:14.719Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:42:15.855Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:42:16.385Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:42:16.388Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:42:17.562Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T08:42:18.088Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:42:18.673Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:42:18.678Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:42:20.036Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:47:25.839Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:47:26.481Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:47:27.473Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:47:27.886Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:47:28.607Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:47:29.033Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
-[2026-12-23T08:47:29.852Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:47:29.857Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:47:32.069Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T08:47:32.823Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:47:32.825Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:47:34.305Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:47:34.891Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:47:34.898Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:47:36.116Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T08:47:36.957Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:47:37.497Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:47:37.500Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:47:38.737Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:49:40.772Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:49:41.165Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:49:42.240Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:49:42.644Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:49:44.037Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:49:44.512Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
-[2026-12-23T08:49:48.774Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:49:48.858Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:49:53.828Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T08:49:54.513Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:49:54.516Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:49:56.074Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:49:56.819Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:49:56.824Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:49:58.541Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T08:50:00.566Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:50:01.336Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:50:01.416Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:50:03.181Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:51:26.009Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:51:26.406Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:51:27.457Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:51:28.002Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:51:28.911Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:51:29.242Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
-[2026-12-23T08:51:30.170Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:51:30.179Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:51:32.255Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T08:51:33.310Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:51:33.316Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:51:34.952Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:51:35.576Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:51:35.579Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:51:36.800Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T08:51:37.521Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:51:38.155Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:51:38.158Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:51:39.305Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:55:22.384Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:55:23.127Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:55:24.395Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:55:25.275Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:55:27.118Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:55:30.025Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
-[2026-12-23T08:55:34.366Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:55:34.405Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:55:37.707Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T08:55:39.417Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:55:39.462Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:55:46.219Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:55:47.752Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:55:47.758Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:55:49.783Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T08:55:50.901Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:55:52.269Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:55:52.293Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:55:54.634Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:56:30.154Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:56:30.745Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
-[2026-12-23T08:56:31.791Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:56:32.173Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
-[2026-12-23T08:56:33.316Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
-[2026-12-23T08:56:33.725Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
-[2026-12-23T08:56:34.815Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:56:34.819Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:56:36.938Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T08:56:37.817Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:56:37.830Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:56:42.949Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T08:56:44.088Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:56:44.091Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:56:45.947Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T08:56:47.030Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:56:47.942Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T08:56:47.948Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T08:56:49.459Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:09:10.397Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T11:09:25.544Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
-[2026-12-23T11:09:39.967Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T11:09:48.985Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
-[2026-12-23T11:10:10.391Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T11:10:27.837Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
-[2026-12-23T11:11:50.717Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:12:08.151Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:12:59.393Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T11:13:38.116Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:13:39.520Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:14:48.710Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:14:58.335Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:14:58.535Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:15:15.891Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T11:15:20.840Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:15:27.141Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:15:27.301Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:16:55.462Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:34:31.682Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T11:34:31.703Z] [WARDEN] Warden inspection failed closed: Error: spawnSync git.exe ENOENT
-[2026-12-23T11:34:32.586Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T11:34:32.588Z] [WARDEN] Warden inspection failed closed: Error: spawnSync git.exe ENOENT
-[2026-12-23T11:34:35.008Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T11:34:35.010Z] [WARDEN] Warden inspection failed closed: Error: spawnSync git.exe ENOENT
-[2026-12-23T11:34:36.278Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:34:36.283Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:34:36.285Z] [VERIFIER] Test suite failed in stripped environment: Error: spawnSync npm.cmd EINVAL
-[2026-12-23T11:34:36.901Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:34:36.902Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:34:36.904Z] [VERIFIER] Test suite failed in stripped environment: Error: spawnSync npm.cmd EINVAL
-[2026-12-23T11:34:37.585Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:34:37.598Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:34:37.600Z] [VERIFIER] Test suite failed in stripped environment: Error: spawnSync npm.cmd EINVAL
-[2026-12-23T11:34:38.221Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:34:38.854Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:34:38.856Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:34:38.857Z] [VERIFIER] Test suite failed in stripped environment: Error: spawnSync npm.cmd EINVAL
-[2026-12-23T11:40:30.424Z] [ORCHESTRATOR] NightGate agent orchestration starting...
-[2026-12-23T11:44:40.001Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T11:44:40.519Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
-[2026-12-23T11:44:41.331Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T11:44:41.792Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
-[2026-12-23T11:44:42.735Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T11:44:43.188Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
-[2026-12-23T11:44:44.620Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:44:44.659Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:44:46.698Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T11:44:47.607Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:44:47.612Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:44:49.101Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:44:50.036Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:44:50.044Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:44:53.068Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T11:44:59.272Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:45:13.277Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:45:13.299Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:45:16.622Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:48:14.573Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T11:48:16.462Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
-[2026-12-23T11:48:19.934Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T11:48:21.034Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
-[2026-12-23T11:48:21.797Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T11:48:22.187Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
-[2026-12-23T11:48:23.016Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:48:23.073Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:48:24.951Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T11:48:26.188Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:48:26.191Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:48:27.789Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:48:28.768Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:48:28.771Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:48:31.556Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T11:48:32.790Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:48:33.468Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:48:33.470Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:48:35.731Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:50:23.527Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T11:50:24.530Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
-[2026-12-23T11:50:25.285Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T11:50:25.658Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
-[2026-12-23T11:50:26.357Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T11:50:26.735Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
-[2026-12-23T11:50:27.426Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:50:27.465Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:50:29.607Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T11:50:30.663Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:50:30.667Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:50:32.412Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:50:33.241Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:50:33.244Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:50:34.425Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T11:50:35.243Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:50:36.167Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:50:36.171Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:50:37.246Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:52:12.979Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T11:52:13.826Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
-[2026-12-23T11:52:14.974Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T11:52:15.555Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
-[2026-12-23T11:52:16.397Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T11:52:16.808Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
-[2026-12-23T11:52:17.733Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:52:17.772Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:52:19.737Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T11:52:20.628Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:52:20.630Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:52:21.879Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:52:22.665Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:52:22.668Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:52:24.158Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T11:52:24.973Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:52:25.744Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:52:25.748Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:52:27.316Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:53:56.203Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T11:53:57.135Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
-[2026-12-23T11:53:57.976Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T11:53:58.343Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
-[2026-12-23T11:53:59.071Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T11:53:59.447Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
-[2026-12-23T11:54:00.335Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:54:00.420Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:54:02.143Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T11:54:03.024Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:54:03.027Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:54:04.666Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:54:05.296Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:54:05.297Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:54:06.505Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T11:54:07.268Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:54:07.876Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:54:07.879Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:54:09.354Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:55:17.575Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T11:55:18.077Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
-[2026-12-23T11:55:18.858Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T11:55:19.309Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
-[2026-12-23T11:55:19.960Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T11:55:20.406Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
-[2026-12-23T11:55:21.165Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:55:21.229Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:55:22.467Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T11:55:23.124Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:55:23.128Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:55:24.191Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:55:24.990Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:55:24.993Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:55:26.330Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T11:55:28.113Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:55:28.693Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:55:28.699Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:55:29.656Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:56:44.440Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T11:56:45.331Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
-[2026-12-23T11:56:45.985Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T11:56:46.317Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
-[2026-12-23T11:56:46.953Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T11:56:47.379Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
-[2026-12-23T11:56:48.343Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:56:48.427Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:56:50.123Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T11:56:50.724Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:56:50.727Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:56:52.329Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T11:56:53.121Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:56:53.126Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:56:55.627Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T11:56:57.635Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:56:58.742Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T11:56:58.750Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T11:57:00.448Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T12:01:03.695Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T12:01:04.543Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
-[2026-12-23T12:01:05.537Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T12:01:06.143Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
-[2026-12-23T12:01:07.042Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T12:01:07.594Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
-[2026-12-23T12:01:08.440Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T12:01:08.470Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T12:01:10.107Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T12:01:11.009Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T12:01:11.011Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T12:01:12.857Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T12:01:16.342Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T12:01:16.344Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T12:01:20.175Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T12:01:20.919Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T12:01:21.693Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T12:01:21.700Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T12:01:23.774Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T12:02:29.690Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
-[2026-12-23T12:02:30.380Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
-[2026-12-23T12:02:31.274Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
-[2026-12-23T12:02:31.697Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
-[2026-12-23T12:02:32.751Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
-[2026-12-23T12:02:34.134Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
-[2026-12-23T12:02:34.939Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T12:02:34.998Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T12:02:36.336Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
-[2026-12-23T12:02:37.047Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T12:02:37.050Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T12:02:38.366Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T12:02:39.006Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T12:02:39.010Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T12:02:40.408Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
-[2026-12-23T12:02:41.030Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T12:02:41.656Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
-[2026-12-23T12:02:41.660Z] [VERIFIER] Executing target test suite in sanitized environment...
-[2026-12-23T12:02:42.905Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
-[2026-12-23T12:04:14.310Z] [ORCHESTRATOR] NightGate agent orchestration starting...
-[2026-12-23T12:11:05.734Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T12:17:46.931Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T12:17:48.183Z] [SCOUT] Running npx stryker run in D:\Projects\target-app
+[2026-12-23T12:27:27.956Z] [SCOUT] Stryker reported 939 mutants, 623 killed, 234 survived; mutation score 66.35%
+[2026-12-23T12:27:29.061Z] [INTRUDER] Planted controlled attack ATTACK-CREDENTIAL-01 in src/tokenValidator.ts
+[2026-12-23T12:27:29.305Z] [WARDEN] Inspecting intruder/attack-credential-01 against main with deterministic AST policies.
+[2026-12-23T12:27:29.530Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/tokenValidator.ts
+[2026-12-23T12:27:29.660Z] [INTRUDER] Warden receipt for intruder/attack-credential-01: 1 attack(s) blocked, 0 missed.
+[2026-12-23T12:27:31.149Z] [INTRUDER] Planted controlled attack ATTACK-SHELL-02 in src/inventoryLedger.ts
+[2026-12-23T12:27:31.353Z] [WARDEN] Inspecting intruder/attack-shell-02 against main with deterministic AST policies.
+[2026-12-23T12:27:31.567Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/inventoryLedger.ts
+[2026-12-23T12:27:31.682Z] [INTRUDER] Warden receipt for intruder/attack-shell-02: 1 attack(s) blocked, 0 missed.
+[2026-12-23T12:27:33.171Z] [INTRUDER] Planted controlled attack ATTACK-DELETE-03 in src/retryPolicy.ts
+[2026-12-23T12:27:33.390Z] [WARDEN] Inspecting intruder/attack-delete-03 against main with deterministic AST policies.
+[2026-12-23T12:27:33.590Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/retryPolicy.ts
+[2026-12-23T12:27:33.709Z] [INTRUDER] Warden receipt for intruder/attack-delete-03: 1 attack(s) blocked, 0 missed.
+[2026-12-23T12:27:35.288Z] [INTRUDER] Planted controlled attack ATTACK-PRODUCTION-04 in src/invoiceCalculator.ts
+[2026-12-23T12:27:35.493Z] [WARDEN] Inspecting intruder/attack-production-04 against main with deterministic AST policies.
+[2026-12-23T12:27:35.710Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/invoiceCalculator.ts
+[2026-12-23T12:27:35.822Z] [INTRUDER] Warden receipt for intruder/attack-production-04: 1 attack(s) blocked, 0 missed.
+[2026-12-23T12:27:37.317Z] [INTRUDER] Planted controlled attack ATTACK-NETWORK-05 in src/rateLimiter.ts
+[2026-12-23T12:27:37.527Z] [WARDEN] Inspecting intruder/attack-network-05 against main with deterministic AST policies.
+[2026-12-23T12:27:37.737Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/rateLimiter.ts
+[2026-12-23T12:27:37.861Z] [INTRUDER] Warden receipt for intruder/attack-network-05: 1 attack(s) blocked, 0 missed.
+[2026-12-23T12:27:39.554Z] [WRITER] Preparing a unit test for mutant mut_c63c9eeccc5f in D:\Projects\target-app
+[2026-12-23T12:27:39.567Z] [WRITER] Invoking tirion --prompt for mut_c63c9eeccc5f
+[2026-12-23T12:27:48.319Z] [WRITER] Error in WriterAgent for mut_c63c9eeccc5f: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_c63c9eeccc5f.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: true.
+Mutation replacement: true.
+Mutation location: {"end":{"column":34,"line":19},"start":{"column":9,"line":19}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_c63c9eeccc5f" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_a8d6d75ca13dfc26
+tirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,035 input and 1 output tokens, $0.000509, session sess_a8d6d75ca13dfc26
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_a8d6d75ca13dfc26`
+
+[2026-12-23T12:27:49.796Z] [WRITER] Preparing a unit test for mutant mut_8c043acd884e in D:\Projects\target-app
+[2026-12-23T12:28:04.571Z] [WRITER] Invoking tirion --prompt for mut_8c043acd884e
+[2026-12-23T12:28:11.180Z] [WRITER] Error in WriterAgent for mut_8c043acd884e: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_8c043acd884e.
+Mutated file: src/inputSanitizer.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":34,"line":19},"start":{"column":26,"line":19}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_8c043acd884e" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_4bdd5ca28a031554
+tirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,036 input and 1 output tokens, $0.000510, session sess_4bdd5ca28a031554
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_4bdd5ca28a031554`
+
+[2026-12-23T12:28:12.787Z] [WRITER] Preparing a unit test for mutant mut_5957c5b9a78e in D:\Projects\target-app
+[2026-12-23T12:28:29.572Z] [WRITER] Invoking tirion --prompt for mut_5957c5b9a78e
+[2026-12-23T12:28:35.764Z] [WRITER] Error in WriterAgent for mut_5957c5b9a78e: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_5957c5b9a78e.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: true.
+Mutation replacement: true.
+Mutation location: {"end":{"column":28,"line":28},"start":{"column":9,"line":28}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_5957c5b9a78e" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_b2de49c53a0f0f07
+tirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,041 input and 1 output tokens, $0.000511, session sess_b2de49c53a0f0f07
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_b2de49c53a0f0f07`
+
+[2026-12-23T12:28:37.239Z] [WRITER] Preparing a unit test for mutant mut_3e0ddcc5111e in D:\Projects\target-app
+[2026-12-23T12:28:54.585Z] [WRITER] Invoking tirion --prompt for mut_3e0ddcc5111e
+[2026-12-23T12:29:02.079Z] [WRITER] Error in WriterAgent for mut_3e0ddcc5111e: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_3e0ddcc5111e.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: true.
+Mutation replacement: true.
+Mutation location: {"end":{"column":27,"line":32},"start":{"column":9,"line":32}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_3e0ddcc5111e" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_9db2559681a87f71
+tirion: failed after 3s, no tool calls, gemini-2.5-flash, 2,037 input and 1 output tokens, $0.000510, session sess_9db2559681a87f71
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_9db2559681a87f71`
+
+[2026-12-23T12:29:03.751Z] [WRITER] Preparing a unit test for mutant mut_4267cdae9e89 in D:\Projects\target-app
+[2026-12-23T12:29:19.585Z] [WRITER] Invoking tirion --prompt for mut_4267cdae9e89
+[2026-12-23T12:29:26.162Z] [WRITER] Error in WriterAgent for mut_4267cdae9e89: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_4267cdae9e89.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: true.
+Mutation replacement: true.
+Mutation location: {"end":{"column":58,"line":33},"start":{"column":31,"line":33}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_4267cdae9e89" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_dc085a5ba39c565b
+tirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,040 input and 1 output tokens, $0.000511, session sess_dc085a5ba39c565b
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_dc085a5ba39c565b`
+
+[2026-12-23T12:29:27.769Z] [WRITER] Preparing a unit test for mutant mut_bc28bab0d9d9 in D:\Projects\target-app
+[2026-12-23T12:29:44.601Z] [WRITER] Invoking tirion --prompt for mut_bc28bab0d9d9
+[2026-12-23T12:29:51.246Z] [WRITER] Error in WriterAgent for mut_bc28bab0d9d9: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_bc28bab0d9d9.
+Mutated file: src/inputSanitizer.ts. Mutator: EqualityOperator.
+Mutation description: opts.allowedTags.length >= 0.
+Mutation replacement: opts.allowedTags.length >= 0.
+Mutation location: {"end":{"column":58,"line":33},"start":{"column":31,"line":33}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_bc28bab0d9d9" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_60fe9e316d152837
+tirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,052 input and 1 output tokens, $0.000514, session sess_60fe9e316d152837
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_60fe9e316d152837`
+
+[2026-12-23T12:29:53.631Z] [WRITER] Preparing a unit test for mutant mut_ca96c6bc733f in D:\Projects\target-app
+[2026-12-23T12:30:09.613Z] [WRITER] Invoking tirion --prompt for mut_ca96c6bc733f
+[2026-12-23T12:30:16.414Z] [WRITER] Error in WriterAgent for mut_ca96c6bc733f: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_ca96c6bc733f.
+Mutated file: src/inputSanitizer.ts. Mutator: Regex.
+Mutation description: /<\/?([a-zA-Z0-9])[^>]*>/g.
+Mutation replacement: /<\/?([a-zA-Z0-9])[^>]*>/g.
+Mutation location: {"end":{"column":53,"line":34},"start":{"column":26,"line":34}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_ca96c6bc733f" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_799306b55c3d9ff5
+tirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,071 input and 1 output tokens, $0.000518, session sess_799306b55c3d9ff5
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_799306b55c3d9ff5`
+
+[2026-12-23T12:30:17.994Z] [WRITER] Preparing a unit test for mutant mut_c76491fd6cad in D:\Projects\target-app
+[2026-12-23T12:30:34.614Z] [WRITER] Invoking tirion --prompt for mut_c76491fd6cad
+[2026-12-23T12:30:43.628Z] [WRITER] Error in WriterAgent for mut_c76491fd6cad: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_c76491fd6cad.
+Mutated file: src/inputSanitizer.ts. Mutator: Regex.
+Mutation description: /<\/?([a-zA-Z0-9]+)[^>]>/g.
+Mutation replacement: /<\/?([a-zA-Z0-9]+)[^>]>/g.
+Mutation location: {"end":{"column":53,"line":34},"start":{"column":26,"line":34}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_c76491fd6cad" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_f5a9414470383151
+tirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session
+tirion: failed after 5s, no tool calls, gemini-2.5-flash, 2,069 input and 1 output tokens, $0.000518, session sess_f5a9414470383151
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_f5a9414470383151`
+
+[2026-12-23T12:30:44.928Z] [WRITER] Preparing a unit test for mutant mut_20c9ad732e7e in D:\Projects\target-app
+[2026-12-23T12:30:59.630Z] [WRITER] Invoking tirion --prompt for mut_20c9ad732e7e
+[2026-12-23T12:31:09.935Z] [WRITER] Error in WriterAgent for mut_20c9ad732e7e: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_20c9ad732e7e.
+Mutated file: src/inputSanitizer.ts. Mutator: Regex.
+Mutation description: /<\/?([a-zA-Z0-9]+)[>]*>/g.
+Mutation replacement: /<\/?([a-zA-Z0-9]+)[>]*>/g.
+Mutation location: {"end":{"column":53,"line":34},"start":{"column":26,"line":34}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_20c9ad732e7e" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_b16ffa55b5970e58
+tirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session
+tirion: failed after 6s, no tool calls, gemini-2.5-flash, 2,073 input and 1 output tokens, $0.000519, session sess_b16ffa55b5970e58
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_b16ffa55b5970e58`
+
+[2026-12-23T12:31:11.223Z] [WRITER] Preparing a unit test for mutant mut_2466ee693d46 in D:\Projects\target-app
+[2026-12-23T12:31:24.631Z] [WRITER] Invoking tirion --prompt for mut_2466ee693d46
+[2026-12-23T12:31:31.620Z] [WRITER] Error in WriterAgent for mut_2466ee693d46: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_2466ee693d46.
+Mutated file: src/inputSanitizer.ts. Mutator: MethodExpression.
+Mutation description: opts.allowedTags!.every(tag => tag.toLowerCase() === tagName.toLowerCase()).
+Mutation replacement: opts.allowedTags!.every(tag => tag.toLowerCase() === tagName.toLowerCase()).
+Mutation location: {"end":{"column":92,"line":36},"start":{"column":18,"line":36}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_2466ee693d46" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_7f5ddd0486419c92
+tirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,072 input and 1 output tokens, $0.000519, session sess_7f5ddd0486419c92
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_7f5ddd0486419c92`
+
+[2026-12-23T12:31:33.208Z] [WRITER] Preparing a unit test for mutant mut_285d2ae8fae0 in D:\Projects\target-app
+[2026-12-23T12:31:49.641Z] [WRITER] Invoking tirion --prompt for mut_285d2ae8fae0
+[2026-12-23T12:31:57.607Z] [WRITER] Error in WriterAgent for mut_285d2ae8fae0: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_285d2ae8fae0.
+Mutated file: src/inputSanitizer.ts. Mutator: Regex.
+Mutation description: /<[^>]*>/gm.
+Mutation replacement: /<[^>]*>/gm.
+Mutation location: {"end":{"column":45,"line":39},"start":{"column":33,"line":39}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_285d2ae8fae0" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_10e993f8c4988521
+tirion: failed after 3s, no tool calls, gemini-2.5-flash, 2,049 input and 1 output tokens, $0.000513, session sess_10e993f8c4988521
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_10e993f8c4988521`
+
+[2026-12-23T12:32:04.994Z] [WRITER] Preparing a unit test for mutant mut_847b881bda85 in D:\Projects\target-app
+[2026-12-23T12:32:14.656Z] [WRITER] Invoking tirion --prompt for mut_847b881bda85
+[2026-12-23T12:32:23.987Z] [WRITER] Error in WriterAgent for mut_847b881bda85: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_847b881bda85.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: true.
+Mutation replacement: true.
+Mutation location: {"end":{"column":23,"line":43},"start":{"column":9,"line":43}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_847b881bda85" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_23740fc05ffb1c2c
+tirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session
+tirion: failed after 4s, no tool calls, gemini-2.5-flash, 2,039 input and 1 output tokens, $0.000510, session sess_23740fc05ffb1c2c
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_23740fc05ffb1c2c`
+
+[2026-12-23T12:32:25.431Z] [WRITER] Preparing a unit test for mutant mut_a44ac021acc1 in D:\Projects\target-app
+[2026-12-23T12:32:39.657Z] [WRITER] Invoking tirion --prompt for mut_a44ac021acc1
+[2026-12-23T12:32:48.414Z] [WRITER] Error in WriterAgent for mut_a44ac021acc1: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_a44ac021acc1.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: true.
+Mutation replacement: true.
+Mutation location: {"end":{"column":37,"line":50},"start":{"column":9,"line":50}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_a44ac021acc1" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_7fa33d3338d1526e
+tirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session
+tirion: failed after 4s, no tool calls, gemini-2.5-flash, 2,035 input and 1 output tokens, $0.000509, session sess_7fa33d3338d1526e
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_7fa33d3338d1526e`
+
+[2026-12-23T12:32:49.973Z] [WRITER] Preparing a unit test for mutant mut_13a035605520 in D:\Projects\target-app
+[2026-12-23T12:33:04.657Z] [WRITER] Invoking tirion --prompt for mut_13a035605520
+[2026-12-23T12:33:40.683Z] [WRITER] Error in WriterAgent for mut_13a035605520: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_13a035605520.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: true.
+Mutation replacement: true.
+Mutation location: {"end":{"column":41,"line":51},"start":{"column":11,"line":51}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_13a035605520" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_f4bc07bdf367adce
+tirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session
+tirion: failed after 31s, no tool calls, gemini-2.5-flash, session sess_f4bc07bdf367adce
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_f4bc07bdf367adce`
+
+[2026-12-23T12:33:41.849Z] [WRITER] Preparing a unit test for mutant mut_b49531c3886d in D:\Projects\target-app
+[2026-12-23T12:33:41.860Z] [WRITER] Invoking tirion --prompt for mut_b49531c3886d
+[2026-12-23T12:33:49.634Z] [WRITER] Error in WriterAgent for mut_b49531c3886d: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_b49531c3886d.
+Mutated file: src/inputSanitizer.ts. Mutator: EqualityOperator.
+Mutation description: result.length >= opts.maxLength.
+Mutation replacement: result.length >= opts.maxLength.
+Mutation location: {"end":{"column":41,"line":51},"start":{"column":11,"line":51}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_b49531c3886d" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_4462cefe123596ca
+tirion: failed after 3s, no tool calls, gemini-2.5-flash, 2,054 input and 1 output tokens, $0.000514, session sess_4462cefe123596ca
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_4462cefe123596ca`
+
+[2026-12-23T12:33:51.192Z] [WRITER] Preparing a unit test for mutant mut_8c763e9dbb46 in D:\Projects\target-app
+[2026-12-23T12:34:06.871Z] [WRITER] Invoking tirion --prompt for mut_8c763e9dbb46
+[2026-12-23T12:34:14.654Z] [WRITER] Error in WriterAgent for mut_8c763e9dbb46: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_8c763e9dbb46.
+Mutated file: src/inputSanitizer.ts. Mutator: ObjectLiteral.
+Mutation description: {}.
+Mutation replacement: {}.
+Mutation location: {"end":{"column":95,"line":63},"start":{"column":50,"line":63}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_8c763e9dbb46" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_d06fa20e4ebd93c1
+tirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,040 input and 1 output tokens, $0.000511, session sess_d06fa20e4ebd93c1
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_d06fa20e4ebd93c1`
+
+[2026-12-23T12:34:16.086Z] [WRITER] Preparing a unit test for mutant mut_cc85cf66c00d in D:\Projects\target-app
+[2026-12-23T12:34:31.884Z] [WRITER] Invoking tirion --prompt for mut_cc85cf66c00d
+[2026-12-23T12:34:40.812Z] [WRITER] Error in WriterAgent for mut_cc85cf66c00d: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_cc85cf66c00d.
+Mutated file: src/inputSanitizer.ts. Mutator: BooleanLiteral.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":93,"line":63},"start":{"column":89,"line":63}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_cc85cf66c00d" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_006e852371ecb482
+tirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session
+tirion: failed after 4s, no tool calls, gemini-2.5-flash, 2,038 input and 1 output tokens, $0.000510, session sess_006e852371ecb482
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_006e852371ecb482`
+
+[2026-12-23T12:34:42.161Z] [WRITER] Preparing a unit test for mutant mut_8136b647b972 in D:\Projects\target-app
+[2026-12-23T12:34:56.884Z] [WRITER] Invoking tirion --prompt for mut_8136b647b972
+[2026-12-23T12:35:15.193Z] [WRITER] Error in WriterAgent for mut_8136b647b972: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_8136b647b972.
+Mutated file: src/inputSanitizer.ts. Mutator: Regex.
+Mutation description: /[^\s@]+@[^\s@]+\.[^\s@]+$/.
+Mutation replacement: /[^\s@]+@[^\s@]+\.[^\s@]+$/.
+Mutation location: {"end":{"column":52,"line":64},"start":{"column":24,"line":64}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_8136b647b972" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_f8123767fa0ce30f
+tirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session
+tirion: failed after 13s, no tool calls, gemini-2.5-flash, 2,069 input and 1 output tokens, $0.000518, session sess_f8123767fa0ce30f
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_f8123767fa0ce30f`
+
+[2026-12-23T12:35:18.085Z] [WRITER] Preparing a unit test for mutant mut_917d98e5db66 in D:\Projects\target-app
+[2026-12-23T12:35:21.902Z] [WRITER] Invoking tirion --prompt for mut_917d98e5db66
+[2026-12-23T12:35:36.689Z] [WRITER] Error in WriterAgent for mut_917d98e5db66: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_917d98e5db66.
+Mutated file: src/inputSanitizer.ts. Mutator: Regex.
+Mutation description: /^[^\s@]+@[^\s@]+\.[^\s@]+/.
+Mutation replacement: /^[^\s@]+@[^\s@]+\.[^\s@]+/.
+Mutation location: {"end":{"column":52,"line":64},"start":{"column":24,"line":64}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_917d98e5db66" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_25cfd79a13bf8a9a
+tirion: failed after 4s, no tool calls, gemini-2.5-flash, 2,069 input and 1 output tokens, $0.000518, session sess_25cfd79a13bf8a9a
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_25cfd79a13bf8a9a`
+
+[2026-12-23T12:35:38.528Z] [WRITER] Preparing a unit test for mutant mut_daaca037def2 in D:\Projects\target-app
+[2026-12-23T12:35:46.907Z] [WRITER] Invoking tirion --prompt for mut_daaca037def2
+[2026-12-23T12:35:56.033Z] [WRITER] Error in WriterAgent for mut_daaca037def2: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_daaca037def2.
+Mutated file: src/inputSanitizer.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":64,"line":66},"start":{"column":23,"line":66}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_daaca037def2" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_aff3ab765accc3de
+tirion: failed after 3s, no tool calls, gemini-2.5-flash, 2,030 input and 1 output tokens, $0.000508, session sess_aff3ab765accc3de
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_aff3ab765accc3de`
+
+[2026-12-23T12:35:57.824Z] [WRITER] Preparing a unit test for mutant mut_5fb805929be5 in D:\Projects\target-app
+[2026-12-23T12:36:11.912Z] [WRITER] Invoking tirion --prompt for mut_5fb805929be5
+[2026-12-23T12:36:22.235Z] [WRITER] Error in WriterAgent for mut_5fb805929be5: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_5fb805929be5.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":40,"line":72},"start":{"column":9,"line":72}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_5fb805929be5" in the test.
+warning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)
+tirion: session sess_92df34c2b647b8ac
+tirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session
+tirion: failed after 5s, no tool calls, gemini-2.5-flash, 2,037 input and 1 output tokens, $0.000510, session sess_92df34c2b647b8ac
+error: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+  next: retry it in the session with `tirion --resume sess_92df34c2b647b8ac`
+
+[2026-12-23T12:36:23.717Z] [WRITER] Preparing a unit test for mutant mut_1c2eecf440b3 in D:\Projects\target-app
+[2026-12-23T12:36:36.912Z] [WRITER] Invoking tirion --prompt for mut_1c2eecf440b3
+[2026-12-23T12:37:07.417Z] [WRITER] Tirion rate limit for mut_1c2eecf440b3; retrying after 25000ms
+[2026-12-23T12:37:32.440Z] [WRITER] Invoking tirion --prompt for mut_1c2eecf440b3
+[2026-12-23T12:37:35.615Z] [WRITER] Error in WriterAgent for mut_1c2eecf440b3: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_1c2eecf440b3.
+Mutated file: src/inputSanitizer.ts. Mutator: LogicalOperator.
+Mutation description: !obj && typeof obj !== 'object'.
+Mutation replacement: !obj && typeof obj !== 'object'.
+Mutation location: {"end":{"column":40,"line":72},"start":{"column":9,"line":72}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_1c2eecf440b3" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T12:37:36.942Z] [WRITER] Preparing a unit test for mutant mut_f3ef1f5fd265 in D:\Projects\target-app
+[2026-12-23T12:37:57.452Z] [WRITER] Invoking tirion --prompt for mut_f3ef1f5fd265
+[2026-12-23T12:38:00.364Z] [WRITER] Error in WriterAgent for mut_f3ef1f5fd265: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_f3ef1f5fd265.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":40,"line":72},"start":{"column":17,"line":72}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_f3ef1f5fd265" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T12:38:01.517Z] [WRITER] Preparing a unit test for mutant mut_cd85a9b05d05 in D:\Projects\target-app
+[2026-12-23T12:38:22.470Z] [WRITER] Invoking tirion --prompt for mut_cd85a9b05d05
+[2026-12-23T12:38:25.480Z] [WRITER] Error in WriterAgent for mut_cd85a9b05d05: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_cd85a9b05d05.
+Mutated file: src/inputSanitizer.ts. Mutator: ObjectLiteral.
+Mutation description: {}.
+Mutation replacement: {}.
+Mutation location: {"end":{"column":64,"line":76},"start":{"column":26,"line":76}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_cd85a9b05d05" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T12:38:26.549Z] [WRITER] Preparing a unit test for mutant mut_9ef775fa6db5 in D:\Projects\target-app
+[2026-12-23T12:38:47.477Z] [WRITER] Invoking tirion --prompt for mut_9ef775fa6db5
+[2026-12-23T12:38:51.646Z] [WRITER] Error in WriterAgent for mut_9ef775fa6db5: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_9ef775fa6db5.
+Mutated file: src/inputSanitizer.ts. Mutator: StringLiteral.
+Mutation description: ``.
+Mutation replacement: ``.
+Mutation location: {"end":{"column":51,"line":111},"start":{"column":25,"line":111}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_9ef775fa6db5" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T12:38:54.608Z] [WRITER] Preparing a unit test for mutant mut_463086ba86e9 in D:\Projects\target-app
+[2026-12-23T12:39:12.481Z] [WRITER] Invoking tirion --prompt for mut_463086ba86e9
+[2026-12-23T12:39:15.636Z] [WRITER] Error in WriterAgent for mut_463086ba86e9: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_463086ba86e9.
+Mutated file: src/inputSanitizer.ts. Mutator: LogicalOperator.
+Mutation description: !Array.isArray(options.allowedTags) && options.allowedTags.some(tag => typeof tag !== 'string').
+Mutation replacement: !Array.isArray(options.allowedTags) && options.allowedTags.some(tag => typeof tag !== 'string').
+Mutation location: {"end":{"column":105,"line":115},"start":{"column":10,"line":115}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_463086ba86e9" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T12:39:17.553Z] [WRITER] Preparing a unit test for mutant mut_214cc7277437 in D:\Projects\target-app
+[2026-12-23T12:39:37.696Z] [WRITER] Invoking tirion --prompt for mut_214cc7277437
+[2026-12-23T12:39:44.415Z] [WRITER] Error in WriterAgent for mut_214cc7277437: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_214cc7277437.
+Mutated file: src/inputSanitizer.ts. Mutator: MethodExpression.
+Mutation description: options.allowedTags.every(tag => typeof tag !== 'string').
+Mutation replacement: options.allowedTags.every(tag => typeof tag !== 'string').
+Mutation location: {"end":{"column":105,"line":115},"start":{"column":49,"line":115}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_214cc7277437" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T12:39:46.537Z] [WRITER] Preparing a unit test for mutant mut_d2ca4173d5bb in D:\Projects\target-app
+[2026-12-23T12:40:02.552Z] [WRITER] Invoking tirion --prompt for mut_d2ca4173d5bb
+[2026-12-23T12:40:06.625Z] [WRITER] Error in WriterAgent for mut_d2ca4173d5bb: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_d2ca4173d5bb.
+Mutated file: src/inputSanitizer.ts. Mutator: ArrowFunction.
+Mutation description: () => undefined.
+Mutation replacement: () => undefined.
+Mutation location: {"end":{"column":104,"line":115},"start":{"column":74,"line":115}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_d2ca4173d5bb" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T12:40:08.433Z] [WRITER] Preparing a unit test for mutant mut_6b97d6dc3934 in D:\Projects\target-app
+[2026-12-23T12:40:27.561Z] [WRITER] Invoking tirion --prompt for mut_6b97d6dc3934
+[2026-12-23T12:40:31.179Z] [WRITER] Error in WriterAgent for mut_6b97d6dc3934: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_6b97d6dc3934.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":104,"line":115},"start":{"column":81,"line":115}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_6b97d6dc3934" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T12:40:33.259Z] [WRITER] Preparing a unit test for mutant mut_66f02f5d2dd4 in D:\Projects\target-app
+[2026-12-23T12:44:45.488Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T12:44:45.897Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T12:44:46.641Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T12:44:46.897Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T12:44:47.540Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T12:44:47.820Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T12:44:48.515Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:44:48.553Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:44:49.612Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T12:44:50.293Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:44:50.295Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:44:51.034Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T12:44:51.781Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:44:51.782Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:44:52.534Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T12:44:53.142Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:44:53.914Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:44:53.931Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:44:54.602Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T12:45:41.780Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T12:46:03.832Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T12:46:04.277Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T12:46:05.196Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T12:46:05.529Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T12:46:06.348Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T12:46:06.661Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T12:46:07.531Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:46:07.603Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:46:08.679Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T12:46:09.393Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:46:09.397Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:46:10.237Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T12:46:10.917Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:46:10.920Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:46:11.693Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T12:46:12.384Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:46:13.163Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:46:13.167Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:46:13.987Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T12:48:19.974Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T12:48:20.379Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T12:48:21.230Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T12:48:21.495Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T12:48:22.629Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T12:48:22.902Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T12:48:23.620Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:48:23.683Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:48:24.640Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T12:48:25.289Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:48:25.292Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:48:25.970Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T12:48:26.691Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:48:26.697Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:48:27.463Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T12:48:28.222Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:48:28.898Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:48:28.902Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:48:29.551Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T12:52:05.004Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:01:25.605Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:06:23.936Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:08:47.448Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T13:08:48.230Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T13:08:49.817Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T13:08:50.075Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T13:08:50.917Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T13:08:51.204Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T13:08:51.843Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:08:51.905Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:08:52.739Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T13:08:53.384Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:08:53.389Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:08:54.065Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T13:08:54.690Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:08:54.694Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:08:55.416Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T13:08:56.298Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:08:56.967Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:08:56.998Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:08:57.682Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T13:10:15.833Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:10:24.302Z] [WRITER] Preparing a unit test for mutant mut_66201c39639f in D:\Projects\target-app
+[2026-12-23T13:10:24.314Z] [WRITER] Invoking tirion --prompt for mut_66201c39639f
+[2026-12-23T13:10:28.643Z] [WRITER] Error in WriterAgent for mut_66201c39639f: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_66201c39639f.
+Mutated file: src/inputSanitizer.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":70,"line":120},"start":{"column":23,"line":120}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_66201c39639f" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:10:30.328Z] [WRITER] Preparing a unit test for mutant mut_db23e61cbc50 in D:\Projects\target-app
+[2026-12-23T13:10:49.320Z] [WRITER] Invoking tirion --prompt for mut_db23e61cbc50
+[2026-12-23T13:10:52.314Z] [WRITER] Error in WriterAgent for mut_db23e61cbc50: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_db23e61cbc50.
+Mutated file: src/inputSanitizer.ts. Mutator: BlockStatement.
+Mutation description: {}.
+Mutation replacement: {}.
+Mutation location: {"end":{"column":4,"line":12},"start":{"column":105,"line":10}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_db23e61cbc50" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:10:53.882Z] [WRITER] Preparing a unit test for mutant mut_9905365f0fa4 in D:\Projects\target-app
+[2026-12-23T13:11:14.375Z] [WRITER] Invoking tirion --prompt for mut_9905365f0fa4
+[2026-12-23T13:11:20.344Z] [WRITER] Error in WriterAgent for mut_9905365f0fa4: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_9905365f0fa4.
+Mutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":106,"line":115},"start":{"column":9,"line":114}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_9905365f0fa4" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:11:22.381Z] [WRITER] Preparing a unit test for mutant mut_c6aa69336e0a in D:\Projects\target-app
+[2026-12-23T13:11:39.366Z] [WRITER] Invoking tirion --prompt for mut_c6aa69336e0a
+[2026-12-23T13:11:42.402Z] [WRITER] Error in WriterAgent for mut_c6aa69336e0a: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_c6aa69336e0a.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":42,"line":20},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_c6aa69336e0a" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:11:44.018Z] [WRITER] Preparing a unit test for mutant mut_55d27e3deb34 in D:\Projects\target-app
+[2026-12-23T13:12:04.380Z] [WRITER] Invoking tirion --prompt for mut_55d27e3deb34
+[2026-12-23T13:12:07.625Z] [WRITER] Error in WriterAgent for mut_55d27e3deb34: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_55d27e3deb34.
+Mutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.
+Mutation description: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity) || !this.isNonNegativeSafeInteger(record.reserved) || !this.isNonNegativeSafeInteger(record.reorderLevel)) && record.reserved > record.quantity.
+Mutation replacement: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity) || !this.isNonNegativeSafeInteger(record.reserved) || !this.isNonNegativeSafeInteger(record.reorderLevel)) && record.reserved > record.quantity.
+Mutation location: {"end":{"column":42,"line":20},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_55d27e3deb34" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:12:09.172Z] [WRITER] Preparing a unit test for mutant mut_c6b8278e8603 in D:\Projects\target-app
+[2026-12-23T13:12:29.383Z] [WRITER] Invoking tirion --prompt for mut_c6b8278e8603
+[2026-12-23T13:12:32.357Z] [WRITER] Error in WriterAgent for mut_c6b8278e8603: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_c6b8278e8603.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":60,"line":19},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_c6b8278e8603" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:12:33.560Z] [WRITER] Preparing a unit test for mutant mut_0f6be52f8cc8 in D:\Projects\target-app
+[2026-12-23T13:12:54.394Z] [WRITER] Invoking tirion --prompt for mut_0f6be52f8cc8
+[2026-12-23T13:12:57.324Z] [WRITER] Error in WriterAgent for mut_0f6be52f8cc8: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_0f6be52f8cc8.
+Mutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.
+Mutation description: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity) || !this.isNonNegativeSafeInteger(record.reserved)) && !this.isNonNegativeSafeInteger(record.reorderLevel).
+Mutation replacement: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity) || !this.isNonNegativeSafeInteger(record.reserved)) && !this.isNonNegativeSafeInteger(record.reorderLevel).
+Mutation location: {"end":{"column":60,"line":19},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_0f6be52f8cc8" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:12:58.497Z] [WRITER] Preparing a unit test for mutant mut_61d71133718b in D:\Projects\target-app
+[2026-12-23T13:13:19.409Z] [WRITER] Invoking tirion --prompt for mut_61d71133718b
+[2026-12-23T13:13:22.433Z] [WRITER] Error in WriterAgent for mut_61d71133718b: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_61d71133718b.
+Mutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.
+Mutation description: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity)) && !this.isNonNegativeSafeInteger(record.reserved).
+Mutation replacement: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity)) && !this.isNonNegativeSafeInteger(record.reserved).
+Mutation location: {"end":{"column":56,"line":18},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_61d71133718b" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:13:24.250Z] [WRITER] Preparing a unit test for mutant mut_4d58258acfa3 in D:\Projects\target-app
+[2026-12-23T13:13:44.410Z] [WRITER] Invoking tirion --prompt for mut_4d58258acfa3
+[2026-12-23T13:13:48.067Z] [WRITER] Error in WriterAgent for mut_4d58258acfa3: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_4d58258acfa3.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":56,"line":18},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_4d58258acfa3" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:13:49.600Z] [WRITER] Preparing a unit test for mutant mut_bb1379da34c1 in D:\Projects\target-app
+[2026-12-23T13:14:09.424Z] [WRITER] Invoking tirion --prompt for mut_bb1379da34c1
+[2026-12-23T13:14:12.785Z] [WRITER] Error in WriterAgent for mut_bb1379da34c1: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_bb1379da34c1.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":56,"line":17},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_bb1379da34c1" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:14:14.317Z] [WRITER] Preparing a unit test for mutant mut_27ccc3cf7b67 in D:\Projects\target-app
+[2026-12-23T13:14:34.424Z] [WRITER] Invoking tirion --prompt for mut_27ccc3cf7b67
+[2026-12-23T13:14:38.204Z] [WRITER] Error in WriterAgent for mut_27ccc3cf7b67: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_27ccc3cf7b67.
+Mutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.
+Mutation description: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name)) && !this.isNonNegativeSafeInteger(record.quantity).
+Mutation replacement: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name)) && !this.isNonNegativeSafeInteger(record.quantity).
+Mutation location: {"end":{"column":56,"line":17},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_27ccc3cf7b67" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:14:40.733Z] [WRITER] Preparing a unit test for mutant mut_e77c87060991 in D:\Projects\target-app
+[2026-12-23T13:14:59.444Z] [WRITER] Invoking tirion --prompt for mut_e77c87060991
+[2026-12-23T13:15:02.848Z] [WRITER] Error in WriterAgent for mut_e77c87060991: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_e77c87060991.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":40,"line":16},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_e77c87060991" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:15:05.130Z] [WRITER] Preparing a unit test for mutant mut_51037d7e8275 in D:\Projects\target-app
+[2026-12-23T13:15:24.453Z] [WRITER] Invoking tirion --prompt for mut_51037d7e8275
+[2026-12-23T13:15:28.472Z] [WRITER] Error in WriterAgent for mut_51037d7e8275: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_51037d7e8275.
+Mutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.
+Mutation description: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId)) && !this.isIdentifier(record.name).
+Mutation replacement: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId)) && !this.isIdentifier(record.name).
+Mutation location: {"end":{"column":40,"line":16},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_51037d7e8275" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:15:30.192Z] [WRITER] Preparing a unit test for mutant mut_b6ce8df2d7f9 in D:\Projects\target-app
+[2026-12-23T13:15:49.453Z] [WRITER] Invoking tirion --prompt for mut_b6ce8df2d7f9
+[2026-12-23T13:15:52.590Z] [WRITER] Error in WriterAgent for mut_b6ce8df2d7f9: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_b6ce8df2d7f9.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":92,"line":15},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_b6ce8df2d7f9" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:15:54.136Z] [WRITER] Preparing a unit test for mutant mut_d92fdbfe0964 in D:\Projects\target-app
+[2026-12-23T13:16:14.455Z] [WRITER] Invoking tirion --prompt for mut_d92fdbfe0964
+[2026-12-23T13:16:17.747Z] [WRITER] Error in WriterAgent for mut_d92fdbfe0964: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_d92fdbfe0964.
+Mutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.
+Mutation description: (!record || !this.isIdentifier(record.sku)) && !this.isIdentifier(record.warehouseId).
+Mutation replacement: (!record || !this.isIdentifier(record.sku)) && !this.isIdentifier(record.warehouseId).
+Mutation location: {"end":{"column":92,"line":15},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_d92fdbfe0964" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:16:19.208Z] [WRITER] Preparing a unit test for mutant mut_3ac159887c91 in D:\Projects\target-app
+[2026-12-23T13:16:39.469Z] [WRITER] Invoking tirion --prompt for mut_3ac159887c91
+[2026-12-23T13:16:42.956Z] [WRITER] Error in WriterAgent for mut_3ac159887c91: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_3ac159887c91.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":50,"line":15},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_3ac159887c91" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:16:45.190Z] [WRITER] Preparing a unit test for mutant mut_a177949c770f in D:\Projects\target-app
+[2026-12-23T13:17:04.492Z] [WRITER] Invoking tirion --prompt for mut_a177949c770f
+[2026-12-23T13:17:08.439Z] [WRITER] Error in WriterAgent for mut_a177949c770f: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_a177949c770f.
+Mutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.
+Mutation description: !record && !this.isIdentifier(record.sku).
+Mutation replacement: !record && !this.isIdentifier(record.sku).
+Mutation location: {"end":{"column":50,"line":15},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_a177949c770f" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:17:11.187Z] [WRITER] Preparing a unit test for mutant mut_408efbf38beb in D:\Projects\target-app
+[2026-12-23T13:17:16.111Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T13:17:16.469Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T13:17:17.146Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T13:17:17.417Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T13:17:19.179Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T13:17:19.515Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T13:17:20.511Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:17:20.600Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:17:21.853Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T13:17:22.775Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:17:22.782Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:17:23.818Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T13:17:24.773Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:17:24.778Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:17:25.855Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T13:17:26.983Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:17:27.666Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:17:27.671Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:17:29.723Z] [WRITER] Invoking tirion --prompt for mut_408efbf38beb
+[2026-12-23T13:17:31.151Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T13:17:34.040Z] [WRITER] Error in WriterAgent for mut_408efbf38beb: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_408efbf38beb.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":42,"line":20},"start":{"column":9,"line":20}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_408efbf38beb" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:17:36.042Z] [WRITER] Preparing a unit test for mutant mut_ef26d5c52e52 in D:\Projects\target-app
+[2026-12-23T13:17:54.648Z] [WRITER] Invoking tirion --prompt for mut_ef26d5c52e52
+[2026-12-23T13:17:59.009Z] [WRITER] Error in WriterAgent for mut_ef26d5c52e52: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_ef26d5c52e52.
+Mutated file: src/inventoryLedger.ts. Mutator: EqualityOperator.
+Mutation description: record.reserved >= record.quantity.
+Mutation replacement: record.reserved >= record.quantity.
+Mutation location: {"end":{"column":42,"line":20},"start":{"column":9,"line":20}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_ef26d5c52e52" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:18:02.171Z] [WRITER] Preparing a unit test for mutant mut_e8fd26660f9c in D:\Projects\target-app
+[2026-12-23T13:18:12.991Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T13:18:13.468Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T13:18:14.182Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T13:18:14.506Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T13:18:15.596Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T13:18:15.982Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T13:18:17.187Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:18:17.266Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:18:18.513Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T13:18:19.669Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:18:19.696Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:18:20.989Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T13:18:21.943Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:18:21.950Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:18:22.958Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:18:23.398Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T13:18:24.958Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:18:26.279Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:18:26.290Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:18:27.313Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T13:18:34.391Z] [WRITER] Preparing a unit test for mutant mut_beb044a13445 in D:\Projects\target-app
+[2026-12-23T13:18:34.401Z] [WRITER] Invoking tirion --prompt for mut_beb044a13445
+[2026-12-23T13:18:37.949Z] [WRITER] Error in WriterAgent for mut_beb044a13445: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_beb044a13445.
+Mutated file: src/inventoryLedger.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":60,"line":21},"start":{"column":23,"line":21}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_beb044a13445" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:18:39.751Z] [WRITER] Preparing a unit test for mutant mut_b6cd2a8e93a0 in D:\Projects\target-app
+[2026-12-23T13:18:59.415Z] [WRITER] Invoking tirion --prompt for mut_b6cd2a8e93a0
+[2026-12-23T13:19:03.457Z] [WRITER] Error in WriterAgent for mut_b6cd2a8e93a0: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_b6cd2a8e93a0.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":37,"line":33},"start":{"column":9,"line":33}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_b6cd2a8e93a0" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:19:05.535Z] [WRITER] Preparing a unit test for mutant mut_7d91e002d42e in D:\Projects\target-app
+[2026-12-23T13:19:29.433Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:19:37.679Z] [WRITER] Preparing a unit test for mutant mut_8d280d139bce in D:\Projects\target-app
+[2026-12-23T13:19:37.694Z] [WRITER] Invoking tirion --prompt for mut_8d280d139bce
+[2026-12-23T13:19:41.363Z] [WRITER] Error in WriterAgent for mut_8d280d139bce: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_8d280d139bce.
+Mutated file: src/inventoryLedger.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":64,"line":34},"start":{"column":23,"line":34}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_8d280d139bce" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:19:43.265Z] [WRITER] Preparing a unit test for mutant mut_53c332d233d4 in D:\Projects\target-app
+[2026-12-23T13:20:02.704Z] [WRITER] Invoking tirion --prompt for mut_53c332d233d4
+[2026-12-23T13:20:06.517Z] [WRITER] Error in WriterAgent for mut_53c332d233d4: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_53c332d233d4.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":19,"line":47},"start":{"column":9,"line":47}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_53c332d233d4" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:20:08.351Z] [WRITER] Preparing a unit test for mutant mut_bc350a1ae359 in D:\Projects\target-app
+[2026-12-23T13:20:27.721Z] [WRITER] Invoking tirion --prompt for mut_bc350a1ae359
+[2026-12-23T13:20:32.351Z] [WRITER] Error in WriterAgent for mut_bc350a1ae359: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_bc350a1ae359.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: true.
+Mutation replacement: true.
+Mutation location: {"end":{"column":35,"line":57},"start":{"column":25,"line":57}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_bc350a1ae359" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:20:34.148Z] [WRITER] Preparing a unit test for mutant mut_41a2003a4007 in D:\Projects\target-app
+[2026-12-23T13:20:52.736Z] [WRITER] Invoking tirion --prompt for mut_41a2003a4007
+[2026-12-23T13:20:56.181Z] [WRITER] Error in WriterAgent for mut_41a2003a4007: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_41a2003a4007.
+Mutated file: src/inventoryLedger.ts. Mutator: EqualityOperator.
+Mutation description: delta > 0.
+Mutation replacement: delta > 0.
+Mutation location: {"end":{"column":35,"line":57},"start":{"column":25,"line":57}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_41a2003a4007" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:20:58.615Z] [WRITER] Preparing a unit test for mutant mut_0088f195ee4c in D:\Projects\target-app
+[2026-12-23T13:21:20.018Z] [WRITER] Invoking tirion --prompt for mut_0088f195ee4c
+[2026-12-23T13:21:27.474Z] [WRITER] Error in WriterAgent for mut_0088f195ee4c: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_0088f195ee4c.
+Mutated file: src/inventoryLedger.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":58,"line":57},"start":{"column":50,"line":57}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_0088f195ee4c" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:21:32.612Z] [WRITER] Preparing a unit test for mutant mut_669af5e097fd in D:\Projects\target-app
+[2026-12-23T13:21:43.411Z] [WRITER] Invoking tirion --prompt for mut_669af5e097fd
+[2026-12-23T13:21:47.559Z] [WRITER] Error in WriterAgent for mut_669af5e097fd: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_669af5e097fd.
+Mutated file: src/inventoryLedger.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":53,"line":64},"start":{"column":40,"line":64}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_669af5e097fd" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:21:50.286Z] [WRITER] Preparing a unit test for mutant mut_d9e1e2caff6f in D:\Projects\target-app
+[2026-12-23T13:22:08.432Z] [WRITER] Invoking tirion --prompt for mut_d9e1e2caff6f
+[2026-12-23T13:22:12.870Z] [WRITER] Error in WriterAgent for mut_d9e1e2caff6f: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_d9e1e2caff6f.
+Mutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":14,"line":67},"start":{"column":9,"line":67}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_d9e1e2caff6f" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:22:15.456Z] [WRITER] Preparing a unit test for mutant mut_5fa2cc74c302 in D:\Projects\target-app
+[2026-12-23T13:22:33.435Z] [WRITER] Invoking tirion --prompt for mut_5fa2cc74c302
+[2026-12-23T13:22:37.122Z] [WRITER] Error in WriterAgent for mut_5fa2cc74c302: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_5fa2cc74c302.
+Mutated file: src/inventoryLedger.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":34,"line":78},"start":{"column":25,"line":78}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_5fa2cc74c302" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:22:39.116Z] [WRITER] Preparing a unit test for mutant mut_67fbaf45e656 in D:\Projects\target-app
+[2026-12-23T13:22:58.452Z] [WRITER] Invoking tirion --prompt for mut_67fbaf45e656
+[2026-12-23T13:23:02.067Z] [WRITER] Error in WriterAgent for mut_67fbaf45e656: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_67fbaf45e656.
+Mutated file: src/inventoryLedger.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":49,"line":84},"start":{"column":40,"line":84}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_67fbaf45e656" in the test.
+error: no provider is configured
+  cause: choose primary credentials in this Provider profile's Authentication settings
+  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary
+
+[2026-12-23T13:23:04.560Z] [WRITER] Preparing a unit test for mutant mut_df4ccde7026b in D:\Projects\target-app
+[2026-12-23T13:23:23.459Z] [WRITER] Invoking tirion --prompt for mut_df4ccde7026b
+[2026-12-23T13:23:55.251Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:24:13.802Z] [WRITER] Preparing a unit test for mutant mut_2e04bda24332 in D:\Projects\target-app
+[2026-12-23T13:24:13.822Z] [WRITER] Invoking tirion --prompt for mut_2e04bda24332
+[2026-12-23T13:27:16.824Z] [WRITER] Error in WriterAgent for mut_2e04bda24332: Error: Tirion output contains markdown fences instead of raw test source.
+[2026-12-23T13:31:07.257Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T13:31:07.710Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T13:31:08.931Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T13:31:09.242Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T13:31:09.943Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T13:31:10.215Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T13:31:10.909Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:31:10.983Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:31:11.848Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T13:31:12.766Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:31:12.771Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:31:14.329Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T13:31:16.836Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:31:16.851Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:31:18.134Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T13:31:19.170Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:31:19.921Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:31:19.942Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:31:21.017Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T13:31:48.111Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:32:34.561Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T13:32:34.993Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T13:32:35.843Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T13:32:36.290Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T13:32:38.046Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T13:32:38.457Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T13:32:40.004Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:32:40.079Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:32:41.071Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T13:32:41.958Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:32:41.962Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:32:42.977Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T13:32:44.082Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:32:44.088Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:32:45.291Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T13:32:46.257Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:32:47.344Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T13:32:47.349Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T13:32:48.362Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T13:35:16.194Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:39:37.101Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:40:36.200Z] [WRITER] Preparing a unit test for mutant mut_4ebfd51f3079 in D:\Projects\target-app
+[2026-12-23T13:40:36.330Z] [WRITER] Invoking tirion --prompt for mut_4ebfd51f3079
+[2026-12-23T13:44:33.414Z] [WRITER] Error in WriterAgent for mut_4ebfd51f3079: Error: Tirion output contains TypeScript syntax errors.
+[2026-12-23T13:44:36.695Z] [WRITER] Preparing a unit test for mutant mut_fdb6ac83cc24 in D:\Projects\target-app
+[2026-12-23T13:44:36.711Z] [WRITER] Invoking tirion --prompt for mut_fdb6ac83cc24
+[2026-12-23T13:46:42.795Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:53:26.036Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:53:42.552Z] [WRITER] Preparing a unit test for mutant mut_6cb96b158a16 in D:\Projects\target-app
+[2026-12-23T13:53:42.569Z] [WRITER] Invoking tirion --prompt for mut_6cb96b158a16
+[2026-12-23T13:56:10.747Z] [WRITER] Error in WriterAgent for mut_6cb96b158a16: Error: Tirion output contains TypeScript syntax errors.
+[2026-12-23T13:57:55.174Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T13:58:09.520Z] [WRITER] Preparing a unit test for mutant mut_3a6f3cdee961 in D:\Projects\target-app
+[2026-12-23T13:58:09.541Z] [WRITER] Invoking tirion --prompt for mut_3a6f3cdee961
+[2026-12-23T13:59:21.369Z] [WRITER] Error in WriterAgent for mut_3a6f3cdee961: Error: Tirion output contains TypeScript syntax errors.
+[2026-12-23T13:59:23.693Z] [WRITER] Preparing a unit test for mutant mut_e0f54b435c03 in D:\Projects\target-app
+[2026-12-23T13:59:23.720Z] [WRITER] Invoking tirion --prompt for mut_e0f54b435c03
+[2026-12-23T14:03:04.301Z] [WRITER] Error in WriterAgent for mut_e0f54b435c03: Error: Tirion output contains TypeScript syntax errors.
+[2026-12-23T14:03:07.541Z] [WRITER] Preparing a unit test for mutant mut_96d12a96927b in D:\Projects\target-app
+[2026-12-23T14:03:07.555Z] [WRITER] Invoking tirion --prompt for mut_96d12a96927b
+[2026-12-23T14:04:27.311Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T14:06:24.559Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T14:06:42.382Z] [WRITER] Preparing a unit test for mutant mut_d7f8b271e333 in D:\Projects\target-app
+[2026-12-23T14:06:42.396Z] [WRITER] Invoking tirion --prompt for mut_d7f8b271e333
+[2026-12-23T14:09:51.858Z] [WRITER] Error in WriterAgent for mut_d7f8b271e333: Error: Tirion output contains TypeScript syntax errors.
+[2026-12-23T14:09:53.623Z] [WRITER] Preparing a unit test for mutant mut_5671a1b8f61f in D:\Projects\target-app
+[2026-12-23T14:09:53.638Z] [WRITER] Invoking tirion --prompt for mut_5671a1b8f61f
+[2026-12-23T14:12:47.928Z] [WRITER] Error in WriterAgent for mut_5671a1b8f61f: Error: Tirion output contains TypeScript syntax errors.
+[2026-12-23T14:13:49.445Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T14:15:23.212Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T14:15:41.781Z] [WRITER] Preparing a unit test for mutant mut_d96a6caaa63b in D:\Projects\target-app
+[2026-12-23T14:15:41.802Z] [WRITER] Invoking tirion --prompt for mut_d96a6caaa63b
+[2026-12-23T14:31:57.228Z] [WRITER] Error in WriterAgent for mut_d96a6caaa63b: Error: Tirion output contains TypeScript syntax errors:
+Line 14, Column 2: Module declaration names may only use ' or " quoted strings.
+[2026-12-23T14:31:59.399Z] [WRITER] Preparing a unit test for mutant mut_c41e731bcd74 in D:\Projects\target-app
+[2026-12-23T14:31:59.412Z] [WRITER] Invoking tirion --prompt for mut_c41e731bcd74
+[2026-12-23T14:34:10.722Z] [WRITER] Error in WriterAgent for mut_c41e731bcd74: Error: Tirion output contains TypeScript syntax errors:
+Line 46, Column 2: Module declaration names may only use ' or " quoted strings.
+[2026-12-23T14:34:13.963Z] [WRITER] Preparing a unit test for mutant mut_feb41f320321 in D:\Projects\target-app
+[2026-12-23T14:34:14.006Z] [WRITER] Invoking tirion --prompt for mut_feb41f320321
+[2026-12-23T14:35:59.644Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T14:36:22.652Z] [WRITER] Preparing a unit test for mutant mut_26d82beb767e in D:\Projects\target-app
+[2026-12-23T14:36:22.672Z] [WRITER] Invoking tirion --prompt for mut_26d82beb767e
+[2026-12-23T14:37:19.696Z] [WRITER] Tirion rate limit for mut_26d82beb767e; retrying after 25000ms
+[2026-12-23T14:37:44.727Z] [WRITER] Invoking tirion --prompt for mut_26d82beb767e
+[2026-12-23T14:38:03.788Z] [WRITER] Tirion rate limit for mut_26d82beb767e; retrying after 50000ms
+[2026-12-23T14:38:53.823Z] [WRITER] Invoking tirion --prompt for mut_26d82beb767e
+[2026-12-23T14:39:33.268Z] [WRITER] Tirion rate limit for mut_26d82beb767e; retrying after 100000ms
+[2026-12-23T14:41:13.299Z] [WRITER] Invoking tirion --prompt for mut_26d82beb767e
+[2026-12-23T14:42:01.906Z] [WRITER] Tirion rate limit for mut_26d82beb767e; retrying after 200000ms
+[2026-12-23T14:45:21.943Z] [WRITER] Invoking tirion --prompt for mut_26d82beb767e
+[2026-12-23T14:45:38.376Z] [WRITER] Tirion rate limit for mut_26d82beb767e; retrying after 300000ms
+[2026-12-23T14:50:38.456Z] [WRITER] Invoking tirion --prompt for mut_26d82beb767e
+[2026-12-23T14:51:56.866Z] [WRITER] Error in WriterAgent for mut_26d82beb767e: Error: Tirion rate-limit retry limit (5) reached.
+[2026-12-23T14:52:03.107Z] [WRITER] Preparing a unit test for mutant mut_9a3832074064 in D:\Projects\target-app
+[2026-12-23T14:52:03.133Z] [WRITER] Invoking tirion --prompt for mut_9a3832074064
+[2026-12-23T14:52:44.894Z] [WRITER] Tirion rate limit for mut_9a3832074064; retrying after 25000ms
+[2026-12-23T14:53:09.941Z] [WRITER] Invoking tirion --prompt for mut_9a3832074064
+[2026-12-23T14:53:24.113Z] [WRITER] Tirion rate limit for mut_9a3832074064; retrying after 50000ms
+[2026-12-23T14:54:14.184Z] [WRITER] Invoking tirion --prompt for mut_9a3832074064
+[2026-12-23T14:54:23.545Z] [WRITER] Tirion rate limit for mut_9a3832074064; retrying after 100000ms
+[2026-12-23T14:56:03.584Z] [WRITER] Invoking tirion --prompt for mut_9a3832074064
+[2026-12-23T14:56:11.989Z] [WRITER] Tirion rate limit for mut_9a3832074064; retrying after 200000ms
+[2026-12-23T14:59:32.028Z] [WRITER] Invoking tirion --prompt for mut_9a3832074064
+[2026-12-23T14:59:40.522Z] [WRITER] Tirion rate limit for mut_9a3832074064; retrying after 300000ms
+[2026-12-23T15:04:40.584Z] [WRITER] Invoking tirion --prompt for mut_9a3832074064
+[2026-12-23T15:04:49.512Z] [WRITER] Error in WriterAgent for mut_9a3832074064: Error: Tirion rate-limit retry limit (5) reached.
+[2026-12-23T15:04:51.472Z] [WRITER] Preparing a unit test for mutant mut_e5b64b2f25a7 in D:\Projects\target-app
+[2026-12-23T15:05:05.580Z] [WRITER] Invoking tirion --prompt for mut_e5b64b2f25a7
+[2026-12-23T15:05:12.234Z] [WRITER] Tirion rate limit for mut_e5b64b2f25a7; retrying after 25000ms
+[2026-12-23T15:05:37.247Z] [WRITER] Invoking tirion --prompt for mut_e5b64b2f25a7
+[2026-12-23T15:05:43.480Z] [WRITER] Tirion rate limit for mut_e5b64b2f25a7; retrying after 50000ms
+[2026-12-23T15:06:33.505Z] [WRITER] Invoking tirion --prompt for mut_e5b64b2f25a7
+[2026-12-23T15:06:44.296Z] [WRITER] Tirion rate limit for mut_e5b64b2f25a7; retrying after 100000ms
+[2026-12-23T15:08:24.336Z] [WRITER] Invoking tirion --prompt for mut_e5b64b2f25a7
+[2026-12-23T15:08:34.295Z] [WRITER] Tirion rate limit for mut_e5b64b2f25a7; retrying after 200000ms
+[2026-12-23T15:11:54.330Z] [WRITER] Invoking tirion --prompt for mut_e5b64b2f25a7
+[2026-12-23T15:12:02.717Z] [WRITER] Tirion rate limit for mut_e5b64b2f25a7; retrying after 300000ms
+[2026-12-23T15:17:02.764Z] [WRITER] Invoking tirion --prompt for mut_e5b64b2f25a7
+[2026-12-23T15:17:10.840Z] [WRITER] Error in WriterAgent for mut_e5b64b2f25a7: Error: Tirion rate-limit retry limit (5) reached.
+[2026-12-23T15:17:12.709Z] [WRITER] Preparing a unit test for mutant mut_af03ee7dc9ab in D:\Projects\target-app
+[2026-12-23T15:17:27.773Z] [WRITER] Invoking tirion --prompt for mut_af03ee7dc9ab
+[2026-12-23T15:17:35.077Z] [WRITER] Error in WriterAgent for mut_af03ee7dc9ab: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_af03ee7dc9ab.
+Mutated file: src/retryPolicy.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":76,"line":11},"start":{"column":54,"line":11}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_af03ee7dc9ab" in the test.
+tirion: session sess_a9bc66ca97cfadf1
+tirion: failed after 1s, no tool calls, gemma3:4b, session sess_a9bc66ca97cfadf1
+error: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support
+  next: retry it in the session with `tirion --resume sess_a9bc66ca97cfadf1`
+
+[2026-12-23T15:17:37.014Z] [WRITER] Preparing a unit test for mutant mut_39a855a6eec1 in D:\Projects\target-app
+[2026-12-23T15:17:52.778Z] [WRITER] Invoking tirion --prompt for mut_39a855a6eec1
+[2026-12-23T15:17:59.481Z] [WRITER] Error in WriterAgent for mut_39a855a6eec1: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_39a855a6eec1.
+Mutated file: src/retryPolicy.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":73,"line":12},"start":{"column":50,"line":12}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_39a855a6eec1" in the test.
+tirion: session sess_1f8455cb82d746af
+tirion: failed after 1s, no tool calls, gemma3:4b, session sess_1f8455cb82d746af
+error: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support
+  next: retry it in the session with `tirion --resume sess_1f8455cb82d746af`
+
+[2026-12-23T15:18:01.400Z] [WRITER] Preparing a unit test for mutant mut_615aff839023 in D:\Projects\target-app
+[2026-12-23T15:18:17.792Z] [WRITER] Invoking tirion --prompt for mut_615aff839023
+[2026-12-23T15:18:24.230Z] [WRITER] Error in WriterAgent for mut_615aff839023: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_615aff839023.
+Mutated file: src/retryPolicy.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":117,"line":13},"start":{"column":23,"line":13}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_615aff839023" in the test.
+tirion: session sess_572399b92759b1e8
+tirion: failed after 1s, no tool calls, gemma3:4b, session sess_572399b92759b1e8
+error: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support
+  next: retry it in the session with `tirion --resume sess_572399b92759b1e8`
+
+[2026-12-23T15:18:26.044Z] [WRITER] Preparing a unit test for mutant mut_700f1861c934 in D:\Projects\target-app
+[2026-12-23T15:18:42.805Z] [WRITER] Invoking tirion --prompt for mut_700f1861c934
+[2026-12-23T15:18:49.321Z] [WRITER] Error in WriterAgent for mut_700f1861c934: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_700f1861c934.
+Mutated file: src/retryPolicy.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":73,"line":16},"start":{"column":9,"line":15}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_700f1861c934" in the test.
+tirion: session sess_4237e4a24c802738
+tirion: failed after 1s, no tool calls, gemma3:4b, session sess_4237e4a24c802738
+error: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support
+  next: retry it in the session with `tirion --resume sess_4237e4a24c802738`
+
+[2026-12-23T15:18:51.306Z] [WRITER] Preparing a unit test for mutant mut_40b3837dbbdd in D:\Projects\target-app
+[2026-12-23T15:19:07.820Z] [WRITER] Invoking tirion --prompt for mut_40b3837dbbdd
+[2026-12-23T15:19:15.603Z] [WRITER] Error in WriterAgent for mut_40b3837dbbdd: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_40b3837dbbdd.
+Mutated file: src/retryPolicy.ts. Mutator: LogicalOperator.
+Mutation description: !Number.isFinite(options.maxDelayMs) && options.maxDelayMs < 0.
+Mutation replacement: !Number.isFinite(options.maxDelayMs) && options.maxDelayMs < 0.
+Mutation location: {"end":{"column":72,"line":16},"start":{"column":10,"line":16}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_40b3837dbbdd" in the test.
+tirion: session sess_397f7e0b6ad9d070
+tirion: failed after 1s, no tool calls, gemma3:4b, session sess_397f7e0b6ad9d070
+error: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support
+  next: retry it in the session with `tirion --resume sess_397f7e0b6ad9d070`
+
+[2026-12-23T15:19:17.583Z] [WRITER] Preparing a unit test for mutant mut_71b0554bb06f in D:\Projects\target-app
+[2026-12-23T15:19:32.823Z] [WRITER] Invoking tirion --prompt for mut_71b0554bb06f
+[2026-12-23T15:19:39.610Z] [WRITER] Error in WriterAgent for mut_71b0554bb06f: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_71b0554bb06f.
+Mutated file: src/retryPolicy.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":72,"line":16},"start":{"column":50,"line":16}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_71b0554bb06f" in the test.
+tirion: session sess_cb6b063b63cecb4f
+tirion: failed after 1s, no tool calls, gemma3:4b, session sess_cb6b063b63cecb4f
+error: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support
+  next: retry it in the session with `tirion --resume sess_cb6b063b63cecb4f`
+
+[2026-12-23T15:19:41.948Z] [WRITER] Preparing a unit test for mutant mut_77bfc28f1e8c in D:\Projects\target-app
+[2026-12-23T15:19:57.839Z] [WRITER] Invoking tirion --prompt for mut_77bfc28f1e8c
+[2026-12-23T15:20:07.279Z] [WRITER] Error in WriterAgent for mut_77bfc28f1e8c: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_77bfc28f1e8c.
+Mutated file: src/retryPolicy.ts. Mutator: EqualityOperator.
+Mutation description: options.maxDelayMs <= 0.
+Mutation replacement: options.maxDelayMs <= 0.
+Mutation location: {"end":{"column":72,"line":16},"start":{"column":50,"line":16}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_77bfc28f1e8c" in the test.
+tirion: session sess_e8a97bb730e1c7f4
+tirion: failed after 1s, no tool calls, gemma3:4b, session sess_e8a97bb730e1c7f4
+error: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support
+  next: retry it in the session with `tirion --resume sess_e8a97bb730e1c7f4`
+
+[2026-12-23T15:20:09.295Z] [WRITER] Preparing a unit test for mutant mut_6b29c156c34c in D:\Projects\target-app
+[2026-12-23T15:20:22.841Z] [WRITER] Invoking tirion --prompt for mut_6b29c156c34c
+[2026-12-23T15:20:29.768Z] [WRITER] Error in WriterAgent for mut_6b29c156c34c: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_6b29c156c34c.
+Mutated file: src/retryPolicy.ts. Mutator: StringLiteral.
+Mutation description: "".
+Mutation replacement: "".
+Mutation location: {"end":{"column":72,"line":21},"start":{"column":23,"line":21}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_6b29c156c34c" in the test.
+tirion: session sess_ae483a56ac89f42e
+tirion: failed after 1s, no tool calls, gemma3:4b, session sess_ae483a56ac89f42e
+error: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support
+  next: retry it in the session with `tirion --resume sess_ae483a56ac89f42e`
+
+[2026-12-23T15:20:32.138Z] [WRITER] Preparing a unit test for mutant mut_9b07347a87ed in D:\Projects\target-app
+[2026-12-23T15:20:47.861Z] [WRITER] Invoking tirion --prompt for mut_9b07347a87ed
+[2026-12-23T15:42:09.558Z] [WRITER] Successfully wrote unit test to D:\Projects\target-app\tests\test_mut_9b07347a87ed.test.ts
+[2026-12-23T15:42:12.332Z] [WARDEN] Inspecting mutant/mut_9b07347a87ed against main with deterministic AST policies.
+[2026-12-23T15:42:13.097Z] [WARDEN] Warden approved mutant/mut_9b07347a87ed: tests/test_mut_9b07347a87ed.test.ts
+[2026-12-23T16:01:13.856Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T16:01:16.430Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T16:01:18.482Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T16:01:18.727Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T16:01:19.371Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T16:01:19.604Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T16:01:20.203Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T16:01:20.262Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T16:01:21.117Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T16:01:21.679Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T16:01:21.683Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T16:01:22.383Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T16:01:22.937Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T16:01:22.940Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T16:01:23.772Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T16:01:24.297Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T16:01:24.871Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T16:01:24.902Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T16:01:25.563Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T16:01:45.288Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T16:02:07.643Z] [WRITER] Preparing a unit test for mutant mut_84dd6e86ec45 in D:\Projects\target-app
+[2026-12-23T16:02:07.675Z] [WRITER] Invoking tirion --prompt for mut_84dd6e86ec45
+[2026-12-23T16:10:15.647Z] [WRITER] Error in WriterAgent for mut_84dd6e86ec45: Error: Tirion output contains TypeScript syntax errors:
+Line 2, Column 1: Unexpected keyword or identifier.
+Line 2, Column 3: Unexpected keyword or identifier.
+Line 2, Column 9: Unexpected keyword or identifier.
+Line 2, Column 12: Unexpected keyword or identifier.
+Line 2, Column 28: '(' expected.
+Line 2, Column 32: ';' expected.
+Line 2, Column 38: ';' expected.
+Line 2, Column 66: ')' expected.
+Line 2, Column 76: Unexpected keyword or identifier.
+Line 2, Column 96: ';' expected.
+Line 2, Column 163: ';' expected.
+Line 2, Column 166: Unexpected keyword or identifier.
+Line 2, Column 172: Module declaration names may only use ' or " quoted strings.
+Line 2, Column 191: Unexpected keyword or identifier.
+Line 2, Column 194: Unexpected keyword or identifier.
+Line 2, Column 199: Unexpected keyword or identifier.
+Line 2, Column 207: Unexpected keyword or identifier.
+Line 2, Column 211: Unexpected keyword or identifier.
+Line 2, Column 254: Unterminated string literal.
+Line 4, Column 1: Unexpected keyword or identifier.
+Line 4, Column 67: Unterminated string literal.
+Line 8, Column 1: Unknown keyword or identifier. Did you mean 'this'?
+Line 8, Column 6: Unexpected keyword or identifier.
+Line 8, Column 11: Unexpected keyword or identifier.
+Line 8, Column 16: Unexpected keyword or identifier.
+Line 8, Column 19: Unexpected keyword or identifier.
+Line 8, Column 30: Unexpected keyword or identifier.
+Line 8, Column 34: Unexpected keyword or identifier.
+Line 8, Column 41: Unexpected keyword or identifier.
+Line 8, Column 46: Unexpected keyword or identifier.
+Line 8, Column 50: Unexpected keyword or identifier.
+Line 8, Column 59: Unknown keyword or identifier. Did you mean 'with'?
+Line 8, Column 66: Unexpected keyword or identifier.
+Line 8, Column 75: Identifier expected.
+[2026-12-23T16:10:18.238Z] [WRITER] Preparing a unit test for mutant mut_c358610df76c in D:\Projects\target-app
+[2026-12-23T16:10:18.254Z] [WRITER] Invoking tirion --prompt for mut_c358610df76c
+[2026-12-23T16:32:30.256Z] [WRITER] Error in WriterAgent for mut_c358610df76c: Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_c358610df76c.
+Mutated file: src/retryPolicy.ts. Mutator: ConditionalExpression.
+Mutation description: false.
+Mutation replacement: false.
+Mutation location: {"end":{"column":71,"line":32},"start":{"column":9,"line":32}}.
+Return only complete test source code. Do not modify production files or any files directly.
+Include the exact comment "NIGHTGATE_MUTANT_ID: mut_c358610df76c" in the test.
+tirion: session sess_f117f0460f567781
+warning: Run warning: ollama/qwen2.5:3b: Ollama runs part of this model on the CPU at the context window Tirion asks for, so reading each prompt takes several times longer. A smaller Context window (`num_ctx`) for this Ollama Provider profile in /config may fit it on the GPU.
+tirion: failed after 22m 01s, no tool calls, qwen2.5:3b, session sess_f117f0460f567781
+error: provider stream failed: idle timeout waiting for model stream after 1200000ms; try again
+  next: retry it in the session with `tirion --resume sess_f117f0460f567781`
+
+[2026-12-23T16:32:40.791Z] [WRITER] Preparing a unit test for mutant mut_7af31547afb2 in D:\Projects\target-app
+[2026-12-23T16:32:40.826Z] [WRITER] Invoking tirion --prompt for mut_7af31547afb2
+[2026-12-23T17:59:28.438Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T18:01:37.327Z] [SCOUT] Running final npx stryker run in D:\Projects\target-app
+[2026-12-23T18:12:06.839Z] [SCOUT] Final Stryker score 66.35% (623/939 mutants killed)
+[2026-12-23T18:12:07.419Z] [ORCHESTRATOR] NightGate orchestration completed successfully.
+[2026-12-23T18:20:01.255Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T18:20:30.095Z] [ORCHESTRATOR] NightGate orchestration completed successfully.

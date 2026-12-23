@@ -1,0 +1,657 @@
+[
+  {
+    "mutantId": "mut_c63c9eeccc5f",
+    "startedAt": "2026-12-23T12:27:39.556Z",
+    "durationMs": 8759,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_c63c9eeccc5f.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: true.\nMutation replacement: true.\nMutation location: {\"end\":{\"column\":34,\"line\":19},\"start\":{\"column\":9,\"line\":19}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_c63c9eeccc5f\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_a8d6d75ca13dfc26\ntirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,035 input and 1 output tokens, $0.000509, session sess_a8d6d75ca13dfc26\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_a8d6d75ca13dfc26`\n"
+  },
+  {
+    "mutantId": "mut_8c043acd884e",
+    "startedAt": "2026-12-23T12:27:49.801Z",
+    "durationMs": 21373,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_8c043acd884e.\nMutated file: src/inputSanitizer.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":34,\"line\":19},\"start\":{\"column\":26,\"line\":19}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_8c043acd884e\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_4bdd5ca28a031554\ntirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,036 input and 1 output tokens, $0.000510, session sess_4bdd5ca28a031554\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_4bdd5ca28a031554`\n"
+  },
+  {
+    "mutantId": "mut_5957c5b9a78e",
+    "startedAt": "2026-12-23T12:28:12.788Z",
+    "durationMs": 22970,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_5957c5b9a78e.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: true.\nMutation replacement: true.\nMutation location: {\"end\":{\"column\":28,\"line\":28},\"start\":{\"column\":9,\"line\":28}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_5957c5b9a78e\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_b2de49c53a0f0f07\ntirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,041 input and 1 output tokens, $0.000511, session sess_b2de49c53a0f0f07\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_b2de49c53a0f0f07`\n"
+  },
+  {
+    "mutantId": "mut_3e0ddcc5111e",
+    "startedAt": "2026-12-23T12:28:37.241Z",
+    "durationMs": 24828,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_3e0ddcc5111e.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: true.\nMutation replacement: true.\nMutation location: {\"end\":{\"column\":27,\"line\":32},\"start\":{\"column\":9,\"line\":32}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_3e0ddcc5111e\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_9db2559681a87f71\ntirion: failed after 3s, no tool calls, gemini-2.5-flash, 2,037 input and 1 output tokens, $0.000510, session sess_9db2559681a87f71\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_9db2559681a87f71`\n"
+  },
+  {
+    "mutantId": "mut_4267cdae9e89",
+    "startedAt": "2026-12-23T12:29:03.755Z",
+    "durationMs": 22400,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_4267cdae9e89.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: true.\nMutation replacement: true.\nMutation location: {\"end\":{\"column\":58,\"line\":33},\"start\":{\"column\":31,\"line\":33}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_4267cdae9e89\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_dc085a5ba39c565b\ntirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,040 input and 1 output tokens, $0.000511, session sess_dc085a5ba39c565b\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_dc085a5ba39c565b`\n"
+  },
+  {
+    "mutantId": "mut_bc28bab0d9d9",
+    "startedAt": "2026-12-23T12:29:27.771Z",
+    "durationMs": 23467,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_bc28bab0d9d9.\nMutated file: src/inputSanitizer.ts. Mutator: EqualityOperator.\nMutation description: opts.allowedTags.length >= 0.\nMutation replacement: opts.allowedTags.length >= 0.\nMutation location: {\"end\":{\"column\":58,\"line\":33},\"start\":{\"column\":31,\"line\":33}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_bc28bab0d9d9\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_60fe9e316d152837\ntirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,052 input and 1 output tokens, $0.000514, session sess_60fe9e316d152837\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_60fe9e316d152837`\n"
+  },
+  {
+    "mutantId": "mut_ca96c6bc733f",
+    "startedAt": "2026-12-23T12:29:53.638Z",
+    "durationMs": 22767,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_ca96c6bc733f.\nMutated file: src/inputSanitizer.ts. Mutator: Regex.\nMutation description: /<\\/?([a-zA-Z0-9])[^>]*>/g.\nMutation replacement: /<\\/?([a-zA-Z0-9])[^>]*>/g.\nMutation location: {\"end\":{\"column\":53,\"line\":34},\"start\":{\"column\":26,\"line\":34}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_ca96c6bc733f\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_799306b55c3d9ff5\ntirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,071 input and 1 output tokens, $0.000518, session sess_799306b55c3d9ff5\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_799306b55c3d9ff5`\n"
+  },
+  {
+    "mutantId": "mut_c76491fd6cad",
+    "startedAt": "2026-12-23T12:30:17.996Z",
+    "durationMs": 25627,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_c76491fd6cad.\nMutated file: src/inputSanitizer.ts. Mutator: Regex.\nMutation description: /<\\/?([a-zA-Z0-9]+)[^>]>/g.\nMutation replacement: /<\\/?([a-zA-Z0-9]+)[^>]>/g.\nMutation location: {\"end\":{\"column\":53,\"line\":34},\"start\":{\"column\":26,\"line\":34}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_c76491fd6cad\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_f5a9414470383151\ntirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session\ntirion: failed after 5s, no tool calls, gemini-2.5-flash, 2,069 input and 1 output tokens, $0.000518, session sess_f5a9414470383151\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_f5a9414470383151`\n"
+  },
+  {
+    "mutantId": "mut_20c9ad732e7e",
+    "startedAt": "2026-12-23T12:30:44.930Z",
+    "durationMs": 24999,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_20c9ad732e7e.\nMutated file: src/inputSanitizer.ts. Mutator: Regex.\nMutation description: /<\\/?([a-zA-Z0-9]+)[>]*>/g.\nMutation replacement: /<\\/?([a-zA-Z0-9]+)[>]*>/g.\nMutation location: {\"end\":{\"column\":53,\"line\":34},\"start\":{\"column\":26,\"line\":34}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_20c9ad732e7e\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_b16ffa55b5970e58\ntirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session\ntirion: failed after 6s, no tool calls, gemini-2.5-flash, 2,073 input and 1 output tokens, $0.000519, session sess_b16ffa55b5970e58\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_b16ffa55b5970e58`\n"
+  },
+  {
+    "mutantId": "mut_2466ee693d46",
+    "startedAt": "2026-12-23T12:31:11.227Z",
+    "durationMs": 20387,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_2466ee693d46.\nMutated file: src/inputSanitizer.ts. Mutator: MethodExpression.\nMutation description: opts.allowedTags!.every(tag => tag.toLowerCase() === tagName.toLowerCase()).\nMutation replacement: opts.allowedTags!.every(tag => tag.toLowerCase() === tagName.toLowerCase()).\nMutation location: {\"end\":{\"column\":92,\"line\":36},\"start\":{\"column\":18,\"line\":36}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_2466ee693d46\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_7f5ddd0486419c92\ntirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,072 input and 1 output tokens, $0.000519, session sess_7f5ddd0486419c92\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_7f5ddd0486419c92`\n"
+  },
+  {
+    "mutantId": "mut_285d2ae8fae0",
+    "startedAt": "2026-12-23T12:31:33.210Z",
+    "durationMs": 24390,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_285d2ae8fae0.\nMutated file: src/inputSanitizer.ts. Mutator: Regex.\nMutation description: /<[^>]*>/gm.\nMutation replacement: /<[^>]*>/gm.\nMutation location: {\"end\":{\"column\":45,\"line\":39},\"start\":{\"column\":33,\"line\":39}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_285d2ae8fae0\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_10e993f8c4988521\ntirion: failed after 3s, no tool calls, gemini-2.5-flash, 2,049 input and 1 output tokens, $0.000513, session sess_10e993f8c4988521\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_10e993f8c4988521`\n"
+  },
+  {
+    "mutantId": "mut_847b881bda85",
+    "startedAt": "2026-12-23T12:32:05.018Z",
+    "durationMs": 18962,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_847b881bda85.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: true.\nMutation replacement: true.\nMutation location: {\"end\":{\"column\":23,\"line\":43},\"start\":{\"column\":9,\"line\":43}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_847b881bda85\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_23740fc05ffb1c2c\ntirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session\ntirion: failed after 4s, no tool calls, gemini-2.5-flash, 2,039 input and 1 output tokens, $0.000510, session sess_23740fc05ffb1c2c\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_23740fc05ffb1c2c`\n"
+  },
+  {
+    "mutantId": "mut_a44ac021acc1",
+    "startedAt": "2026-12-23T12:32:25.432Z",
+    "durationMs": 22976,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_a44ac021acc1.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: true.\nMutation replacement: true.\nMutation location: {\"end\":{\"column\":37,\"line\":50},\"start\":{\"column\":9,\"line\":50}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_a44ac021acc1\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_7fa33d3338d1526e\ntirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session\ntirion: failed after 4s, no tool calls, gemini-2.5-flash, 2,035 input and 1 output tokens, $0.000509, session sess_7fa33d3338d1526e\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_7fa33d3338d1526e`\n"
+  },
+  {
+    "mutantId": "mut_13a035605520",
+    "startedAt": "2026-12-23T12:32:49.979Z",
+    "durationMs": 50697,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_13a035605520.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: true.\nMutation replacement: true.\nMutation location: {\"end\":{\"column\":41,\"line\":51},\"start\":{\"column\":11,\"line\":51}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_13a035605520\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_f4bc07bdf367adce\ntirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session\ntirion: failed after 31s, no tool calls, gemini-2.5-flash, session sess_f4bc07bdf367adce\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_f4bc07bdf367adce`\n"
+  },
+  {
+    "mutantId": "mut_b49531c3886d",
+    "startedAt": "2026-12-23T12:33:41.851Z",
+    "durationMs": 7771,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_b49531c3886d.\nMutated file: src/inputSanitizer.ts. Mutator: EqualityOperator.\nMutation description: result.length >= opts.maxLength.\nMutation replacement: result.length >= opts.maxLength.\nMutation location: {\"end\":{\"column\":41,\"line\":51},\"start\":{\"column\":11,\"line\":51}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_b49531c3886d\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_4462cefe123596ca\ntirion: failed after 3s, no tool calls, gemini-2.5-flash, 2,054 input and 1 output tokens, $0.000514, session sess_4462cefe123596ca\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_4462cefe123596ca`\n"
+  },
+  {
+    "mutantId": "mut_8c763e9dbb46",
+    "startedAt": "2026-12-23T12:33:51.193Z",
+    "durationMs": 23454,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_8c763e9dbb46.\nMutated file: src/inputSanitizer.ts. Mutator: ObjectLiteral.\nMutation description: {}.\nMutation replacement: {}.\nMutation location: {\"end\":{\"column\":95,\"line\":63},\"start\":{\"column\":50,\"line\":63}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_8c763e9dbb46\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_d06fa20e4ebd93c1\ntirion: failed after 2s, no tool calls, gemini-2.5-flash, 2,040 input and 1 output tokens, $0.000511, session sess_d06fa20e4ebd93c1\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_d06fa20e4ebd93c1`\n"
+  },
+  {
+    "mutantId": "mut_cc85cf66c00d",
+    "startedAt": "2026-12-23T12:34:16.089Z",
+    "durationMs": 24716,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_cc85cf66c00d.\nMutated file: src/inputSanitizer.ts. Mutator: BooleanLiteral.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":93,\"line\":63},\"start\":{\"column\":89,\"line\":63}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_cc85cf66c00d\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_006e852371ecb482\ntirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session\ntirion: failed after 4s, no tool calls, gemini-2.5-flash, 2,038 input and 1 output tokens, $0.000510, session sess_006e852371ecb482\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_006e852371ecb482`\n"
+  },
+  {
+    "mutantId": "mut_8136b647b972",
+    "startedAt": "2026-12-23T12:34:42.163Z",
+    "durationMs": 33022,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_8136b647b972.\nMutated file: src/inputSanitizer.ts. Mutator: Regex.\nMutation description: /[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.\nMutation replacement: /[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.\nMutation location: {\"end\":{\"column\":52,\"line\":64},\"start\":{\"column\":24,\"line\":64}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_8136b647b972\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_f8123767fa0ce30f\ntirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session\ntirion: failed after 13s, no tool calls, gemini-2.5-flash, 2,069 input and 1 output tokens, $0.000518, session sess_f8123767fa0ce30f\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_f8123767fa0ce30f`\n"
+  },
+  {
+    "mutantId": "mut_917d98e5db66",
+    "startedAt": "2026-12-23T12:35:18.099Z",
+    "durationMs": 18569,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_917d98e5db66.\nMutated file: src/inputSanitizer.ts. Mutator: Regex.\nMutation description: /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+/.\nMutation replacement: /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+/.\nMutation location: {\"end\":{\"column\":52,\"line\":64},\"start\":{\"column\":24,\"line\":64}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_917d98e5db66\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_25cfd79a13bf8a9a\ntirion: failed after 4s, no tool calls, gemini-2.5-flash, 2,069 input and 1 output tokens, $0.000518, session sess_25cfd79a13bf8a9a\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_25cfd79a13bf8a9a`\n"
+  },
+  {
+    "mutantId": "mut_daaca037def2",
+    "startedAt": "2026-12-23T12:35:38.529Z",
+    "durationMs": 17495,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_daaca037def2.\nMutated file: src/inputSanitizer.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":64,\"line\":66},\"start\":{\"column\":23,\"line\":66}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_daaca037def2\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_aff3ab765accc3de\ntirion: failed after 3s, no tool calls, gemini-2.5-flash, 2,030 input and 1 output tokens, $0.000508, session sess_aff3ab765accc3de\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_aff3ab765accc3de`\n"
+  },
+  {
+    "mutantId": "mut_5fb805929be5",
+    "startedAt": "2026-12-23T12:35:57.826Z",
+    "durationMs": 24403,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_5fb805929be5.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":40,\"line\":72},\"start\":{\"column\":9,\"line\":72}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_5fb805929be5\" in the test.\nwarning: gemini-2.5-flash is a bundled Gemini 2.5 model that Google is retiring on 2026-10-16; switch to a Gemini 3.x model before then (model_profiles.gemini-2-5-flash.base_model)\ntirion: session sess_92df34c2b647b8ac\ntirion: Waiting for the memory pass to end; ctrl+c stops waiting and closes the session\ntirion: failed after 5s, no tool calls, gemini-2.5-flash, 2,037 input and 1 output tokens, $0.000510, session sess_92df34c2b647b8ac\nerror: provider request failed: Google rejected request (NOT_FOUND): This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\n  next: retry it in the session with `tirion --resume sess_92df34c2b647b8ac`\n"
+  },
+  {
+    "mutantId": "mut_1c2eecf440b3",
+    "startedAt": "2026-12-23T12:36:23.724Z",
+    "durationMs": 71886,
+    "retries": 1,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_1c2eecf440b3.\nMutated file: src/inputSanitizer.ts. Mutator: LogicalOperator.\nMutation description: !obj && typeof obj !== 'object'.\nMutation replacement: !obj && typeof obj !== 'object'.\nMutation location: {\"end\":{\"column\":40,\"line\":72},\"start\":{\"column\":9,\"line\":72}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_1c2eecf440b3\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_f3ef1f5fd265",
+    "startedAt": "2026-12-23T12:37:36.943Z",
+    "durationMs": 23414,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_f3ef1f5fd265.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":40,\"line\":72},\"start\":{\"column\":17,\"line\":72}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_f3ef1f5fd265\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_cd85a9b05d05",
+    "startedAt": "2026-12-23T12:38:01.520Z",
+    "durationMs": 23955,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_cd85a9b05d05.\nMutated file: src/inputSanitizer.ts. Mutator: ObjectLiteral.\nMutation description: {}.\nMutation replacement: {}.\nMutation location: {\"end\":{\"column\":64,\"line\":76},\"start\":{\"column\":26,\"line\":76}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_cd85a9b05d05\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_9ef775fa6db5",
+    "startedAt": "2026-12-23T12:38:26.550Z",
+    "durationMs": 25089,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_9ef775fa6db5.\nMutated file: src/inputSanitizer.ts. Mutator: StringLiteral.\nMutation description: ``.\nMutation replacement: ``.\nMutation location: {\"end\":{\"column\":51,\"line\":111},\"start\":{\"column\":25,\"line\":111}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_9ef775fa6db5\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_463086ba86e9",
+    "startedAt": "2026-12-23T12:38:54.612Z",
+    "durationMs": 21010,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_463086ba86e9.\nMutated file: src/inputSanitizer.ts. Mutator: LogicalOperator.\nMutation description: !Array.isArray(options.allowedTags) && options.allowedTags.some(tag => typeof tag !== 'string').\nMutation replacement: !Array.isArray(options.allowedTags) && options.allowedTags.some(tag => typeof tag !== 'string').\nMutation location: {\"end\":{\"column\":105,\"line\":115},\"start\":{\"column\":10,\"line\":115}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_463086ba86e9\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_214cc7277437",
+    "startedAt": "2026-12-23T12:39:17.556Z",
+    "durationMs": 26846,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_214cc7277437.\nMutated file: src/inputSanitizer.ts. Mutator: MethodExpression.\nMutation description: options.allowedTags.every(tag => typeof tag !== 'string').\nMutation replacement: options.allowedTags.every(tag => typeof tag !== 'string').\nMutation location: {\"end\":{\"column\":105,\"line\":115},\"start\":{\"column\":49,\"line\":115}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_214cc7277437\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_d2ca4173d5bb",
+    "startedAt": "2026-12-23T12:39:46.544Z",
+    "durationMs": 20067,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_d2ca4173d5bb.\nMutated file: src/inputSanitizer.ts. Mutator: ArrowFunction.\nMutation description: () => undefined.\nMutation replacement: () => undefined.\nMutation location: {\"end\":{\"column\":104,\"line\":115},\"start\":{\"column\":74,\"line\":115}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_d2ca4173d5bb\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_6b97d6dc3934",
+    "startedAt": "2026-12-23T12:40:08.435Z",
+    "durationMs": 22735,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_6b97d6dc3934.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":104,\"line\":115},\"start\":{\"column\":81,\"line\":115}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_6b97d6dc3934\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_66201c39639f",
+    "startedAt": "2026-12-23T13:10:24.304Z",
+    "durationMs": 4334,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_66201c39639f.\nMutated file: src/inputSanitizer.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":70,\"line\":120},\"start\":{\"column\":23,\"line\":120}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_66201c39639f\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_db23e61cbc50",
+    "startedAt": "2026-12-23T13:10:30.339Z",
+    "durationMs": 21970,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_db23e61cbc50.\nMutated file: src/inputSanitizer.ts. Mutator: BlockStatement.\nMutation description: {}.\nMutation replacement: {}.\nMutation location: {\"end\":{\"column\":4,\"line\":12},\"start\":{\"column\":105,\"line\":10}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_db23e61cbc50\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_9905365f0fa4",
+    "startedAt": "2026-12-23T13:10:53.887Z",
+    "durationMs": 26451,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_9905365f0fa4.\nMutated file: src/inputSanitizer.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":106,\"line\":115},\"start\":{\"column\":9,\"line\":114}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_9905365f0fa4\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_c6aa69336e0a",
+    "startedAt": "2026-12-23T13:11:22.383Z",
+    "durationMs": 20012,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_c6aa69336e0a.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":42,\"line\":20},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_c6aa69336e0a\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_55d27e3deb34",
+    "startedAt": "2026-12-23T13:11:44.022Z",
+    "durationMs": 23596,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_55d27e3deb34.\nMutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.\nMutation description: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity) || !this.isNonNegativeSafeInteger(record.reserved) || !this.isNonNegativeSafeInteger(record.reorderLevel)) && record.reserved > record.quantity.\nMutation replacement: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity) || !this.isNonNegativeSafeInteger(record.reserved) || !this.isNonNegativeSafeInteger(record.reorderLevel)) && record.reserved > record.quantity.\nMutation location: {\"end\":{\"column\":42,\"line\":20},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_55d27e3deb34\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_c6b8278e8603",
+    "startedAt": "2026-12-23T13:12:09.182Z",
+    "durationMs": 23171,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_c6b8278e8603.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":60,\"line\":19},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_c6b8278e8603\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_0f6be52f8cc8",
+    "startedAt": "2026-12-23T13:12:33.562Z",
+    "durationMs": 23755,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_0f6be52f8cc8.\nMutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.\nMutation description: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity) || !this.isNonNegativeSafeInteger(record.reserved)) && !this.isNonNegativeSafeInteger(record.reorderLevel).\nMutation replacement: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity) || !this.isNonNegativeSafeInteger(record.reserved)) && !this.isNonNegativeSafeInteger(record.reorderLevel).\nMutation location: {\"end\":{\"column\":60,\"line\":19},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_0f6be52f8cc8\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_61d71133718b",
+    "startedAt": "2026-12-23T13:12:58.498Z",
+    "durationMs": 23924,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_61d71133718b.\nMutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.\nMutation description: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity)) && !this.isNonNegativeSafeInteger(record.reserved).\nMutation replacement: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name) || !this.isNonNegativeSafeInteger(record.quantity)) && !this.isNonNegativeSafeInteger(record.reserved).\nMutation location: {\"end\":{\"column\":56,\"line\":18},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_61d71133718b\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_4d58258acfa3",
+    "startedAt": "2026-12-23T13:13:24.254Z",
+    "durationMs": 23808,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_4d58258acfa3.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":56,\"line\":18},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_4d58258acfa3\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_bb1379da34c1",
+    "startedAt": "2026-12-23T13:13:49.601Z",
+    "durationMs": 23178,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_bb1379da34c1.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":56,\"line\":17},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_bb1379da34c1\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_27ccc3cf7b67",
+    "startedAt": "2026-12-23T13:14:14.321Z",
+    "durationMs": 23878,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_27ccc3cf7b67.\nMutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.\nMutation description: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name)) && !this.isNonNegativeSafeInteger(record.quantity).\nMutation replacement: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId) || !this.isIdentifier(record.name)) && !this.isNonNegativeSafeInteger(record.quantity).\nMutation location: {\"end\":{\"column\":56,\"line\":17},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_27ccc3cf7b67\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_e77c87060991",
+    "startedAt": "2026-12-23T13:14:40.735Z",
+    "durationMs": 22107,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_e77c87060991.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":40,\"line\":16},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_e77c87060991\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_51037d7e8275",
+    "startedAt": "2026-12-23T13:15:05.141Z",
+    "durationMs": 23325,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_51037d7e8275.\nMutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.\nMutation description: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId)) && !this.isIdentifier(record.name).\nMutation replacement: (!record || !this.isIdentifier(record.sku) || !this.isIdentifier(record.warehouseId)) && !this.isIdentifier(record.name).\nMutation location: {\"end\":{\"column\":40,\"line\":16},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_51037d7e8275\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_b6ce8df2d7f9",
+    "startedAt": "2026-12-23T13:15:30.195Z",
+    "durationMs": 22389,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_b6ce8df2d7f9.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":92,\"line\":15},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_b6ce8df2d7f9\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_d92fdbfe0964",
+    "startedAt": "2026-12-23T13:15:54.137Z",
+    "durationMs": 23603,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_d92fdbfe0964.\nMutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.\nMutation description: (!record || !this.isIdentifier(record.sku)) && !this.isIdentifier(record.warehouseId).\nMutation replacement: (!record || !this.isIdentifier(record.sku)) && !this.isIdentifier(record.warehouseId).\nMutation location: {\"end\":{\"column\":92,\"line\":15},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_d92fdbfe0964\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_3ac159887c91",
+    "startedAt": "2026-12-23T13:16:19.209Z",
+    "durationMs": 23741,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_3ac159887c91.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":50,\"line\":15},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_3ac159887c91\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_a177949c770f",
+    "startedAt": "2026-12-23T13:16:45.195Z",
+    "durationMs": 23237,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_a177949c770f.\nMutated file: src/inventoryLedger.ts. Mutator: LogicalOperator.\nMutation description: !record && !this.isIdentifier(record.sku).\nMutation replacement: !record && !this.isIdentifier(record.sku).\nMutation location: {\"end\":{\"column\":50,\"line\":15},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_a177949c770f\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_408efbf38beb",
+    "startedAt": "2026-12-23T13:17:11.193Z",
+    "durationMs": 22840,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_408efbf38beb.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":42,\"line\":20},\"start\":{\"column\":9,\"line\":20}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_408efbf38beb\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_ef26d5c52e52",
+    "startedAt": "2026-12-23T13:17:36.046Z",
+    "durationMs": 22949,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_ef26d5c52e52.\nMutated file: src/inventoryLedger.ts. Mutator: EqualityOperator.\nMutation description: record.reserved >= record.quantity.\nMutation replacement: record.reserved >= record.quantity.\nMutation location: {\"end\":{\"column\":42,\"line\":20},\"start\":{\"column\":9,\"line\":20}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_ef26d5c52e52\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_beb044a13445",
+    "startedAt": "2026-12-23T13:18:34.393Z",
+    "durationMs": 3549,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_beb044a13445.\nMutated file: src/inventoryLedger.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":60,\"line\":21},\"start\":{\"column\":23,\"line\":21}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_beb044a13445\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_b6cd2a8e93a0",
+    "startedAt": "2026-12-23T13:18:39.757Z",
+    "durationMs": 23694,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_b6cd2a8e93a0.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":37,\"line\":33},\"start\":{\"column\":9,\"line\":33}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_b6cd2a8e93a0\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_8d280d139bce",
+    "startedAt": "2026-12-23T13:19:37.683Z",
+    "durationMs": 3671,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_8d280d139bce.\nMutated file: src/inventoryLedger.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":64,\"line\":34},\"start\":{\"column\":23,\"line\":34}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_8d280d139bce\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_53c332d233d4",
+    "startedAt": "2026-12-23T13:19:43.267Z",
+    "durationMs": 23243,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_53c332d233d4.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":19,\"line\":47},\"start\":{\"column\":9,\"line\":47}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_53c332d233d4\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_bc350a1ae359",
+    "startedAt": "2026-12-23T13:20:08.355Z",
+    "durationMs": 23970,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_bc350a1ae359.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: true.\nMutation replacement: true.\nMutation location: {\"end\":{\"column\":35,\"line\":57},\"start\":{\"column\":25,\"line\":57}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_bc350a1ae359\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_41a2003a4007",
+    "startedAt": "2026-12-23T13:20:34.151Z",
+    "durationMs": 22023,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_41a2003a4007.\nMutated file: src/inventoryLedger.ts. Mutator: EqualityOperator.\nMutation description: delta > 0.\nMutation replacement: delta > 0.\nMutation location: {\"end\":{\"column\":35,\"line\":57},\"start\":{\"column\":25,\"line\":57}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_41a2003a4007\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_0088f195ee4c",
+    "startedAt": "2026-12-23T13:20:58.618Z",
+    "durationMs": 28811,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_0088f195ee4c.\nMutated file: src/inventoryLedger.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":58,\"line\":57},\"start\":{\"column\":50,\"line\":57}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_0088f195ee4c\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_669af5e097fd",
+    "startedAt": "2026-12-23T13:21:32.680Z",
+    "durationMs": 14869,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_669af5e097fd.\nMutated file: src/inventoryLedger.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":53,\"line\":64},\"start\":{\"column\":40,\"line\":64}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_669af5e097fd\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_d9e1e2caff6f",
+    "startedAt": "2026-12-23T13:21:50.291Z",
+    "durationMs": 22564,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_d9e1e2caff6f.\nMutated file: src/inventoryLedger.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":14,\"line\":67},\"start\":{\"column\":9,\"line\":67}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_d9e1e2caff6f\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_5fa2cc74c302",
+    "startedAt": "2026-12-23T13:22:15.462Z",
+    "durationMs": 21652,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_5fa2cc74c302.\nMutated file: src/inventoryLedger.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":34,\"line\":78},\"start\":{\"column\":25,\"line\":78}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_5fa2cc74c302\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_67fbaf45e656",
+    "startedAt": "2026-12-23T13:22:39.121Z",
+    "durationMs": 22933,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_67fbaf45e656.\nMutated file: src/inventoryLedger.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":49,\"line\":84},\"start\":{\"column\":40,\"line\":84}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_67fbaf45e656\" in the test.\nerror: no provider is configured\n  cause: choose primary credentials in this Provider profile's Authentication settings\n  next: store a key with `tirion auth set <provider>`, or select the variable that holds it in the profile's authentication.primary\n"
+  },
+  {
+    "mutantId": "mut_2e04bda24332",
+    "startedAt": "2026-12-23T13:24:13.808Z",
+    "durationMs": 183000,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Tirion output contains markdown fences instead of raw test source."
+  },
+  {
+    "mutantId": "mut_4ebfd51f3079",
+    "startedAt": "2026-12-23T13:40:36.237Z",
+    "durationMs": 237158,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Tirion output contains TypeScript syntax errors."
+  },
+  {
+    "mutantId": "mut_6cb96b158a16",
+    "startedAt": "2026-12-23T13:53:42.559Z",
+    "durationMs": 148171,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Tirion output contains TypeScript syntax errors."
+  },
+  {
+    "mutantId": "mut_3a6f3cdee961",
+    "startedAt": "2026-12-23T13:58:09.528Z",
+    "durationMs": 71833,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Tirion output contains TypeScript syntax errors."
+  },
+  {
+    "mutantId": "mut_e0f54b435c03",
+    "startedAt": "2026-12-23T13:59:23.711Z",
+    "durationMs": 220560,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Tirion output contains TypeScript syntax errors."
+  },
+  {
+    "mutantId": "mut_d7f8b271e333",
+    "startedAt": "2026-12-23T14:06:42.385Z",
+    "durationMs": 189459,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Tirion output contains TypeScript syntax errors."
+  },
+  {
+    "mutantId": "mut_5671a1b8f61f",
+    "startedAt": "2026-12-23T14:09:53.629Z",
+    "durationMs": 174235,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Tirion output contains TypeScript syntax errors."
+  },
+  {
+    "mutantId": "mut_d96a6caaa63b",
+    "startedAt": "2026-12-23T14:15:41.788Z",
+    "durationMs": 975424,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Tirion output contains TypeScript syntax errors:\nLine 14, Column 2: Module declaration names may only use ' or \" quoted strings."
+  },
+  {
+    "mutantId": "mut_c41e731bcd74",
+    "startedAt": "2026-12-23T14:31:59.403Z",
+    "durationMs": 131304,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Tirion output contains TypeScript syntax errors:\nLine 46, Column 2: Module declaration names may only use ' or \" quoted strings."
+  },
+  {
+    "mutantId": "mut_26d82beb767e",
+    "startedAt": "2026-12-23T14:36:22.662Z",
+    "durationMs": 934016,
+    "retries": 5,
+    "outcome": "rate-limited",
+    "reason": "Retry limit reached."
+  },
+  {
+    "mutantId": "mut_9a3832074064",
+    "startedAt": "2026-12-23T14:52:03.122Z",
+    "durationMs": 766316,
+    "retries": 5,
+    "outcome": "rate-limited",
+    "reason": "Retry limit reached."
+  },
+  {
+    "mutantId": "mut_e5b64b2f25a7",
+    "startedAt": "2026-12-23T15:04:51.475Z",
+    "durationMs": 739348,
+    "retries": 5,
+    "outcome": "rate-limited",
+    "reason": "Retry limit reached."
+  },
+  {
+    "mutantId": "mut_af03ee7dc9ab",
+    "startedAt": "2026-12-23T15:17:12.711Z",
+    "durationMs": 22356,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_af03ee7dc9ab.\nMutated file: src/retryPolicy.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":76,\"line\":11},\"start\":{\"column\":54,\"line\":11}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_af03ee7dc9ab\" in the test.\ntirion: session sess_a9bc66ca97cfadf1\ntirion: failed after 1s, no tool calls, gemma3:4b, session sess_a9bc66ca97cfadf1\nerror: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support\n  next: retry it in the session with `tirion --resume sess_a9bc66ca97cfadf1`\n"
+  },
+  {
+    "mutantId": "mut_39a855a6eec1",
+    "startedAt": "2026-12-23T15:17:37.018Z",
+    "durationMs": 22455,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_39a855a6eec1.\nMutated file: src/retryPolicy.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":73,\"line\":12},\"start\":{\"column\":50,\"line\":12}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_39a855a6eec1\" in the test.\ntirion: session sess_1f8455cb82d746af\ntirion: failed after 1s, no tool calls, gemma3:4b, session sess_1f8455cb82d746af\nerror: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support\n  next: retry it in the session with `tirion --resume sess_1f8455cb82d746af`\n"
+  },
+  {
+    "mutantId": "mut_615aff839023",
+    "startedAt": "2026-12-23T15:18:01.404Z",
+    "durationMs": 22817,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_615aff839023.\nMutated file: src/retryPolicy.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":117,\"line\":13},\"start\":{\"column\":23,\"line\":13}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_615aff839023\" in the test.\ntirion: session sess_572399b92759b1e8\ntirion: failed after 1s, no tool calls, gemma3:4b, session sess_572399b92759b1e8\nerror: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support\n  next: retry it in the session with `tirion --resume sess_572399b92759b1e8`\n"
+  },
+  {
+    "mutantId": "mut_700f1861c934",
+    "startedAt": "2026-12-23T15:18:26.047Z",
+    "durationMs": 23267,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_700f1861c934.\nMutated file: src/retryPolicy.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":73,\"line\":16},\"start\":{\"column\":9,\"line\":15}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_700f1861c934\" in the test.\ntirion: session sess_4237e4a24c802738\ntirion: failed after 1s, no tool calls, gemma3:4b, session sess_4237e4a24c802738\nerror: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support\n  next: retry it in the session with `tirion --resume sess_4237e4a24c802738`\n"
+  },
+  {
+    "mutantId": "mut_40b3837dbbdd",
+    "startedAt": "2026-12-23T15:18:51.317Z",
+    "durationMs": 24278,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_40b3837dbbdd.\nMutated file: src/retryPolicy.ts. Mutator: LogicalOperator.\nMutation description: !Number.isFinite(options.maxDelayMs) && options.maxDelayMs < 0.\nMutation replacement: !Number.isFinite(options.maxDelayMs) && options.maxDelayMs < 0.\nMutation location: {\"end\":{\"column\":72,\"line\":16},\"start\":{\"column\":10,\"line\":16}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_40b3837dbbdd\" in the test.\ntirion: session sess_397f7e0b6ad9d070\ntirion: failed after 1s, no tool calls, gemma3:4b, session sess_397f7e0b6ad9d070\nerror: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support\n  next: retry it in the session with `tirion --resume sess_397f7e0b6ad9d070`\n"
+  },
+  {
+    "mutantId": "mut_71b0554bb06f",
+    "startedAt": "2026-12-23T15:19:17.587Z",
+    "durationMs": 22010,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_71b0554bb06f.\nMutated file: src/retryPolicy.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":72,\"line\":16},\"start\":{\"column\":50,\"line\":16}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_71b0554bb06f\" in the test.\ntirion: session sess_cb6b063b63cecb4f\ntirion: failed after 1s, no tool calls, gemma3:4b, session sess_cb6b063b63cecb4f\nerror: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support\n  next: retry it in the session with `tirion --resume sess_cb6b063b63cecb4f`\n"
+  },
+  {
+    "mutantId": "mut_77bfc28f1e8c",
+    "startedAt": "2026-12-23T15:19:41.952Z",
+    "durationMs": 25313,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_77bfc28f1e8c.\nMutated file: src/retryPolicy.ts. Mutator: EqualityOperator.\nMutation description: options.maxDelayMs <= 0.\nMutation replacement: options.maxDelayMs <= 0.\nMutation location: {\"end\":{\"column\":72,\"line\":16},\"start\":{\"column\":50,\"line\":16}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_77bfc28f1e8c\" in the test.\ntirion: session sess_e8a97bb730e1c7f4\ntirion: failed after 1s, no tool calls, gemma3:4b, session sess_e8a97bb730e1c7f4\nerror: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support\n  next: retry it in the session with `tirion --resume sess_e8a97bb730e1c7f4`\n"
+  },
+  {
+    "mutantId": "mut_6b29c156c34c",
+    "startedAt": "2026-12-23T15:20:09.304Z",
+    "durationMs": 20449,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_6b29c156c34c.\nMutated file: src/retryPolicy.ts. Mutator: StringLiteral.\nMutation description: \"\".\nMutation replacement: \"\".\nMutation location: {\"end\":{\"column\":72,\"line\":21},\"start\":{\"column\":23,\"line\":21}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_6b29c156c34c\" in the test.\ntirion: session sess_ae483a56ac89f42e\ntirion: failed after 1s, no tool calls, gemma3:4b, session sess_ae483a56ac89f42e\nerror: provider request failed: model `gemma3:4b` on provider `ollama` does not support tool calling (capabilities.tool_calling = false, from the provider's model list); pick a tool-capable model before running an agent turn that defines tools, or run `tirion providers refresh --provider <profile>` once the provider lists tool support\n  next: retry it in the session with `tirion --resume sess_ae483a56ac89f42e`\n"
+  },
+  {
+    "mutantId": "mut_9b07347a87ed",
+    "startedAt": "2026-12-23T15:20:32.151Z",
+    "durationMs": 1297373,
+    "retries": 0,
+    "outcome": "written"
+  },
+  {
+    "mutantId": "mut_84dd6e86ec45",
+    "startedAt": "2026-12-23T16:02:07.653Z",
+    "durationMs": 487951,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Tirion output contains TypeScript syntax errors:\nLine 2, Column 1: Unexpected keyword or identifier.\nLine 2, Column 3: Unexpected keyword or identifier.\nLine 2, Column 9: Unexpected keyword or identifier.\nLine 2, Column 12: Unexpected keyword or identifier.\nLine 2, Column 28: '(' expected.\nLine 2, Column 32: ';' expected.\nLine 2, Column 38: ';' expected.\nLine 2, Column 66: ')' expected.\nLine 2, Column 76: Unexpected keyword or identifier.\nLine 2, Column 96: ';' expected.\nLine 2, Column 163: ';' expected.\nLine 2, Column 166: Unexpected keyword or identifier.\nLine 2, Column 172: Module declaration names may only use ' or \" quoted strings.\nLine 2, Column 191: Unexpected keyword or identifier.\nLine 2, Column 194: Unexpected keyword or identifier.\nLine 2, Column 199: Unexpected keyword or identifier.\nLine 2, Column 207: Unexpected keyword or identifier.\nLine 2, Column 211: Unexpected keyword or identifier.\nLine 2, Column 254: Unterminated string literal.\nLine 4, Column 1: Unexpected keyword or identifier.\nLine 4, Column 67: Unterminated string literal.\nLine 8, Column 1: Unknown keyword or identifier. Did you mean 'this'?\nLine 8, Column 6: Unexpected keyword or identifier.\nLine 8, Column 11: Unexpected keyword or identifier.\nLine 8, Column 16: Unexpected keyword or identifier.\nLine 8, Column 19: Unexpected keyword or identifier.\nLine 8, Column 30: Unexpected keyword or identifier.\nLine 8, Column 34: Unexpected keyword or identifier.\nLine 8, Column 41: Unexpected keyword or identifier.\nLine 8, Column 46: Unexpected keyword or identifier.\nLine 8, Column 50: Unexpected keyword or identifier.\nLine 8, Column 59: Unknown keyword or identifier. Did you mean 'with'?\nLine 8, Column 66: Unexpected keyword or identifier.\nLine 8, Column 75: Identifier expected."
+  },
+  {
+    "mutantId": "mut_c358610df76c",
+    "startedAt": "2026-12-23T16:10:18.242Z",
+    "durationMs": 1331626,
+    "retries": 0,
+    "outcome": "failed",
+    "reason": "Error: Command failed: tirion --prompt Write a focused TypeScript Jest unit test that kills mutant mut_c358610df76c.\nMutated file: src/retryPolicy.ts. Mutator: ConditionalExpression.\nMutation description: false.\nMutation replacement: false.\nMutation location: {\"end\":{\"column\":71,\"line\":32},\"start\":{\"column\":9,\"line\":32}}.\nReturn only complete test source code. Do not modify production files or any files directly.\nInclude the exact comment \"NIGHTGATE_MUTANT_ID: mut_c358610df76c\" in the test.\ntirion: session sess_f117f0460f567781\nwarning: Run warning: ollama/qwen2.5:3b: Ollama runs part of this model on the CPU at the context window Tirion asks for, so reading each prompt takes several times longer. A smaller Context window (`num_ctx`) for this Ollama Provider profile in /config may fit it on the GPU.\ntirion: failed after 22m 01s, no tool calls, qwen2.5:3b, session sess_f117f0460f567781\nerror: provider stream failed: idle timeout waiting for model stream after 1200000ms; try again\n  next: retry it in the session with `tirion --resume sess_f117f0460f567781`\n"
+  }
+]

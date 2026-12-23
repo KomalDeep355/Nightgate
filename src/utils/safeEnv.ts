@@ -23,7 +23,8 @@ export function getSafeEnv(): NodeJS.ProcessEnv {
   const allowedEnvironmentKeys = [
     'Path', 'PATH', 'SystemRoot', 'WINDIR', 'ComSpec', 'PATHEXT',
     'TEMP', 'TMP', 'TMPDIR', 'HOME', 'USERPROFILE',
-    'APPDATA', 'LOCALAPPDATA', 'CI'
+    'APPDATA', 'LOCALAPPDATA', 'CI',
+    'GOOGLE_API_KEY', 'GEMINI_API_KEY', 'GROQ_API_KEY', 'OPENAI_API_KEY'
   ];
 
   for (const key of allowedEnvironmentKeys) {

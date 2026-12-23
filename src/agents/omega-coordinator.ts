@@ -4,7 +4,7 @@ import { defineHarness, type OmegaHarnessHandle } from '@future-agi/omega-sdk';
 import { writeJsonAtomically } from './checkpoint';
 
 type OmegaAgentRole = 'scout' | 'intruder' | 'writer' | 'warden' | 'verifier' | 'integrator';
-type TaskStatus = 'running' | 'succeeded' | 'failed';
+type TaskStatus = 'pending' | 'running' | 'succeeded' | 'failed';
 
 interface OmegaTaskRecord {
   id: string;
@@ -23,6 +23,7 @@ interface OmegaTaskLedger {
 }
 
 const ROLES: readonly OmegaAgentRole[] = ['scout', 'intruder', 'writer', 'warden', 'verifier', 'integrator'];
+const ROLE_CAPACITY = 8;
 
 export class OmegaCoordinator {
   private readonly rootDir: string;
@@ -47,10 +48,10 @@ export class OmegaCoordinator {
       members: ROLES.map(name => ({
         name,
         duty: `Execute the deterministic ${name} stage for a mutant workflow`,
-        capacity: 1
+        capacity: ROLE_CAPACITY
       }))
     });
-    this.readLedger();
+    this.resetFailedTasksForResume();
   }
 
   public async runTask<T>(
@@ -174,6 +175,21 @@ export class OmegaCoordinator {
     const safeId = mutantId.replace(/[^a-zA-Z0-9_-]/g, '-').slice(0, 100);
     const safeStage = stage.replace(/[^a-zA-Z0-9_-]/g, '-').slice(0, 40);
     return `mutant-${safeId}-${safeStage}`;
+  }
+
+  private resetFailedTasksForResume(): void {
+    const ledger = this.readLedger();
+    let changed = false;
+    for (const task of Object.values(ledger.tasks)) {
+      if (task.status !== 'failed') continue;
+      task.status = 'pending';
+      delete task.error;
+      task.updatedAt = new Date().toISOString();
+      changed = true;
+    }
+    if (changed) {
+      writeJsonAtomically(this.resultsPath, ledger);
+    }
   }
 
   private readLedger(): OmegaTaskLedger {

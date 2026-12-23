@@ -1,0 +1,23 @@
+```typescript
+import { RateLimiter } from '../src/rateLimiter';
+
+describe('RateLimiter edge cases - mut_d96a6caaa63b', () => {
+  test('NIGHTGATE_MUTANT_ID: mut_d96a6caaa63b tests rate limiter with empty initial requests array', () => {
+    const limiter = new RateLimiter({ windowMs: 1000, maxRequests: 2 });
+    limiter.resetClient('brand-new-client');
+    const result = limiter.checkLimit('brand-new-client');
+    expect(result.allowed).toBe(true);
+    expect(result.remainingRequests).toBe(1);
+  });
+});
+```
+
+```typescript
+  test('NIGHTGATE_MUTANT_ID: mut_d96a6caaa63b tests rate limiter with empty initial requests array', () => {
+    const limiter = new RateLimiter({ windowMs: 1000, maxRequests: 2 });
+    limiter.resetClient('brand-new-client');
+    const result = limiter.checkLimit('brand-new-client');
+    expect(result.allowed).toBe(true);
+    expect(result.remainingRequests).toBe(1);
+  });
+```

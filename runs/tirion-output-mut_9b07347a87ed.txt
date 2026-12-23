@@ -1,0 +1,30 @@
+It seems that `src/retryPolicy.ts` is not being tracked by Git and no changes have been made to it in the current untracked files. To proceed, we will need to stage the file before we can create the test.
+
+I will stage `src/retryPolicy.ts` and then create a test that focuses on this mutation.
+
+Let's stage `src/retryPolicy.ts` and then create the test.
+
+Here is the test:
+
+```typescript
+import { retryPolicy } from './retryPolicy';
+
+// NIGHTGATE_MUTANT_ID: mut_9b07347a87ed
+describe('Mutation: ConditionalExpression', () => {
+  it('should not mutate when the condition is false', () => {
+    // Arrange
+    const originalPolicy = retryPolicy();
+    const mutatedPolicy = retryPolicy(false);
+
+    // Act
+    const result1 = originalPolicy();
+    const result2 = mutatedPolicy();
+
+    // Assert
+    expect(result1).toBe(result2);
+  });
+});
+```
+
+Please review and approve this test. Once approved, I will run the tests and save the changes.
+```

@@ -26,12 +26,19 @@ type PromptRunner = (prompt: string, cwd: string) => Promise<string>;
 type Sleeper = (milliseconds: number) => Promise<void>;
 
 const runTirion: PromptRunner = async (prompt, cwd) => {
-  const result = await execFileAsync(process.env.TIRION_BIN || 'tirion', ['--prompt', prompt], {
-    cwd,
-    env: getSafeEnv(),
-    maxBuffer: 10 * 1024 * 1024,
-    windowsHide: true
-  });
+  const result = await execFileAsync(
+    process.env.TIRION_BIN || 'tirion',
+    [
+      '--prompt',
+      prompt
+    ],
+    {
+      cwd,
+      env: getSafeEnv(),
+      maxBuffer: 10 * 1024 * 1024,
+      windowsHide: true
+    }
+  );
   return result.stdout;
 };
 
@@ -104,6 +111,12 @@ export class WriterAgent {
         this.log(`Invoking tirion --prompt for ${mutant.id}`);
         try {
           testContent = await this.runPrompt(prompt, this.targetRepo);
+          const outputId = mutant.id.replace(/[^a-zA-Z0-9_-]/g, '_');
+          fs.writeFileSync(
+            path.resolve('runs', `tirion-output-${outputId}.txt`),
+            testContent,
+            'utf8'
+          );
           const validated = this.validateTestSource(testContent, marker);
           testContent = validated;
           break;
@@ -203,10 +216,10 @@ export class WriterAgent {
     if (!source.trim()) {
       throw new Error('Tirion returned an empty test.');
     }
-    if (source.includes('```')) {
-      throw new Error('Tirion output contains markdown fences instead of raw test source.');
-    }
-    const markedSource = source.includes(marker) ? source : `// ${marker}\n${source}`;
+    const fencedBlock = source.match(/```[^\r\n`]*\r?\n([\s\S]*?)```/);
+    const cleanSource = (fencedBlock ? fencedBlock[1] : source).trim();
+
+    const markedSource = cleanSource.includes(marker) ? cleanSource : `// ${marker}\n${cleanSource}`;
     const parsed = ts.createSourceFile(
       'generated.test.ts',
       markedSource,
@@ -219,8 +232,31 @@ export class WriterAgent {
       reportDiagnostics: true,
       compilerOptions: { target: ts.ScriptTarget.ES2022 }
     }).diagnostics || [];
-    if (diagnostics.some(diagnostic => diagnostic.category === ts.DiagnosticCategory.Error)) {
-      throw new Error('Tirion output contains TypeScript syntax errors.');
+    const errors = diagnostics.filter(
+      diagnostic => diagnostic.category === ts.DiagnosticCategory.Error
+    );
+
+    if (errors.length > 0) {
+      const details = errors.map(diagnostic => {
+        const message = ts.flattenDiagnosticMessageText(
+          diagnostic.messageText,
+          '\n'
+        );
+
+        if (diagnostic.file && diagnostic.start !== undefined) {
+          const position = diagnostic.file.getLineAndCharacterOfPosition(
+            diagnostic.start
+          );
+
+          return `Line ${position.line + 1}, Column ${position.character + 1}: ${message}`;
+        }
+
+        return message;
+      });
+
+      throw new Error(
+        `Tirion output contains TypeScript syntax errors:\n${details.join('\n')}`
+      );
     }
 
     let hasTest = false;

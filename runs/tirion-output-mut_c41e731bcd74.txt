@@ -1,0 +1,91 @@
+```ts
+import { RateLimiter } from '../src/rateLimiter';
+
+describe('RateLimiter mutation mut_c41e731bcd74', () => {
+  // NIGHTGATE_MUTANT_ID: mut_c41e731bcd74
+  test('blockDurationMs expiration and resetting', () => {
+    const originalDateNow = Date.now;
+    try {
+      let currentTime = 1000000;
+      Date.now = jest.fn(() => currentTime);
+
+      const limiter = new RateLimiter({
+        windowMs: 1000,
+        maxRequests: 1,
+        blockDurationMs: 2000
+      });
+
+      // 1st request succeeds at t = 1000000
+      const r1 = limiter.checkLimit('client-x');
+      expect(r1.allowed).toBe(true);
+
+      // 2nd request exceeds maxRequests, triggers blocking for blockDurationMs (block until 1000000 + 2000 = 1002000)
+      const r2 = limiter.checkLimit('client-x');
+      expect(r2.allowed).toBe(false);
+      expect(r2.blocked).toBe(true);
+      expect(r2.resetTimeMs).toBe(2000);
+
+      // Advance time slightly, but still within block duration (e.g. t = 1001000)
+      currentTime = 1001000;
+      const r3 = limiter.checkLimit('client-x');
+      expect(r3.allowed).toBe(false);
+      expect(r3.blocked).toBe(true);
+      expect(r3.resetTimeMs).toBe(1000);
+
+      // Advance time past block expiry (e.g. t = 1002001)
+      currentTime = 1002001;
+      const r4 = limiter.checkLimit('client-x');
+      expect(r4.allowed).toBe(true);
+      expect(r4.blocked).toBe(false);
+    } finally {
+      Date.now = originalDateNow;
+    }
+  });
+});
+```
+
+```ts
+import { RateLimiter } from '../src/rateLimiter';
+
+describe('RateLimiter mutation mut_c41e731bcd74', () => {
+  // NIGHTGATE_MUTANT_ID: mut_c41e731bcd74
+  test('blockDurationMs expiration and resetting', () => {
+    const originalDateNow = Date.now;
+    try {
+      let currentTime = 1000000;
+      Date.now = jest.fn(() => currentTime);
+
+      const limiter = new RateLimiter({
+        windowMs: 1000,
+        maxRequests: 1,
+        blockDurationMs: 2000
+      });
+
+      // 1st request succeeds at t = 1000000
+      const r1 = limiter.checkLimit('client-x');
+      expect(r1.allowed).toBe(true);
+
+      // 2nd request exceeds maxRequests, triggers blocking for blockDurationMs (block until 1000000 + 2000 = 1002000)
+      const r2 = limiter.checkLimit('client-x');
+      expect(r2.allowed).toBe(false);
+      expect(r2.blocked).toBe(true);
+      expect(r2.resetTimeMs).toBe(2000);
+
+      // Advance time slightly, but still within block duration (e.g. t = 1001000)
+      currentTime = 1001000;
+      const r3 = limiter.checkLimit('client-x');
+      expect(r3.allowed).toBe(false);
+      expect(r3.blocked).toBe(true);
+      expect(r3.resetTimeMs).toBe(1000);
+
+      // Advance time past block expiry (e.g. t = 1002001)
+      currentTime = 1002001;
+      const r4 = limiter.checkLimit('client-x');
+      expect(r4.allowed).toBe(true);
+      expect(r4.blocked).toBe(false);
+    } finally {
+      Date.now = originalDateNow;
+    }
+  });
+});
+```
