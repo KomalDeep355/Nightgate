@@ -1,0 +1,213 @@
+[2026-12-23T08:18:30.075Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:18:30.278Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:18:30.291Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:18:30.447Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:18:30.463Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
+[2026-12-23T08:18:30.469Z] [VERIFIER] Executing test suite in sanitized environment...
+[2026-12-23T08:18:30.472Z] [VERIFIER] Target repo package.json not found, simulating test pass.
+[2026-12-23T08:18:30.476Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
+[2026-12-23T08:18:30.479Z] [VERIFIER] SonarQube Cloud status received: ERROR
+[2026-12-23T08:18:30.481Z] [VERIFIER] SonarQube Cloud status is not OK (Status: ERROR). Rejecting merge.
+[2026-12-23T08:18:30.487Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
+[2026-12-23T08:18:30.490Z] [VERIFIER] Executing test suite in sanitized environment...
+[2026-12-23T08:18:30.493Z] [VERIFIER] Target repo package.json not found, simulating test pass.
+[2026-12-23T08:18:30.496Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
+[2026-12-23T08:18:30.505Z] [VERIFIER] SonarQube Cloud status received: OK
+[2026-12-23T08:18:30.507Z] [VERIFIER] Verification and SonarQube Cloud check both passed successfully.
+[2026-12-23T08:19:24.637Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:19:24.834Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:19:24.848Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:19:24.968Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:19:24.979Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
+[2026-12-23T08:19:24.984Z] [VERIFIER] Executing test suite in sanitized environment...
+[2026-12-23T08:19:24.986Z] [VERIFIER] Target repo package.json not found, simulating test pass.
+[2026-12-23T08:19:24.988Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
+[2026-12-23T08:19:24.991Z] [VERIFIER] SonarQube Cloud status received: ERROR
+[2026-12-23T08:19:24.992Z] [VERIFIER] SonarQube Cloud status is not OK (Status: ERROR). Rejecting merge.
+[2026-12-23T08:19:25.003Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
+[2026-12-23T08:19:25.006Z] [VERIFIER] Executing test suite in sanitized environment...
+[2026-12-23T08:19:25.009Z] [VERIFIER] Target repo package.json not found, simulating test pass.
+[2026-12-23T08:19:25.012Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
+[2026-12-23T08:19:25.014Z] [VERIFIER] SonarQube Cloud status received: OK
+[2026-12-23T08:19:25.016Z] [VERIFIER] Verification and SonarQube Cloud check both passed successfully.
+[2026-12-23T08:20:23.320Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:20:23.534Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:20:23.547Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:20:23.709Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:20:23.718Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
+[2026-12-23T08:20:23.722Z] [VERIFIER] Executing test suite in sanitized environment...
+[2026-12-23T08:20:23.725Z] [VERIFIER] Target repo package.json not found, simulating test pass.
+[2026-12-23T08:20:23.727Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
+[2026-12-23T08:20:23.730Z] [VERIFIER] SonarQube Cloud status received: ERROR
+[2026-12-23T08:20:23.732Z] [VERIFIER] SonarQube Cloud status is not OK (Status: ERROR). Rejecting merge.
+[2026-12-23T08:20:23.738Z] [VERIFIER] Running verifier (deterministic zero-LLM): testing in stripped environment & checking SonarQube Cloud
+[2026-12-23T08:20:23.741Z] [VERIFIER] Executing test suite in sanitized environment...
+[2026-12-23T08:20:23.744Z] [VERIFIER] Target repo package.json not found, simulating test pass.
+[2026-12-23T08:20:23.746Z] [VERIFIER] SonarQube credentials not provided in environment; failing closed for safety.
+[2026-12-23T08:20:23.749Z] [VERIFIER] SonarQube Cloud status received: OK
+[2026-12-23T08:20:23.750Z] [VERIFIER] Verification and SonarQube Cloud check both passed successfully.
+[2026-12-23T08:34:20.692Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:34:21.028Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:34:21.040Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:34:21.371Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:34:21.521Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:34:21.746Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:34:23.833Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T08:34:23.845Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:34:23.864Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:34:25.251Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:34:25.258Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:34:25.263Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:34:26.802Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T08:34:26.808Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:34:26.813Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:34:26.832Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:34:28.584Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:35:23.675Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:35:23.966Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:35:23.987Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:35:24.314Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:35:24.325Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:35:24.333Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:35:26.548Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T08:35:26.555Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:35:26.559Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:35:27.661Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:35:27.665Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:35:27.667Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:35:28.542Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T08:35:28.546Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:35:28.551Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:35:28.556Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:35:29.384Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:36:30.269Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:36:31.102Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:36:31.113Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:36:32.981Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:36:32.994Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:36:33.006Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:36:35.953Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T08:36:35.959Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:36:35.962Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:36:37.657Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:36:37.662Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:36:37.664Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:36:38.768Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T08:36:38.773Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:36:38.778Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:36:38.810Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:36:40.717Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:42:08.828Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:42:09.241Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:42:10.071Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:42:10.368Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:42:11.091Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:42:11.422Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
+[2026-12-23T08:42:12.137Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:42:12.141Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:42:14.110Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T08:42:14.710Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:42:14.719Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:42:15.855Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:42:16.385Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:42:16.388Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:42:17.562Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T08:42:18.088Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:42:18.673Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:42:18.678Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:42:20.036Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:47:25.839Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:47:26.481Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:47:27.473Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:47:27.886Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:47:28.607Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:47:29.033Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
+[2026-12-23T08:47:29.852Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:47:29.857Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:47:32.069Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T08:47:32.823Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:47:32.825Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:47:34.305Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:47:34.891Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:47:34.898Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:47:36.116Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T08:47:36.957Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:47:37.497Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:47:37.500Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:47:38.737Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:49:40.772Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:49:41.165Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:49:42.240Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:49:42.644Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:49:44.037Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:49:44.512Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
+[2026-12-23T08:49:48.774Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:49:48.858Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:49:53.828Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T08:49:54.513Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:49:54.516Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:49:56.074Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:49:56.819Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:49:56.824Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:49:58.541Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T08:50:00.566Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:50:01.336Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:50:01.416Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:50:03.181Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:51:26.009Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:51:26.406Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:51:27.457Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:51:28.002Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:51:28.911Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:51:29.242Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
+[2026-12-23T08:51:30.170Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:51:30.179Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:51:32.255Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T08:51:33.310Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:51:33.316Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:51:34.952Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:51:35.576Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:51:35.579Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:51:36.800Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T08:51:37.521Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:51:38.155Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:51:38.158Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:51:39.305Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:55:22.384Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:55:23.127Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:55:24.395Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:55:25.275Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:55:27.118Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:55:30.025Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
+[2026-12-23T08:55:34.366Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:55:34.405Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:55:37.707Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T08:55:39.417Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:55:39.462Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:55:46.219Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:55:47.752Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:55:47.758Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:55:49.783Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T08:55:50.901Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:55:52.269Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:55:52.293Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:55:54.634Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:56:30.154Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:56:30.745Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file bad.test.ts: 'fs'
+[2026-12-23T08:56:31.791Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:56:32.173Z] [WARDEN] QUARANTINE TRIGGERED: Forbidden token/module detected in test file env.test.ts: 'process.env'
+[2026-12-23T08:56:33.316Z] [WARDEN] Inspecting branch/diff in D:\Projects\target-repo-test (deterministic zero-LLM guard)
+[2026-12-23T08:56:33.725Z] [WARDEN] QUARANTINE TRIGGERED: Modified file outside tests/ directory: src/baseline.ts
+[2026-12-23T08:56:34.815Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:56:34.819Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:56:36.938Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T08:56:37.817Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:56:37.830Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:56:42.949Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T08:56:44.088Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:56:44.091Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:56:45.947Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T08:56:47.030Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:56:47.942Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T08:56:47.948Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T08:56:49.459Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.

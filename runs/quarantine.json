@@ -1,0 +1,182 @@
+[
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:18:30.282Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:18:30.450Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:19:24.837Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:19:24.972Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:20:23.537Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:20:23.712Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:34:21.029Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:34:21.372Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:35:23.968Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:35:24.316Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:36:31.104Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:36:32.985Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:42:09.243Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:42:10.369Z"
+  },
+  {
+    "branch": "mutant/single-commit",
+    "reason": "Modified file outside tests/ directory: src/baseline.ts",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:42:11.424Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:47:26.483Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:47:27.888Z"
+  },
+  {
+    "branch": "mutant/single-commit",
+    "reason": "Modified file outside tests/ directory: src/baseline.ts",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:47:29.035Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:49:41.167Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:49:42.645Z"
+  },
+  {
+    "branch": "mutant/single-commit",
+    "reason": "Modified file outside tests/ directory: src/baseline.ts",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:49:44.514Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:51:26.408Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:51:28.003Z"
+  },
+  {
+    "branch": "mutant/single-commit",
+    "reason": "Modified file outside tests/ directory: src/baseline.ts",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:51:29.244Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:55:23.128Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:55:25.277Z"
+  },
+  {
+    "branch": "mutant/single-commit",
+    "reason": "Modified file outside tests/ directory: src/baseline.ts",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:55:30.086Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "reason": "Forbidden token/module detected in test file bad.test.ts: 'fs'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:56:30.747Z"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "reason": "Forbidden token/module detected in test file env.test.ts: 'process.env'",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:56:32.174Z"
+  },
+  {
+    "branch": "mutant/single-commit",
+    "reason": "Modified file outside tests/ directory: src/baseline.ts",
+    "details": "Branch rejected and quarantined immediately.",
+    "timestamp": "2026-12-23T08:56:33.726Z"
+  }
+]
