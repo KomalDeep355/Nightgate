@@ -1,7 +1,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import * as https from 'https';
-import { execSync } from 'child_process';
+import { execFileSync } from 'child_process';
 
 interface SonarCondition {
   metricKey?: string;
@@ -55,25 +55,35 @@ export class VerifierGuard {
       }
 
       const sanitizedEnv: NodeJS.ProcessEnv = {};
+      const systemRoot = process.env.SystemRoot || process.env.WINDIR || 'C:\\Windows';
+      const defaultPath = process.platform === 'win32'
+        ? `${path.join(systemRoot, 'System32')};${path.join(systemRoot, 'System32', 'Wbem')};${path.dirname(process.execPath)}`
+        : `${path.dirname(process.execPath)}:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin`;
+
       const allowedEnvironmentKeys = [
-        'PATH', 'SystemRoot', 'WINDIR', 'ComSpec', 'PATHEXT',
+        'Path', 'PATH', 'SystemRoot', 'WINDIR', 'ComSpec', 'PATHEXT',
         'TEMP', 'TMP', 'TMPDIR', 'HOME', 'USERPROFILE',
         'APPDATA', 'LOCALAPPDATA', 'CI'
       ];
       for (const key of allowedEnvironmentKeys) {
-        const value = process.env[key];
+        const value = process.env[key] ?? process.env[key.toUpperCase()] ?? process.env[key.toLowerCase()];
         if (value !== undefined) {
           sanitizedEnv[key] = value;
         }
       }
+      sanitizedEnv['PATH'] = sanitizedEnv['PATH'] || sanitizedEnv['Path'] || defaultPath;
+      delete sanitizedEnv['Path'];
 
       this.log('Executing target test suite in sanitized environment...');
       try {
-        execSync('npm test', {
+        const isWin = process.platform === 'win32';
+        const npmCliPath = isWin ? 'npm.cmd' : 'npm';
+        execFileSync(npmCliPath, ['test'], {
           cwd: this.targetRepo,
           env: sanitizedEnv,
           stdio: 'pipe',
-          timeout: 30 * 60 * 1000
+          timeout: 30 * 60 * 1000,
+          shell: isWin ? true : false
         });
       } catch (testError) {
         const reason = `Test suite failed in stripped environment: ${testError}`;

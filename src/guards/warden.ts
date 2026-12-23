@@ -65,20 +65,34 @@ export class WardenGuard {
     let diffSummary = '';
 
     try {
-      execFileSync('git', ['-C', this.targetRepo, 'rev-parse', '--verify', 'refs/heads/main'], {
-        stdio: 'pipe'
+      const isWin = process.platform === 'win32';
+      const gitPath = isWin ? 'git.exe' : 'git';
+      const systemRoot = process.env.SystemRoot || process.env.WINDIR || 'C:\\Windows';
+      const safePath = isWin
+        ? `${path.join(systemRoot, 'System32')};${path.join(systemRoot, 'System32', 'Wbem')};${path.dirname(process.execPath)}`
+        : `${path.dirname(process.execPath)}:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin`;
+      const env = {
+        PATH: safePath,
+        SystemRoot: systemRoot,
+        WINDIR: process.env.WINDIR || systemRoot
+      };
+
+      execFileSync(gitPath, ['-C', this.targetRepo, 'rev-parse', '--verify', 'refs/heads/main'], {
+        stdio: 'pipe',
+        env,
+        shell: isWin ? true : false
       });
 
       const trackedDiff = execFileSync(
-        'git',
+        gitPath,
         ['-C', this.targetRepo, 'diff', '--name-status', '-z', '--find-renames', 'main', '--'],
-        { encoding: 'utf8' }
+        { encoding: 'utf8', env, shell: isWin ? true : false }
       );
       const changedPaths = this.parseNameStatus(trackedDiff);
       const untracked = execFileSync(
-        'git',
+        gitPath,
         ['-C', this.targetRepo, 'ls-files', '--others', '--exclude-standard', '-z'],
-        { encoding: 'utf8' }
+        { encoding: 'utf8', env, shell: isWin ? true : false }
       ).split('\0').filter(Boolean).map(file => ({ status: '??', file }));
       const allChanges = [...changedPaths, ...untracked];
       changedFiles = [...new Set(allChanges.map(change => change.file))];

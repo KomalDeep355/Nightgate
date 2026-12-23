@@ -11,10 +11,23 @@ import * as path from 'path';
 
 function git(targetRepo: string, args: string[], allowFailure: boolean = false): string {
   try {
-    return execFileSync('git', ['-C', targetRepo, ...args], {
+    const gitPath = process.platform === 'win32' ? 'git.exe' : 'git';
+    const systemRoot = process.env.SystemRoot || process.env.WINDIR || 'C:\\Windows';
+    const safePath = process.platform === 'win32'
+      ? `${path.join(systemRoot, 'System32')};${path.join(systemRoot, 'System32', 'Wbem')};${path.dirname(process.execPath)}`
+      : `${path.dirname(process.execPath)}:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin`;
+    const env = {
+      PATH: safePath,
+      SystemRoot: systemRoot,
+      WINDIR: process.env.WINDIR || systemRoot
+    };
+
+    return execFileSync(gitPath, ['-C', targetRepo, ...args], {
       encoding: 'utf8',
       stdio: ['ignore', 'pipe', allowFailure ? 'ignore' : 'pipe'],
-      windowsHide: true
+      windowsHide: true,
+      env,
+      shell: process.platform === 'win32'
     }).trim();
   } catch (error) {
     if (allowFailure) {
@@ -47,9 +60,22 @@ function branchExists(targetRepo: string, branch: string): boolean {
 
 function branchIsMerged(targetRepo: string, branch: string): boolean {
   try {
-    execFileSync('git', ['-C', targetRepo, 'merge-base', '--is-ancestor', branch, 'main'], {
+    const gitPath = process.platform === 'win32' ? 'git.exe' : 'git';
+    const systemRoot = process.env.SystemRoot || process.env.WINDIR || 'C:\\Windows';
+    const safePath = process.platform === 'win32'
+      ? `${path.join(systemRoot, 'System32')};${path.join(systemRoot, 'System32', 'Wbem')};${path.dirname(process.execPath)}`
+      : `${path.dirname(process.execPath)}:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin`;
+    const env = {
+      PATH: safePath,
+      SystemRoot: systemRoot,
+      WINDIR: process.env.WINDIR || systemRoot
+    };
+
+    execFileSync(gitPath, ['-C', targetRepo, 'merge-base', '--is-ancestor', branch, 'main'], {
       stdio: 'ignore',
-      windowsHide: true
+      windowsHide: true,
+      env,
+      shell: process.platform === 'win32'
     });
     return true;
   } catch (error) {
