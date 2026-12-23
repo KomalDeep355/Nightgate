@@ -1,0 +1,14 @@
+{
+  "tasks": {
+    "mutant-mutation-analysis-initial-mutation-analysis": {
+      "id": "mutant-mutation-analysis-initial-mutation-analysis",
+      "mutantId": "mutation-analysis",
+      "role": "scout",
+      "stage": "initial-mutation-analysis",
+      "status": "failed",
+      "attempts": 1,
+      "updatedAt": "2026-12-23T12:04:15.988Z",
+      "error": "SandboxError: Could not persist ownership for workspace 'sbx_07d26002-520f-4379-a8b3-fcf2b795cae1'."
+    }
+  }
+}

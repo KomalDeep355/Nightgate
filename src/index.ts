@@ -353,7 +353,7 @@ async function main(): Promise<void> {
       'scout',
       'Run real Stryker mutation analysis and persist its report.',
       () => scout.runMutationTesting(),
-      false,
+      true,
       'initial-mutation-analysis'
     );
 
