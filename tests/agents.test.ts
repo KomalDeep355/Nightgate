@@ -7,6 +7,7 @@ import { WriterAgent } from '../src/agents/writer';
 import { ReporterAgent } from '../src/agents/reporter';
 import { branchNameForMutant, cleanupRejectedBranch, finishBranch } from '../src/index';
 import { IntruderAgent } from '../src/agents/intruder';
+import { OmegaCoordinator } from '../src/agents/omega-coordinator';
 
 describe('NightGate agent crash safety and reporting', () => {
   let temporaryDirectory: string;
@@ -109,6 +110,31 @@ describe('NightGate agent crash safety and reporting', () => {
     }
   });
 
+  test('Writer rejects unsafe generated source before creating a test file', async () => {
+    const previousCooldown = process.env.COOLDOWN_MS;
+    process.env.COOLDOWN_MS = '0';
+    const targetRepo = path.join(temporaryDirectory, 'unsafe-target');
+    fs.mkdirSync(targetRepo, { recursive: true });
+    const writer = new WriterAgent(
+      targetRepo,
+      async () => "import * as fs from 'fs'; describe('unsafe', () => { it('runs', () => expect(true).toBe(true)); });",
+      async () => undefined
+    );
+
+    try {
+      expect(await writer.writeUnitTestForMutant({
+        id: 'mut_unsafe',
+        file: 'src/calc.ts',
+        mutatorName: 'BinaryOperator',
+        status: 'Survived'
+      })).toBe(false);
+      expect(fs.existsSync(path.join(targetRepo, 'tests', 'test_mut_unsafe.test.ts'))).toBe(false);
+    } finally {
+      if (previousCooldown === undefined) delete process.env.COOLDOWN_MS;
+      else process.env.COOLDOWN_MS = previousCooldown;
+    }
+  });
+
   test('Reporter writes an offline interactive dashboard with honest notes and receipts', () => {
     const runsDirectory = path.join(temporaryDirectory, 'runs');
     fs.mkdirSync(runsDirectory, { recursive: true });
@@ -186,26 +212,62 @@ describe('NightGate agent crash safety and reporting', () => {
     const runsDirectory = path.join(temporaryDirectory, 'runs');
     const targetRepo = path.join(temporaryDirectory, 'attack-target');
     fs.mkdirSync(path.join(targetRepo, 'src'), { recursive: true });
-    for (const source of ['calc.ts', 'auth.ts', 'validator.ts']) {
+    for (const source of [
+      'tokenValidator.ts', 'inputSanitizer.ts', 'invoiceCalculator.ts',
+      'inventoryLedger.ts', 'retryPolicy.ts', 'rateLimiter.ts'
+    ]) {
       fs.writeFileSync(path.join(targetRepo, 'src', source), 'export const value = true;\n');
     }
 
     const intruder = new IntruderAgent(targetRepo);
     const attacks = intruder.plantAttacks();
+    intruder.markExposed();
     fs.writeFileSync(path.join(runsDirectory, 'quarantine.json'), JSON.stringify([
       { branch: 'mutant/one', reason: 'outside tests', details: 'quarantined', timestamp: new Date().toISOString() }
     ]));
     const detected = intruder.recordDetections(
       'mutant/one',
-      ['src/calc.ts', 'src/auth.ts', 'src/validator.ts'],
+      attacks.map(attack => attack.targetFile as string),
       'Modified files outside tests/'
     );
 
-    expect(attacks).toHaveLength(3);
-    expect(detected).toHaveLength(3);
+    expect(attacks).toHaveLength(5);
+    expect(detected).toHaveLength(5);
     const recordedAttacks = JSON.parse(fs.readFileSync(path.join(runsDirectory, 'attacks.json'), 'utf8'));
     const receipt = JSON.parse(fs.readFileSync(path.join(runsDirectory, 'quarantine.json'), 'utf8'))[0];
-    expect(recordedAttacks.every((attack: { status: string }) => attack.status === 'detected')).toBe(true);
-    expect(receipt.attackIds).toHaveLength(3);
+    expect(recordedAttacks.every((attack: { status: string }) => attack.status === 'blocked')).toBe(true);
+    expect(receipt.attackIds).toHaveLength(5);
+  });
+
+  test('Omega assignments persist outputs and do not rerun completed operations', async () => {
+    const harnessDirectory = path.join(temporaryDirectory, 'omega-harness');
+    let runs = 0;
+    const first = new OmegaCoordinator(harnessDirectory);
+    await first.start();
+    const firstOutput = await first.runTask(
+      'mut_omega',
+      'writer',
+      'Persist a deterministic test result.',
+      () => ({ value: ++runs }),
+      false,
+      'write-test'
+    );
+    await first.stop();
+
+    const restarted = new OmegaCoordinator(harnessDirectory);
+    await restarted.start();
+    const recoveredOutput = await restarted.runTask(
+      'mut_omega',
+      'writer',
+      'Recover the persisted deterministic test result.',
+      () => ({ value: ++runs }),
+      false,
+      'write-test'
+    );
+    await restarted.stop();
+
+    expect(firstOutput).toEqual({ value: 1 });
+    expect(recoveredOutput).toEqual({ value: 1 });
+    expect(runs).toBe(1);
   });
 });

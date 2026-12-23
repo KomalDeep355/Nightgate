@@ -211,3 +211,22 @@
 [2026-12-23T08:56:47.942Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
 [2026-12-23T08:56:47.948Z] [VERIFIER] Executing target test suite in sanitized environment...
 [2026-12-23T08:56:49.459Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:09:10.397Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T11:09:25.544Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T11:09:39.967Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T11:09:48.985Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T11:10:10.391Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T11:10:27.837Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T11:11:50.717Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:12:08.151Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:12:59.393Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T11:13:38.116Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:13:39.520Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:14:48.710Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:14:58.335Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:14:58.535Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:15:15.891Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T11:15:20.840Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:15:27.141Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:15:27.301Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:16:55.462Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.

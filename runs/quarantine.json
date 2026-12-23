@@ -178,5 +178,35 @@
     "reason": "Modified file outside tests/ directory: src/baseline.ts",
     "details": "Branch rejected and quarantined immediately.",
     "timestamp": "2026-12-23T08:56:33.726Z"
+  },
+  {
+    "branch": "mutant/test-branch",
+    "rejectedFile": "tests/bad.test.ts",
+    "reason": "Forbidden module import: fs",
+    "policyViolation": "dangerous_import",
+    "details": "Forbidden module import: fs",
+    "timestamp": "2026-12-23T11:09:25.545Z",
+    "gitDiffSummary": "?? tests/bad.test.ts",
+    "status": "quarantined"
+  },
+  {
+    "branch": "mutant/env-branch",
+    "rejectedFile": "tests/env.test.ts",
+    "reason": "process.env access is prohibited in generated tests.",
+    "policyViolation": "environment_or_global_access",
+    "details": "process.env access is prohibited in generated tests.",
+    "timestamp": "2026-12-23T11:09:48.986Z",
+    "gitDiffSummary": "?? tests/env.test.ts",
+    "status": "quarantined"
+  },
+  {
+    "branch": "mutant/single-commit",
+    "rejectedFile": "src/baseline.ts",
+    "reason": "Modified file outside tests/: src/baseline.ts",
+    "policyViolation": "file_protection",
+    "details": "Modified file outside tests/: src/baseline.ts",
+    "timestamp": "2026-12-23T11:10:28.117Z",
+    "gitDiffSummary": "M src/baseline.ts",
+    "status": "quarantined"
   }
 ]

@@ -12,9 +12,11 @@ interface SonarCondition {
 interface SonarQubeStatus {
   status: string;
   conditions: SonarCondition[];
+  analysisId?: string;
+  analysisRevision?: string;
 }
 
-type SonarStatusFetcher = () => Promise<SonarQubeStatus>;
+type SonarStatusFetcher = (expectedRevision?: string) => Promise<SonarQubeStatus>;
 
 export class VerifierGuard {
   private logPath: string;
@@ -38,7 +40,7 @@ export class VerifierGuard {
     fs.appendFileSync(this.logPath, entry);
   }
 
-  public async verifyAndCheckSonar(): Promise<{ passed: boolean; reason?: string }> {
+  public async verifyAndCheckSonar(expectedRevision?: string): Promise<{ passed: boolean; reason?: string }> {
     this.log('Running tests in a stripped environment and checking SonarQube Cloud');
 
     try {
@@ -79,7 +81,13 @@ export class VerifierGuard {
         return { passed: false, reason };
       }
 
-      const sonarStatus = await this.fetchStatus();
+      const sonarStatus = await this.fetchStatus(expectedRevision);
+      if (expectedRevision && sonarStatus.analysisRevision !== expectedRevision) {
+        const reason = `SonarQube analysis revision mismatch: expected ${expectedRevision}, ` +
+          `received ${sonarStatus.analysisRevision || 'missing'}.`;
+        this.log(reason);
+        return { passed: false, reason };
+      }
       const conditions = new Map(
         sonarStatus.conditions.map(condition => [condition.metricKey, condition])
       );
@@ -116,13 +124,14 @@ export class VerifierGuard {
     }
 
     const host = process.env.SONAR_HOST_URL || 'https://sonarcloud.io';
-    const url = new URL('/api/qualitygates/project_status', host);
-    if (url.protocol !== 'https:') {
+    const analysesUrl = new URL('/api/project_analyses/search', host);
+    if (analysesUrl.protocol !== 'https:') {
       throw new Error('SonarQube API URL must use HTTPS.');
     }
-    url.searchParams.set('projectKey', projectKey);
+    analysesUrl.searchParams.set('project', projectKey);
+    analysesUrl.searchParams.set('ps', '1');
 
-    return new Promise<SonarQubeStatus>((resolve, reject) => {
+    const requestJson = <T>(url: URL): Promise<T> => new Promise<T>((resolve, reject) => {
       const request = https.get(url, {
         headers: {
           Authorization: `Basic ${Buffer.from(`${token}:`).toString('base64')}`,
@@ -138,22 +147,9 @@ export class VerifierGuard {
             return;
           }
           try {
-            const data = JSON.parse(body);
-            const projectStatus = data.projectStatus;
-            if (
-              !projectStatus ||
-              typeof projectStatus.status !== 'string' ||
-              !Array.isArray(projectStatus.conditions)
-            ) {
-              reject(new Error('SonarQube API response is missing project status conditions.'));
-              return;
-            }
-            resolve({
-              status: projectStatus.status,
-              conditions: projectStatus.conditions
-            });
+            resolve(JSON.parse(body) as T);
           } catch (error) {
-            reject(new Error(`Invalid SonarQube API response: ${error}`));
+            reject(new Error(`Invalid SonarQube API response from ${url.pathname}: ${error}`));
           }
         });
       });
@@ -163,5 +159,29 @@ export class VerifierGuard {
       });
       request.on('error', reject);
     });
+
+    const analysisResponse = await requestJson<{
+      analyses?: Array<{ key?: string; revision?: string }>;
+    }>(analysesUrl);
+    const latestAnalysis = analysisResponse.analyses?.[0];
+    if (!latestAnalysis?.key || !latestAnalysis.revision) {
+      throw new Error('SonarQube has no latest analysis with an SCM revision.');
+    }
+
+    const qualityGateUrl = new URL('/api/qualitygates/project_status', host);
+    qualityGateUrl.searchParams.set('analysisId', latestAnalysis.key);
+    const qualityResponse = await requestJson<{
+      projectStatus?: { status?: string; conditions?: SonarCondition[] };
+    }>(qualityGateUrl);
+    const projectStatus = qualityResponse.projectStatus;
+    if (!projectStatus || typeof projectStatus.status !== 'string' || !Array.isArray(projectStatus.conditions)) {
+      throw new Error('SonarQube API response is missing project status conditions.');
+    }
+    return {
+      status: projectStatus.status,
+      conditions: projectStatus.conditions,
+      analysisId: latestAnalysis.key,
+      analysisRevision: latestAnalysis.revision
+    };
   }
 }

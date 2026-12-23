@@ -1,5 +1,5 @@
 import * as fs from 'fs';
-import * as nodePath from 'path';
+import * as path from 'path';
 import { createHash } from 'crypto';
 import { execSync } from 'child_process';
 import { writeJsonAtomically } from './checkpoint';
@@ -16,7 +16,20 @@ interface Mutant {
   location?: unknown;
   replacement?: string;
   afterStatus?: string;
+  candidateMutationStatus?: string;
   commitSha?: string;
+  currentStage?: string;
+  taskStatus?: string;
+  generatedTestPath?: string;
+  lastSuccessfulOperation?: string;
+  lastVerificationResult?: {
+    passed: boolean;
+    reason?: string;
+    timestamp: string;
+  };
+  retryCount?: number;
+  updatedAt?: string;
+  omegaTaskIds?: string[];
 }
 
 interface Checkpoint {
@@ -24,6 +37,8 @@ interface Checkpoint {
   mutants: Mutant[];
   timestamp: string;
   inProgressIndex?: number;
+  currentMutantId?: string;
+  lastCompletedMutantId?: string;
   recoveryEvents?: number;
   beforeMutationScore?: number;
   afterMutationScore?: number;
@@ -108,7 +123,16 @@ export class ScoutAgent {
               status: previous.status,
               details: previous.details,
               branch: previous.branch,
-              commitSha: previous.commitSha
+              commitSha: previous.commitSha,
+              currentStage: previous.currentStage,
+              taskStatus: previous.taskStatus,
+              generatedTestPath: previous.generatedTestPath,
+              lastSuccessfulOperation: previous.lastSuccessfulOperation,
+              lastVerificationResult: previous.lastVerificationResult,
+              candidateMutationStatus: previous.candidateMutationStatus,
+              retryCount: previous.retryCount,
+              updatedAt: previous.updatedAt,
+              omegaTaskIds: previous.omegaTaskIds
             }
           : {}),
       };
@@ -127,7 +151,7 @@ export class ScoutAgent {
     );
     return checkpoint.mutants.filter(mutant =>
       survivors.some(survivor => survivor.id === mutant.id) &&
-      !['Merged', 'Verified', 'Quarantined', 'Failed'].includes(mutant.status)
+      !['Merged', 'Quarantined', 'Failed'].includes(mutant.status)
     );
   }
 
@@ -161,12 +185,73 @@ export class ScoutAgent {
       throw new Error(`Mutant ${id} is not present in checkpoint.json`);
     }
     mutant.status = status;
+    mutant.taskStatus = status.toLowerCase();
+    mutant.updatedAt = new Date().toISOString();
     if (details) {
       mutant.details = details;
     }
     if (branch) {
       mutant.branch = branch;
     }
+    checkpoint.timestamp = new Date().toISOString();
+    writeJsonAtomically(this.checkpointPath, checkpoint);
+  }
+
+  public markMutantInProgress(id: string): void {
+    const checkpoint = this.readCheckpoint();
+    const index = checkpoint.mutants.findIndex(mutant => mutant.id === id);
+    if (index < 0) throw new Error(`Mutant ${id} is not present in checkpoint.json`);
+    checkpoint.inProgressIndex = index;
+    checkpoint.currentMutantId = id;
+    checkpoint.timestamp = new Date().toISOString();
+    writeJsonAtomically(this.checkpointPath, checkpoint);
+  }
+
+  public markMutantComplete(id: string): void {
+    const checkpoint = this.readCheckpoint();
+    if (!checkpoint.mutants.some(mutant => mutant.id === id)) {
+      throw new Error(`Mutant ${id} is not present in checkpoint.json`);
+    }
+    checkpoint.lastCompletedMutantId = id;
+    delete checkpoint.inProgressIndex;
+    delete checkpoint.currentMutantId;
+    checkpoint.timestamp = new Date().toISOString();
+    writeJsonAtomically(this.checkpointPath, checkpoint);
+  }
+
+  public runCandidateMutationCheck(id: string): { status: string; passed: boolean } {
+    const checkpoint = this.readCheckpoint();
+    const mutant = checkpoint.mutants.find(candidate => candidate.id === id);
+    if (!mutant) throw new Error(`Mutant ${id} is not present in checkpoint.json`);
+    const report = this.flattenReport(this.runStrykerAndReadMutationReport());
+    const matching = report.find(candidate =>
+      candidate.strykerId === mutant.strykerId && candidate.file === mutant.file
+    );
+    const status = matching?.status || 'MissingFromCandidateReport';
+    mutant.candidateMutationStatus = status;
+    mutant.lastVerificationResult = {
+      passed: status === 'Killed',
+      reason: status === 'Killed'
+        ? undefined
+        : `Intended mutant ${mutant.strykerId} was ${status}, not Killed, in the candidate report.`,
+      timestamp: new Date().toISOString()
+    };
+    checkpoint.timestamp = new Date().toISOString();
+    writeJsonAtomically(this.checkpointPath, checkpoint);
+    return { status, passed: status === 'Killed' };
+  }
+
+  public updateMutantWorkflow(
+    id: string,
+    update: Partial<Pick<Mutant,
+      'currentStage' | 'generatedTestPath' | 'lastSuccessfulOperation' |
+      'lastVerificationResult' | 'retryCount' | 'omegaTaskIds' | 'taskStatus'
+    >>
+  ): void {
+    const checkpoint = this.readCheckpoint();
+    const mutant = checkpoint.mutants.find(candidate => candidate.id === id);
+    if (!mutant) throw new Error(`Mutant ${id} is not present in checkpoint.json`);
+    Object.assign(mutant, update, { updatedAt: new Date().toISOString() });
     checkpoint.timestamp = new Date().toISOString();
     writeJsonAtomically(this.checkpointPath, checkpoint);
   }
@@ -189,6 +274,10 @@ export class ScoutAgent {
       throw new Error(`Mutant ${id} is not present in checkpoint.json`);
     }
     mutant.status = 'Merged';
+    mutant.taskStatus = 'merged';
+    mutant.currentStage = 'completed';
+    mutant.lastSuccessfulOperation = 'fast-forward merge';
+    mutant.updatedAt = new Date().toISOString();
     mutant.branch = branch;
     mutant.commitSha = commitSha;
     checkpoint.branchesMerged = checkpoint.branchesMerged || [];

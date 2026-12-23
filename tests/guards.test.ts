@@ -42,7 +42,7 @@ describe('NightGate Guards Unit Tests', () => {
     const badTestPath = path.join(targetRepo, 'tests', 'bad.test.ts');
     fs.writeFileSync(badTestPath, `import * as fs from 'fs';\ndescribe('bad', () => { it('reads fs', () => { expect(true).toBe(true); }); });`);
 
-    const result = warden.inspectAndValidate('mutant/test-branch');
+    const result = warden.inspectAndValidate('mutant/test-branch', 'tests/bad.test.ts');
     expect(result.approved).toBe(false);
     expect(result.reason).toContain('fs');
   });
@@ -52,7 +52,7 @@ describe('NightGate Guards Unit Tests', () => {
     const badTestPath = path.join(targetRepo, 'tests', 'env.test.ts');
     fs.writeFileSync(badTestPath, `describe('env', () => { it('reads process.env', () => { expect(process.env.KEY).toBe('val'); }); });`);
 
-    const result = warden.inspectAndValidate('mutant/env-branch');
+    const result = warden.inspectAndValidate('mutant/env-branch', 'tests/env.test.ts');
     expect(result.approved).toBe(false);
     expect(result.reason).toContain('process.env');
   });

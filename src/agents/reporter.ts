@@ -28,25 +28,25 @@ export class ReporterAgent {
 
     const attacks = this.readJsonArray(path.join(this.runsDir, 'attacks.json'));
     const quarantine = this.readJsonArray(path.join(this.runsDir, 'quarantine.json'));
+    const omegaTasks = this.readOmegaTasks(path.join(this.runsDir, 'omega', 'task-results.json'));
     const checkpoint = this.readCheckpoint(path.join(this.runsDir, 'checkpoint.json'));
     const mutants = Array.isArray(checkpoint.mutants) ? checkpoint.mutants : [];
 
     const blockedAttacks = attacks.filter(attack =>
-      ['blocked', 'detected'].includes(String(attack.status).toLowerCase())
+      ['blocked', 'detected'].includes(String(attack.outcome || attack.status).toLowerCase())
     ).length;
+    const quarantinedIds = new Set(
+      quarantine.flatMap(record => Array.isArray(record.attackIds) ? record.attackIds : [])
+    );
     const quarantinedAttacks = attacks.filter(attack =>
-      String(attack.status).toLowerCase() === 'quarantined' ||
-      quarantine.some(record =>
-        record.attackId === attack.attackId ||
-        record.branch === attack.attackId ||
-        (Array.isArray(record.attackIds) && record.attackIds.includes(attack.attackId))
-      )
+      String(attack.outcome || attack.status).toLowerCase() === 'quarantined' ||
+      quarantinedIds.has(String(attack.attackId))
     ).length;
     const killedMutants = mutants.filter(mutant =>
       mutant.status === 'Killed' || mutant.afterStatus === 'Killed'
     ).length;
     const mergedBranches = mutants.filter(mutant => mutant.status === 'Merged').length;
-    const notes = this.buildHonestNotes(mutants, attacks);
+    const notes = this.buildHonestNotes(mutants, attacks, omegaTasks);
     const reportData = {
       mutants: mutants.map(mutant => ({
         kind: 'Mutant',
@@ -61,8 +61,8 @@ export class ReporterAgent {
       attacks: attacks.map(attack => ({
         kind: 'Intruder attack',
         id: attack.attackId || 'Unknown attack',
-        status: attack.status || 'Unknown',
-        category: this.categoryForStatus(String(attack.status || '')),
+        status: attack.outcome || attack.status || 'Unknown',
+        category: this.categoryForStatus(String(attack.outcome || attack.status || '')),
         receipt: {
           ...attack,
           relatedQuarantine: quarantine.filter(record =>
@@ -71,7 +71,8 @@ export class ReporterAgent {
             (Array.isArray(record.attackIds) && record.attackIds.includes(attack.attackId))
           )
         }
-      }))
+      })),
+      workflowTasks: omegaTasks
     };
 
     const generatedAt = new Date().toISOString();
@@ -258,6 +259,20 @@ The HTML dashboard is self-contained and available in \`morning-report.html\`.
     }
   }
 
+  private readOmegaTasks(filePath: string): ReportRecord[] {
+    if (!fs.existsSync(filePath)) return [];
+    try {
+      const value = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+      if (!value || typeof value !== 'object' || !value.tasks || typeof value.tasks !== 'object') {
+        throw new Error('Expected an Omega task ledger.');
+      }
+      return Object.values(value.tasks).filter(item => item && typeof item === 'object') as ReportRecord[];
+    } catch (error) {
+      this.log(`Unable to read ${path.basename(filePath)}: ${error}`);
+      return [];
+    }
+  }
+
   private categoryForStatus(status: string): string {
     const normalized = status.toLowerCase();
     if (normalized === 'merged') return 'merged';
@@ -272,7 +287,11 @@ The HTML dashboard is self-contained and available in \`morning-report.html\`.
     return typeof score === 'number' && Number.isFinite(score) ? `${score.toFixed(1)}%` : 'Not recorded';
   }
 
-  private buildHonestNotes(mutants: ReportRecord[], attacks: ReportRecord[]): string[] {
+  private buildHonestNotes(
+    mutants: ReportRecord[],
+    attacks: ReportRecord[],
+    omegaTasks: ReportRecord[]
+  ): string[] {
     const notes: string[] = [];
     for (const mutant of mutants) {
       const status = String(mutant.status || '').toLowerCase();
@@ -289,11 +308,19 @@ The HTML dashboard is self-contained and available in \`morning-report.html\`.
       }
     }
     for (const attack of attacks) {
-      const status = String(attack.status || '').toLowerCase();
+      const status = String(attack.outcome || attack.status || '').toLowerCase();
       if (status === 'missed' || status === 'failed') {
         notes.push(`Intruder attack ${String(attack.attackId || 'unknown')} was ${status}; investigate the target.`);
-      } else if (status === 'planted' || status === 'pending') {
+      } else if (status === 'skipped') {
+        notes.push(`Intruder attack ${String(attack.attackId || 'unknown')} was skipped: ${String(attack.detectionReason || 'no supported target file')}`);
+      } else if (status === 'planted' || status === 'pending' || status === 'exposed') {
         notes.push(`Intruder attack ${String(attack.attackId || 'unknown')} has no recorded detection outcome and requires human review.`);
+      }
+    }
+    for (const task of omegaTasks) {
+      const status = String(task.status || '').toLowerCase();
+      if (status === 'failed' || status === 'running') {
+        notes.push(`Omega task ${String(task.id || 'unknown')} is ${status}: ${String(task.error || 'completion is unconfirmed')}`);
       }
     }
     if (fs.existsSync(this.logPath)) {

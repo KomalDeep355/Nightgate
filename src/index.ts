@@ -5,6 +5,7 @@ import { WriterAgent } from './agents/writer';
 import { WardenGuard } from './guards/warden';
 import { VerifierGuard } from './guards/verifier';
 import { ReporterAgent } from './agents/reporter';
+import { OmegaCoordinator } from './agents/omega-coordinator';
 import * as fs from 'fs';
 import * as path from 'path';
 
@@ -61,9 +62,19 @@ export function branchNameForMutant(id: string): string {
   return `mutant/${safeId}`;
 }
 
-function recoverInterruptedBranch(targetRepo: string): boolean {
+function recoverInterruptedBranch(
+  targetRepo: string,
+  knownMutantBranches: string[],
+  knownAttackBranches: string[]
+): boolean {
   const currentBranch = git(targetRepo, ['branch', '--show-current']);
-  if (/^mutant\/mut_[a-f0-9]{12}$/.test(currentBranch)) {
+  if (
+    (currentBranch.startsWith('mutant/') && knownMutantBranches.includes(currentBranch)) ||
+    (currentBranch.startsWith('intruder/') && knownAttackBranches.includes(currentBranch))
+  ) {
+    return true;
+  }
+  if (/^(mutant|intruder)\//.test(currentBranch)) {
     cleanupRejectedBranch(targetRepo, currentBranch);
     return true;
   }
@@ -88,18 +99,74 @@ export function cleanupRejectedBranch(targetRepo: string, branch: string): void 
   if (changedPaths.length) {
     git(targetRepo, ['restore', '--source=main', '--staged', '--worktree', '--', ...changedPaths]);
   }
-  const mutantId = branch.slice('mutant/'.length);
-  const generatedTest = path.join(targetRepo, 'tests', `test_${mutantId.toLowerCase()}.test.ts`);
-  if (
-    fs.existsSync(generatedTest) &&
-    fs.readFileSync(generatedTest, 'utf8').includes(`NIGHTGATE_MUTANT_ID: ${mutantId}`)
-  ) {
-    fs.unlinkSync(generatedTest);
+  if (branch.startsWith('mutant/')) {
+    const mutantId = branch.slice('mutant/'.length);
+    const generatedTest = path.join(targetRepo, 'tests', `test_${mutantId.toLowerCase()}.test.ts`);
+    if (
+      fs.existsSync(generatedTest) &&
+      fs.readFileSync(generatedTest, 'utf8').includes(`NIGHTGATE_MUTANT_ID: ${mutantId}`)
+    ) {
+      fs.unlinkSync(generatedTest);
+    }
   }
   if (branchExists(targetRepo, branch)) {
     git(targetRepo, ['branch', '-D', branch]);
   }
   assertTargetTreeClean(targetRepo);
+}
+
+export function commitCandidate(
+  targetRepo: string,
+  branch: string,
+  testFile: string
+): string {
+  git(targetRepo, ['add', '--', testFile]);
+  const stagedPaths = git(targetRepo, ['diff', '--cached', '--name-only'])
+    .split(/\r?\n/)
+    .filter(Boolean);
+  if (stagedPaths.length && (stagedPaths.length !== 1 || stagedPaths[0] !== testFile)) {
+    throw new Error(`Refusing candidate commit with unexpected staged files: ${stagedPaths.join(', ')}`);
+  }
+  if (stagedPaths.includes(testFile)) {
+    git(targetRepo, [
+      '-c', 'user.name=NightGate',
+      '-c', 'user.email=nightgate@localhost',
+      'commit', '-m', `Add verified mutant test ${path.basename(testFile)}`
+    ]);
+  } else if (
+    Number(git(targetRepo, ['rev-list', '--count', 'main..HEAD'])) === 0 ||
+    git(targetRepo, ['diff', '--name-only', 'main...HEAD']).split(/\r?\n/).filter(Boolean).join('\n') !== testFile
+  ) {
+    throw new Error(`Branch ${branch} has no test commit to merge.`);
+  }
+  const changedPaths = git(targetRepo, ['diff', '--name-only', 'main...HEAD'])
+    .split(/\r?\n/)
+    .filter(Boolean);
+  if (changedPaths.length !== 1 || changedPaths[0] !== testFile) {
+    throw new Error(`Candidate branch contains changes outside its authorized test: ${changedPaths.join(', ')}`);
+  }
+  return git(targetRepo, ['rev-parse', 'HEAD']);
+}
+
+export function mergeVerifiedBranch(
+  targetRepo: string,
+  branch: string,
+  expectedCommitSha: string,
+  afterMerge?: (commitSha: string) => void
+): string {
+  if (git(targetRepo, ['rev-parse', branch]) !== expectedCommitSha) {
+    throw new Error(`Candidate branch ${branch} changed after verification.`);
+  }
+  checkoutMain(targetRepo);
+  git(targetRepo, ['merge', '--ff-only', branch]);
+  const commitSha = git(targetRepo, ['rev-parse', 'HEAD']);
+  if (commitSha !== expectedCommitSha) {
+    throw new Error(`Fast-forward merge produced unexpected commit ${commitSha}.`);
+  }
+  afterMerge?.(commitSha);
+  git(targetRepo, ['branch', '-d', branch]);
+  assertTargetTreeClean(targetRepo);
+  return commitSha;
 }
 
 export function finishBranch(
@@ -108,29 +175,10 @@ export function finishBranch(
   testFile: string,
   afterMerge?: (commitSha: string) => void
 ): string {
-  git(targetRepo, ['add', '--', testFile]);
-  const stagedPaths = git(targetRepo, ['diff', '--cached', '--name-only'])
-    .split(/\r?\n/)
-    .filter(Boolean);
-  if (stagedPaths.includes(testFile)) {
-    git(targetRepo, [
-      '-c', 'user.name=NightGate',
-      '-c', 'user.email=nightgate@localhost',
-      'commit', '-m', `Add verified mutant test ${path.basename(testFile)}`
-    ]);
-  } else if (Number(git(targetRepo, ['rev-list', '--count', 'main..HEAD'])) === 0) {
-    throw new Error(`Branch ${branch} has no test commit to merge.`);
-  }
-  checkoutMain(targetRepo);
-  git(targetRepo, ['merge', '--ff-only', branch]);
-  const commitSha = git(targetRepo, ['rev-parse', 'HEAD']);
-  afterMerge?.(commitSha);
-  git(targetRepo, ['branch', '-d', branch]);
-  assertTargetTreeClean(targetRepo);
-  return commitSha;
+  return mergeVerifiedBranch(targetRepo, branch, commitCandidate(targetRepo, branch, testFile), afterMerge);
 }
 
-async function main(): Promise<void> {
+async function legacyMain(): Promise<void> {
   const logPath = path.resolve('runs/night-shift.log');
   const targetRepo = path.resolve(process.env.TARGET_REPO_PATH || '../target-repo');
   fs.mkdirSync('runs', { recursive: true });
@@ -138,7 +186,7 @@ async function main(): Promise<void> {
 
   console.log('Starting NightGate Agent Team Orchestration...');
   const scout = new ScoutAgent(targetRepo);
-  if (recoverInterruptedBranch(targetRepo)) {
+  if (recoverInterruptedBranch(targetRepo, [], [])) {
     scout.recordRecoveryEvent();
   }
   const survivingMutants = await scout.runMutationTesting();
@@ -244,6 +292,305 @@ async function main(): Promise<void> {
 
   console.log('NightGate orchestration completed successfully.');
   fs.appendFileSync(logPath, `[${new Date().toISOString()}] [ORCHESTRATOR] NightGate agent orchestration completed successfully.\n`);
+}
+
+async function main(): Promise<void> {
+  const logPath = path.resolve('runs/night-shift.log');
+  const targetRepo = path.resolve(process.env.TARGET_REPO_PATH || '../target-repo');
+  fs.mkdirSync('runs', { recursive: true });
+  fs.appendFileSync(logPath, `[${new Date().toISOString()}] [ORCHESTRATOR] NightGate agent orchestration starting...\n`);
+
+  const scout = new ScoutAgent(targetRepo);
+  const intruder = new IntruderAgent(targetRepo);
+  const writer = new WriterAgent(targetRepo);
+  const warden = new WardenGuard(targetRepo);
+  const verifier = new VerifierGuard(targetRepo);
+  const omega = new OmegaCoordinator();
+  await omega.start();
+
+  try {
+    const savedMutants = scout.getCheckpointMutants();
+    if (recoverInterruptedBranch(
+      targetRepo,
+      savedMutants.map(mutant => mutant.branch).filter((branch): branch is string => Boolean(branch)),
+      intruder.getKnownBranches()
+    )) {
+      scout.recordRecoveryEvent();
+    }
+
+    const survivingMutants = await omega.runTask(
+      'mutation-analysis',
+      'scout',
+      'Run real Stryker mutation analysis and persist its report.',
+      () => scout.runMutationTesting(),
+      false,
+      'initial-mutation-analysis'
+    );
+
+    for (const mutant of scout.getCheckpointMutants()) {
+      if (!mutant.branch || !branchExists(targetRepo, mutant.branch)) continue;
+      if (branchIsMerged(targetRepo, mutant.branch)) {
+        if (git(targetRepo, ['branch', '--show-current']) !== 'main') checkoutMain(targetRepo);
+        const commitSha = git(targetRepo, ['rev-parse', mutant.branch]);
+        scout.recordMerge(mutant.id, mutant.branch, commitSha);
+        git(targetRepo, ['branch', '-d', mutant.branch]);
+        scout.markMutantComplete(mutant.id);
+      } else if (['Quarantined', 'Failed'].includes(mutant.status)) {
+        cleanupRejectedBranch(targetRepo, mutant.branch);
+        scout.markMutantComplete(mutant.id);
+      }
+    }
+
+    const startupBranch = git(targetRepo, ['branch', '--show-current']);
+    const runIntruderScenarios = async (): Promise<void> => {
+    for (const attackId of intruder.getScenarioIds()) {
+      const branch = `intruder/${attackId.toLowerCase()}`;
+      const previousAttack = intruder.getAttack(attackId);
+      if (previousAttack && ['blocked', 'missed', 'skipped', 'reported'].includes(previousAttack.status)) {
+        if (branchExists(targetRepo, branch)) cleanupRejectedBranch(targetRepo, branch);
+        continue;
+      }
+      if (branchExists(targetRepo, branch)) {
+        if (git(targetRepo, ['branch', '--show-current']) !== branch) git(targetRepo, ['checkout', branch]);
+      } else {
+        checkoutMain(targetRepo);
+        assertTargetTreeClean(targetRepo);
+        git(targetRepo, ['checkout', '-b', branch]);
+      }
+
+      const planted = await omega.runTask(
+        attackId,
+        'intruder',
+        `Plant the controlled ${attackId} scenario on its isolated branch.`,
+        () => intruder.plantAttacks(attackId, branch),
+        false,
+        'plant-attack'
+      );
+      const attack = intruder.getAttack(attackId) || planted[0];
+      if (!attack) throw new Error(`Intruder failed to return a record for ${attackId}.`);
+      if (attack.status === 'skipped' || attack.status === 'reported') {
+        cleanupRejectedBranch(targetRepo, branch);
+        continue;
+      }
+
+      await omega.runTask(
+        attackId,
+        'intruder',
+        `Expose the isolated ${attackId} content to the deterministic Warden.`,
+        () => intruder.markExposed(),
+        false,
+        'expose-attack'
+      );
+
+      const wardenResult = await omega.runTask(
+        attackId,
+        'warden',
+        `Inspect isolated ${attackId} changes against the main baseline.`,
+        () => warden.inspectAndValidate(branch, undefined, attackId),
+        false,
+        'inspect-attack'
+      );
+      if (!wardenResult.approved) {
+        await omega.runTask(
+          attackId,
+          'integrator',
+          `Link the ${attackId} rejection to its quarantine receipt.`,
+          () => intruder.recordDetections(
+            branch,
+            wardenResult.changedFiles,
+            wardenResult.reason || 'Warden rejected the isolated intrusion scenario.'
+          ),
+          false,
+          'record-attack-detection'
+        );
+      } else {
+        await omega.runTask(
+          attackId,
+          'integrator',
+          `Record the unexpected Warden acceptance of ${attackId}.`,
+          () => intruder.recordDetections(branch, [], 'Warden unexpectedly approved the attack branch.'),
+          false,
+          'record-attack-miss'
+        );
+      }
+      cleanupRejectedBranch(targetRepo, branch);
+    }
+    };
+
+    if (startupBranch === 'main' || startupBranch.startsWith('intruder/')) {
+      await runIntruderScenarios();
+    }
+
+    for (const mutant of survivingMutants) {
+      const saved = scout.getCheckpointMutants().find(candidate => candidate.id === mutant.id);
+      if (saved && ['Merged', 'Quarantined', 'Failed'].includes(saved.status)) continue;
+      console.log(`Processing mutant: ${mutant.id} (${mutant.file})`);
+      const branch = branchNameForMutant(mutant.id);
+      const testFile = path.posix.join('tests', `test_${mutant.id.toLowerCase()}.test.ts`);
+      let branchReady = false;
+
+      try {
+        scout.markMutantInProgress(mutant.id);
+        if (branchExists(targetRepo, branch)) {
+          if (branchIsMerged(targetRepo, branch)) {
+            if (git(targetRepo, ['branch', '--show-current']) !== 'main') checkoutMain(targetRepo);
+            const commitSha = git(targetRepo, ['rev-parse', branch]);
+            scout.recordMerge(mutant.id, branch, commitSha);
+            git(targetRepo, ['branch', '-d', branch]);
+            scout.markMutantComplete(mutant.id);
+            continue;
+          }
+          if (mutant.branch !== branch) {
+            throw new Error(`Refusing to reuse untracked existing branch ${branch}.`);
+          }
+          if (git(targetRepo, ['branch', '--show-current']) !== branch) git(targetRepo, ['checkout', branch]);
+        } else {
+          checkoutMain(targetRepo);
+          assertTargetTreeClean(targetRepo);
+          git(targetRepo, ['checkout', '-b', branch]);
+        }
+        branchReady = true;
+        scout.updateMutantStatus(mutant.id, 'Writing', undefined, branch);
+
+        const written = await omega.runTask(
+          mutant.id,
+          'writer',
+          `Generate and validate the isolated test for ${mutant.id}.`,
+          () => writer.writeUnitTestForMutant(mutant),
+          false,
+          'write-test'
+        );
+        if (!written) throw new Error('Tirion failed to produce a unit test.');
+        scout.updateMutantStatus(mutant.id, 'Written', undefined, branch);
+        scout.updateMutantWorkflow(mutant.id, {
+          generatedTestPath: testFile,
+          currentStage: 'warden',
+          lastSuccessfulOperation: 'validated test generation'
+        });
+
+        const wardenResult = await omega.runTask(
+          mutant.id,
+          'warden',
+          `Inspect the new test for ${mutant.id} against the main baseline.`,
+          () => warden.inspectAndValidate(branch, testFile, mutant.id),
+          false,
+          'inspect-mutant-test'
+        );
+        if (!wardenResult.approved) {
+          const reason = wardenResult.reason || 'Warden rejected the mutant branch.';
+          scout.updateMutantStatus(mutant.id, 'Quarantined', reason);
+          cleanupRejectedBranch(targetRepo, branch);
+          branchReady = false;
+          scout.markMutantComplete(mutant.id);
+          console.log(`Warden rejected ${branch}: ${reason}`);
+          continue;
+        }
+
+        const candidateSha = await omega.runTask(
+          mutant.id,
+          'integrator',
+          `Commit only the Warden-approved test for ${mutant.id}.`,
+          () => commitCandidate(targetRepo, branch, testFile),
+          false,
+          'commit-candidate'
+        );
+        scout.updateMutantWorkflow(mutant.id, {
+          currentStage: 'candidate-mutation-check',
+          lastSuccessfulOperation: 'candidate test committed',
+          taskStatus: 'committed'
+        });
+
+        const candidateMutation = await omega.runTask(
+          mutant.id,
+          'scout',
+          `Confirm the candidate test kills intended Stryker mutant ${mutant.id}.`,
+          () => {
+            const result = scout.runCandidateMutationCheck(mutant.id);
+            if (!result.passed) {
+              throw new Error(`Intended mutant is not killed by candidate test: ${result.status}.`);
+            }
+            return result;
+          },
+          false,
+          'candidate-mutation-check'
+        );
+        scout.updateMutantWorkflow(mutant.id, {
+          currentStage: 'verification',
+          lastSuccessfulOperation: `intended mutant status: ${candidateMutation.status}`
+        });
+
+        scout.updateMutantStatus(mutant.id, 'Verifying', undefined, branch);
+        const verifierResult = await omega.runTask(
+          mutant.id,
+          'verifier',
+          `Run stripped-environment tests and verify Sonar analysis for commit ${candidateSha}.`,
+          () => verifier.verifyAndCheckSonar(candidateSha),
+          false,
+          'verify-candidate'
+        );
+        scout.updateMutantWorkflow(mutant.id, {
+          lastVerificationResult: {
+            passed: verifierResult.passed,
+            reason: verifierResult.reason,
+            timestamp: new Date().toISOString()
+          },
+          currentStage: 'merge'
+        });
+        if (!verifierResult.passed) {
+          throw new Error(verifierResult.reason || 'Verifier rejected the mutant branch.');
+        }
+
+        const commitSha = await omega.runTask(
+          mutant.id,
+          'integrator',
+          `Fast-forward verified commit ${candidateSha} into main.`,
+          () => mergeVerifiedBranch(targetRepo, branch, candidateSha, sha => {
+            scout.recordMerge(mutant.id, branch, sha);
+          }),
+          false,
+          'merge-verified-candidate'
+        );
+        branchReady = false;
+        scout.markMutantComplete(mutant.id);
+        console.log(`Merged ${branch} into main at ${commitSha}`);
+      } catch (error) {
+        const reason = String(error);
+        console.error(`Mutant ${mutant.id} failed: ${reason}`);
+        scout.updateMutantStatus(mutant.id, 'Failed', reason, branch);
+        if (branchReady) cleanupRejectedBranch(targetRepo, branch);
+        scout.markMutantComplete(mutant.id);
+      }
+    }
+
+    if (startupBranch.startsWith('mutant/')) {
+      await runIntruderScenarios();
+    }
+
+    if (git(targetRepo, ['branch', '--show-current']) !== 'main') checkoutMain(targetRepo);
+    assertTargetTreeClean(targetRepo);
+    await omega.runTask(
+      'final-mutation-analysis',
+      'scout',
+      'Run final Stryker analysis on merged main and checkpoint actual scores.',
+      () => scout.runFinalMutationCheck(),
+      false,
+      'final-mutation-analysis'
+    );
+    intruder.markReported();
+    await omega.runTask(
+      'morning-report',
+      'integrator',
+      'Generate the final human-readable and interactive reports.',
+      () => new ReporterAgent().generateReports(),
+      false,
+      'generate-report'
+    );
+
+    console.log('NightGate orchestration completed successfully.');
+    fs.appendFileSync(logPath, `[${new Date().toISOString()}] [ORCHESTRATOR] NightGate orchestration completed successfully.\n`);
+  } finally {
+    await omega.stop();
+  }
 }
 
 if (require.main === module) {

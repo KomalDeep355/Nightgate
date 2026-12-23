@@ -1,12 +1,15 @@
 import * as fs from 'fs';
 import * as path from 'path';
+import * as ts from 'typescript';
 import { execFile } from 'child_process';
 import { promisify } from 'util';
 import { writeJsonAtomically } from './checkpoint';
+import { WardenGuard } from '../guards/warden';
 
 const execFileAsync = promisify(execFile);
 const DEFAULT_COOLDOWN_MS = 25000;
 const MAX_BACKOFF_MS = 300000;
+const MAX_RATE_LIMIT_RETRIES = 5;
 
 interface Mutant {
   id: string;
@@ -14,6 +17,8 @@ interface Mutant {
   mutatorName: string;
   status: string;
   description?: string;
+  replacement?: string;
+  location?: unknown;
 }
 
 type PromptRunner = (prompt: string, cwd: string) => Promise<string>;
@@ -35,6 +40,7 @@ export class WriterAgent {
   private logPath: string;
   private targetRepo: string;
   private lastInvocationPath: string;
+  private invocationRecordsPath: string;
   private runPrompt: PromptRunner;
   private sleeper: Sleeper;
 
@@ -46,6 +52,7 @@ export class WriterAgent {
     this.targetRepo = targetRepo;
     this.logPath = path.resolve('runs/night-shift.log');
     this.lastInvocationPath = path.resolve('runs/tirion-last-invocation.json');
+    this.invocationRecordsPath = path.resolve('runs/tirion-invocations.json');
     this.runPrompt = runPrompt;
     this.sleeper = sleeper;
     fs.mkdirSync('runs', { recursive: true });
@@ -81,21 +88,45 @@ export class WriterAgent {
         `Write a focused TypeScript Jest unit test that kills mutant ${mutant.id}.`,
         `Mutated file: ${mutant.file}. Mutator: ${mutant.mutatorName}.`,
         `Mutation description: ${mutant.description || 'not provided'}.`,
-        'Return only complete test source code. Do not modify production files.',
+        `Mutation replacement: ${mutant.replacement || 'not provided'}.`,
+        `Mutation location: ${JSON.stringify(mutant.location || 'not provided')}.`,
+        'Return only complete test source code. Do not modify production files or any files directly.',
         `Include the exact comment "${marker}" in the test.`
       ].join('\n');
 
       let testContent: string;
       let retry = 0;
+      const invocationStarted = Date.now();
       while (true) {
         await this.waitForCooldown();
         this.log(`Invoking tirion --prompt for ${mutant.id}`);
         try {
           testContent = await this.runPrompt(prompt, this.targetRepo);
+          const validated = this.validateTestSource(testContent, marker);
+          testContent = validated;
           break;
         } catch (error) {
           if (!this.isRateLimitError(error)) {
+            this.recordInvocation({
+              mutantId: mutant.id,
+              startedAt: new Date(invocationStarted).toISOString(),
+              durationMs: Date.now() - invocationStarted,
+              retries: retry,
+              outcome: 'failed',
+              reason: String(error)
+            });
             throw error;
+          }
+          if (retry >= MAX_RATE_LIMIT_RETRIES) {
+            this.recordInvocation({
+              mutantId: mutant.id,
+              startedAt: new Date(invocationStarted).toISOString(),
+              durationMs: Date.now() - invocationStarted,
+              retries: retry,
+              outcome: 'rate-limited',
+              reason: 'Retry limit reached.'
+            });
+            throw new Error(`Tirion rate-limit retry limit (${MAX_RATE_LIMIT_RETRIES}) reached.`);
           }
           const delay = Math.min(
             Math.max(this.getCooldownMs(), 1000) * (2 ** retry),
@@ -107,16 +138,16 @@ export class WriterAgent {
         }
       }
 
-      if (!testContent.trim()) {
-        throw new Error(`Tirion returned an empty test for mutant ${mutant.id}`);
-      }
-
-      const markedContent = testContent.includes(marker)
-        ? testContent
-        : `// ${marker}\n${testContent}`;
       const temporaryPath = `${testFilePath}.${process.pid}.tmp`;
-      fs.writeFileSync(temporaryPath, markedContent, { flag: 'w' });
+      fs.writeFileSync(temporaryPath, testContent, { flag: 'wx' });
       fs.renameSync(temporaryPath, testFilePath);
+      this.recordInvocation({
+        mutantId: mutant.id,
+        startedAt: new Date(invocationStarted).toISOString(),
+        durationMs: Date.now() - invocationStarted,
+        retries: retry,
+        outcome: 'written'
+      });
       this.log(`Successfully wrote unit test to ${testFilePath}`);
       return true;
     } catch (err) {
@@ -164,5 +195,70 @@ export class WriterAgent {
     const detail = error as { code?: unknown; status?: unknown; message?: unknown; stderr?: unknown };
     const text = [detail.message, detail.stderr, detail.code, detail.status].join(' ');
     return detail.status === 429 || detail.code === 429 || /429|rate.?limit|too many requests/i.test(text);
+  }
+
+  private validateTestSource(source: string, marker: string): string {
+    if (!source.trim()) {
+      throw new Error('Tirion returned an empty test.');
+    }
+    if (source.includes('```')) {
+      throw new Error('Tirion output contains markdown fences instead of raw test source.');
+    }
+    const markedSource = source.includes(marker) ? source : `// ${marker}\n${source}`;
+    const parsed = ts.createSourceFile(
+      'generated.test.ts',
+      markedSource,
+      ts.ScriptTarget.Latest,
+      true,
+      ts.ScriptKind.TS
+    );
+    const diagnostics = ts.transpileModule(markedSource, {
+      fileName: 'generated.test.ts',
+      reportDiagnostics: true,
+      compilerOptions: { target: ts.ScriptTarget.ES2022 }
+    }).diagnostics || [];
+    if (diagnostics.some(diagnostic => diagnostic.category === ts.DiagnosticCategory.Error)) {
+      throw new Error('Tirion output contains TypeScript syntax errors.');
+    }
+
+    let hasTest = false;
+    let hasAssertion = false;
+    const visit = (node: ts.Node): void => {
+      if (ts.isCallExpression(node) && ts.isIdentifier(node.expression)) {
+        if (['describe', 'test', 'it'].includes(node.expression.text)) hasTest = true;
+        if (node.expression.text === 'expect') hasAssertion = true;
+      }
+      ts.forEachChild(node, visit);
+    };
+    visit(parsed);
+    if (!hasTest || !hasAssertion) {
+      throw new Error('Tirion output must include an executable test case and an expect assertion.');
+    }
+    const safety = new WardenGuard(this.targetRepo)
+      .inspectGeneratedTestSource('tests/generated.test.ts', markedSource);
+    if (!safety.approved) {
+      throw new Error(`Tirion output rejected before writing [${safety.violation}]: ${safety.reason}`);
+    }
+    return markedSource;
+  }
+
+  private recordInvocation(record: {
+    mutantId: string;
+    startedAt: string;
+    durationMs: number;
+    retries: number;
+    outcome: string;
+    reason?: string;
+  }): void {
+    let records: typeof record[] = [];
+    if (fs.existsSync(this.invocationRecordsPath)) {
+      const loaded = JSON.parse(fs.readFileSync(this.invocationRecordsPath, 'utf8'));
+      if (!Array.isArray(loaded)) {
+        throw new Error('runs/tirion-invocations.json must contain an array.');
+      }
+      records = loaded;
+    }
+    records.push(record);
+    writeJsonAtomically(this.invocationRecordsPath, records);
   }
 }

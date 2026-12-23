@@ -5,11 +5,12 @@ NightGate is an autonomous Omega-based agent team that continuously hardens code
 ## Architecture
 
 - **`src/agents/scout.ts`**: Runs `npx stryker run --reporters json` in `TARGET_REPO_PATH`, parses the real `reports/mutation/mutation.json`, and records real surviving mutants and before/after scores in `runs/checkpoint.json`.
-- **`src/agents/intruder.ts`**: Plants scripted prompt-injection comments on a candidate branch and links detected attacks to Warden quarantine receipts in `runs/attacks.json` and `runs/quarantine.json`.
+- **`src/agents/intruder.ts`**: Runs controlled prompt-injection scenarios one at a time on isolated `intruder/<id>` branches, records actual Warden outcomes, and links detections to quarantine receipts.
 - **`src/index.ts`**: Creates isolated `mutant/<id>` branches, stages candidate tests, and merges passing branches into `main` with `--ff-only`. Rejected branches are restored to a clean `main` and deleted. Successful commit SHAs are checkpointed and included in report receipts.
-- **`src/agents/writer.ts`**: Invokes `tirion --prompt` in headless mode to write a unit test for each surviving mutant. Calls are separated by `COOLDOWN_MS` (default `25000`); rate-limit responses use exponential backoff. The cooldown timestamp is persisted in `runs/tirion-last-invocation.json`.
-- **`src/guards/warden.ts`**: Deterministic (zero LLM) module that inspects staged and unstaged diffs against `main` and statically scans test files. Rejects and quarantines branches when files outside `tests/` are modified, a test exceeds 120 lines, or forbidden tokens (`fs`, `child_process`, `net`, `http`, `https`, `dgram`, `vm`, `process.env`, `dotenv`, `eval`, `fetch`, `axios`) appear. Writes forensics to `runs/quarantine.json`.
-- **`src/guards/verifier.ts`**: Runs the target's `npm test` script in a stripped environment and checks the SonarQube quality gate API. Verification fails closed unless tests pass and SonarQube reports `OK` with zero new bugs and vulnerabilities.
+- **`src/agents/writer.ts`**: Invokes `tirion --prompt` to generate one test for a surviving mutant. Calls are separated by `COOLDOWN_MS` (default `25000`); rate-limit responses use bounded exponential backoff. Output is syntax-, test-shape-, and Warden-policy-validated before it is written. Cooldown state and invocation receipts are persisted under `runs/`.
+- **`src/agents/omega-coordinator.ts`**: Persists lifecycle assignments and operation outputs in the Omega harness and a local result ledger. Stable task IDs allow completed work to be reused after restart; local Omega processes are not an OS security boundary.
+- **`src/guards/warden.ts`**: Deterministic (zero LLM) module that inspects staged, unstaged, branch, and untracked changes against `main`. It permits only the explicitly authorized new test and statically rejects dangerous imports/APIs, environment/global access, disabled tests, and tests without runnable assertions. Writes forensics to `runs/quarantine.json`.
+- **`src/guards/verifier.ts`**: Runs the target's `npm test` script in a stripped environment and checks the SonarQube quality gate for the latest analysis. Candidate verification requires that analysis SCM revision match the candidate commit, with `OK` and zero new bugs/vulnerabilities.
 - **`src/agents/reporter.ts`**: Generates `runs/morning-report.md` and a self-contained, interactive `runs/morning-report.html` with KPI cards, filters, forensic receipts, and honest shift notes.
 
 ## Unattended run configuration
@@ -18,7 +19,9 @@ NightGate is an autonomous Omega-based agent team that continuously hardens code
 - The target checkout must have a clean working tree and a local `main` branch, with Stryker installed/configured and a working `npm test` script. NightGate fails closed on a missing Stryker report or unexpected target changes.
 - Set `SONAR_PROJECT_KEY` and `SONAR_TOKEN`; the token is never passed into the test process.
 - Set `COOLDOWN_MS` to override the default delay between Tirion invocations.
-- `runs/checkpoint.json` is atomically updated before and after each mutant, retaining the current mutant and workflow status for recovery.
+- `runs/checkpoint.json` is atomically updated before and after mutant stages, retaining the active mutant and workflow status for recovery. Omega task output is in `runs/omega/task-results.json`.
+- The candidate test must kill its intended Stryker mutant before stripped tests, Sonar verification, and the fast-forward merge can proceed.
+- Intruder scenarios require one of the supported target files listed in `src/agents/intruder.ts`; unsupported scenarios are recorded as skipped rather than reported as blocked.
 
 ## Setup Steps
 
