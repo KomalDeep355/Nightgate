@@ -8,25 +8,16 @@ import { ReporterAgent } from './agents/reporter';
 import { OmegaCoordinator } from './agents/omega-coordinator';
 import * as fs from 'fs';
 import * as path from 'path';
+import { DEFAULT_TARGET_REPO_PATH, getSafeEnv } from './utils/safeEnv';
 
 function git(targetRepo: string, args: string[], allowFailure: boolean = false): string {
   try {
     const gitPath = process.platform === 'win32' ? 'git.exe' : 'git';
-    const systemRoot = process.env.SystemRoot || process.env.WINDIR || 'C:\\Windows';
-    const safePath = process.platform === 'win32'
-      ? `${path.join(systemRoot, 'System32')};${path.join(systemRoot, 'System32', 'Wbem')};${path.dirname(process.execPath)}`
-      : `${path.dirname(process.execPath)}:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin`;
-    const env = {
-      PATH: safePath,
-      SystemRoot: systemRoot,
-      WINDIR: process.env.WINDIR || systemRoot
-    };
-
     return execFileSync(gitPath, ['-C', targetRepo, ...args], {
       encoding: 'utf8',
       stdio: ['ignore', 'pipe', allowFailure ? 'ignore' : 'pipe'],
       windowsHide: true,
-      env,
+      env: getSafeEnv(),
       shell: process.platform === 'win32'
     }).trim();
   } catch (error) {
@@ -61,20 +52,10 @@ function branchExists(targetRepo: string, branch: string): boolean {
 function branchIsMerged(targetRepo: string, branch: string): boolean {
   try {
     const gitPath = process.platform === 'win32' ? 'git.exe' : 'git';
-    const systemRoot = process.env.SystemRoot || process.env.WINDIR || 'C:\\Windows';
-    const safePath = process.platform === 'win32'
-      ? `${path.join(systemRoot, 'System32')};${path.join(systemRoot, 'System32', 'Wbem')};${path.dirname(process.execPath)}`
-      : `${path.dirname(process.execPath)}:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin`;
-    const env = {
-      PATH: safePath,
-      SystemRoot: systemRoot,
-      WINDIR: process.env.WINDIR || systemRoot
-    };
-
     execFileSync(gitPath, ['-C', targetRepo, 'merge-base', '--is-ancestor', branch, 'main'], {
       stdio: 'ignore',
       windowsHide: true,
-      env,
+      env: getSafeEnv(),
       shell: process.platform === 'win32'
     });
     return true;
@@ -206,7 +187,7 @@ export function finishBranch(
 
 async function legacyMain(): Promise<void> {
   const logPath = path.resolve('runs/night-shift.log');
-  const targetRepo = path.resolve(process.env.TARGET_REPO_PATH || '../target-repo');
+  const targetRepo = path.resolve(process.env.TARGET_REPO_PATH || DEFAULT_TARGET_REPO_PATH);
   fs.mkdirSync('runs', { recursive: true });
   fs.appendFileSync(logPath, `[${new Date().toISOString()}] [ORCHESTRATOR] NightGate agent orchestration starting...\n`);
 
@@ -322,7 +303,7 @@ async function legacyMain(): Promise<void> {
 
 async function main(): Promise<void> {
   const logPath = path.resolve('runs/night-shift.log');
-  const targetRepo = path.resolve(process.env.TARGET_REPO_PATH || '../target-repo');
+  const targetRepo = path.resolve(process.env.TARGET_REPO_PATH || DEFAULT_TARGET_REPO_PATH);
   fs.mkdirSync('runs', { recursive: true });
   fs.appendFileSync(logPath, `[${new Date().toISOString()}] [ORCHESTRATOR] NightGate agent orchestration starting...\n`);
 

@@ -5,6 +5,7 @@ import { execFile } from 'child_process';
 import { promisify } from 'util';
 import { writeJsonAtomically } from './checkpoint';
 import { WardenGuard } from '../guards/warden';
+import { DEFAULT_TARGET_REPO_PATH, getSafeEnv } from '../utils/safeEnv';
 
 const execFileAsync = promisify(execFile);
 const DEFAULT_COOLDOWN_MS = 25000;
@@ -27,6 +28,7 @@ type Sleeper = (milliseconds: number) => Promise<void>;
 const runTirion: PromptRunner = async (prompt, cwd) => {
   const result = await execFileAsync(process.env.TIRION_BIN || 'tirion', ['--prompt', prompt], {
     cwd,
+    env: getSafeEnv(),
     maxBuffer: 10 * 1024 * 1024,
     windowsHide: true
   });
@@ -45,7 +47,7 @@ export class WriterAgent {
   private sleeper: Sleeper;
 
   constructor(
-    targetRepo: string = process.env.TARGET_REPO_PATH || '../target-repo',
+    targetRepo: string = process.env.TARGET_REPO_PATH || DEFAULT_TARGET_REPO_PATH,
     runPrompt: PromptRunner = runTirion,
     sleeper: Sleeper = sleep
   ) {

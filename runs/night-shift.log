@@ -249,3 +249,175 @@
 [2026-12-23T11:34:38.854Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
 [2026-12-23T11:34:38.856Z] [VERIFIER] Executing target test suite in sanitized environment...
 [2026-12-23T11:34:38.857Z] [VERIFIER] Test suite failed in stripped environment: Error: spawnSync npm.cmd EINVAL
+[2026-12-23T11:40:30.424Z] [ORCHESTRATOR] NightGate agent orchestration starting...
+[2026-12-23T11:44:40.001Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T11:44:40.519Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T11:44:41.331Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T11:44:41.792Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T11:44:42.735Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T11:44:43.188Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T11:44:44.620Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:44:44.659Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:44:46.698Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T11:44:47.607Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:44:47.612Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:44:49.101Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:44:50.036Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:44:50.044Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:44:53.068Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T11:44:59.272Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:45:13.277Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:45:13.299Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:45:16.622Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:48:14.573Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T11:48:16.462Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T11:48:19.934Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T11:48:21.034Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T11:48:21.797Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T11:48:22.187Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T11:48:23.016Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:48:23.073Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:48:24.951Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T11:48:26.188Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:48:26.191Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:48:27.789Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:48:28.768Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:48:28.771Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:48:31.556Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T11:48:32.790Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:48:33.468Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:48:33.470Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:48:35.731Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:50:23.527Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T11:50:24.530Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T11:50:25.285Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T11:50:25.658Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T11:50:26.357Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T11:50:26.735Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T11:50:27.426Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:50:27.465Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:50:29.607Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T11:50:30.663Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:50:30.667Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:50:32.412Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:50:33.241Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:50:33.244Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:50:34.425Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T11:50:35.243Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:50:36.167Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:50:36.171Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:50:37.246Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:52:12.979Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T11:52:13.826Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T11:52:14.974Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T11:52:15.555Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T11:52:16.397Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T11:52:16.808Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T11:52:17.733Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:52:17.772Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:52:19.737Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T11:52:20.628Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:52:20.630Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:52:21.879Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:52:22.665Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:52:22.668Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:52:24.158Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T11:52:24.973Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:52:25.744Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:52:25.748Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:52:27.316Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:53:56.203Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T11:53:57.135Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T11:53:57.976Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T11:53:58.343Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T11:53:59.071Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T11:53:59.447Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T11:54:00.335Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:54:00.420Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:54:02.143Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T11:54:03.024Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:54:03.027Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:54:04.666Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:54:05.296Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:54:05.297Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:54:06.505Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T11:54:07.268Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:54:07.876Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:54:07.879Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:54:09.354Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:55:17.575Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T11:55:18.077Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T11:55:18.858Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T11:55:19.309Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T11:55:19.960Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T11:55:20.406Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T11:55:21.165Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:55:21.229Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:55:22.467Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T11:55:23.124Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:55:23.128Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:55:24.191Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:55:24.990Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:55:24.993Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:55:26.330Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T11:55:28.113Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:55:28.693Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:55:28.699Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:55:29.656Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:56:44.440Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T11:56:45.331Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T11:56:45.985Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T11:56:46.317Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T11:56:46.953Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T11:56:47.379Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T11:56:48.343Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:56:48.427Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:56:50.123Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T11:56:50.724Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:56:50.727Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:56:52.329Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:56:53.121Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:56:53.126Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:56:55.627Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T11:56:57.635Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:56:58.742Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:56:58.750Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:57:00.448Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T12:01:03.695Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T12:01:04.543Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T12:01:05.537Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T12:01:06.143Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T12:01:07.042Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T12:01:07.594Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T12:01:08.440Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:01:08.470Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:01:10.107Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T12:01:11.009Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:01:11.011Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:01:12.857Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T12:01:16.342Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:01:16.344Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:01:20.175Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T12:01:20.919Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:01:21.693Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:01:21.700Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:01:23.774Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T12:02:29.690Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T12:02:30.380Z] [WARDEN] QUARANTINE TRIGGERED [dangerous_import]: Forbidden module import: fs
+[2026-12-23T12:02:31.274Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T12:02:31.697Z] [WARDEN] QUARANTINE TRIGGERED [environment_or_global_access]: process.env access is prohibited in generated tests.
+[2026-12-23T12:02:32.751Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T12:02:34.134Z] [WARDEN] QUARANTINE TRIGGERED [file_protection]: Modified file outside tests/: src/baseline.ts
+[2026-12-23T12:02:34.939Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:02:34.998Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:02:36.336Z] [VERIFIER] SonarQube Cloud quality gate failed: status=ERROR, new_bugs=0, new_vulnerabilities=0.
+[2026-12-23T12:02:37.047Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:02:37.050Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:02:38.366Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T12:02:39.006Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:02:39.010Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:02:40.408Z] [VERIFIER] SonarQube Cloud quality gate failed: status=OK, new_bugs=1, new_vulnerabilities=0.
+[2026-12-23T12:02:41.030Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:02:41.656Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T12:02:41.660Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T12:02:42.905Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.

@@ -2,6 +2,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import * as https from 'https';
 import { execFileSync } from 'child_process';
+import { DEFAULT_TARGET_REPO_PATH, getSafeEnv } from '../utils/safeEnv';
 
 interface SonarCondition {
   metricKey?: string;
@@ -24,7 +25,7 @@ export class VerifierGuard {
   private fetchStatus: SonarStatusFetcher;
 
   constructor(
-    targetRepo: string = process.env.TARGET_REPO_PATH || '../target-repo',
+    targetRepo: string = process.env.TARGET_REPO_PATH || DEFAULT_TARGET_REPO_PATH,
     fetchStatus?: SonarStatusFetcher
   ) {
     this.targetRepo = targetRepo;
@@ -54,25 +55,7 @@ export class VerifierGuard {
         return { passed: false, reason: 'Target repo does not define a test script; verification failed closed.' };
       }
 
-      const sanitizedEnv: NodeJS.ProcessEnv = {};
-      const systemRoot = process.env.SystemRoot || process.env.WINDIR || 'C:\\Windows';
-      const defaultPath = process.platform === 'win32'
-        ? `${path.join(systemRoot, 'System32')};${path.join(systemRoot, 'System32', 'Wbem')};${path.dirname(process.execPath)}`
-        : `${path.dirname(process.execPath)}:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin`;
-
-      const allowedEnvironmentKeys = [
-        'Path', 'PATH', 'SystemRoot', 'WINDIR', 'ComSpec', 'PATHEXT',
-        'TEMP', 'TMP', 'TMPDIR', 'HOME', 'USERPROFILE',
-        'APPDATA', 'LOCALAPPDATA', 'CI'
-      ];
-      for (const key of allowedEnvironmentKeys) {
-        const value = process.env[key] ?? process.env[key.toUpperCase()] ?? process.env[key.toLowerCase()];
-        if (value !== undefined) {
-          sanitizedEnv[key] = value;
-        }
-      }
-      sanitizedEnv['PATH'] = sanitizedEnv['PATH'] || sanitizedEnv['Path'] || defaultPath;
-      delete sanitizedEnv['Path'];
+      const sanitizedEnv = getSafeEnv();
 
       this.log('Executing target test suite in sanitized environment...');
       try {

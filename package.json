@@ -23,5 +23,12 @@
     "jest": "^30.5.2",
     "ts-jest": "^29.4.15",
     "typescript": "^5.5.4"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.ts"
+    ]
   }
 }

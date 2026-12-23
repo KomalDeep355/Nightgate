@@ -3,6 +3,7 @@ import * as path from 'path';
 import * as ts from 'typescript';
 import { execFileSync } from 'child_process';
 import { writeJsonAtomically } from '../agents/checkpoint';
+import { DEFAULT_TARGET_REPO_PATH, getSafeEnv } from '../utils/safeEnv';
 
 interface QuarantineRecord {
   mutantId?: string;
@@ -48,7 +49,7 @@ export class WardenGuard {
   private readonly quarantinePath: string;
   private readonly targetRepo: string;
 
-  constructor(targetRepo: string = process.env.TARGET_REPO_PATH || '../target-repo') {
+  constructor(targetRepo: string = process.env.TARGET_REPO_PATH || DEFAULT_TARGET_REPO_PATH) {
     this.targetRepo = path.resolve(targetRepo);
     this.logPath = path.resolve('runs/night-shift.log');
     this.quarantinePath = path.resolve('runs/quarantine.json');
@@ -67,15 +68,7 @@ export class WardenGuard {
     try {
       const isWin = process.platform === 'win32';
       const gitPath = isWin ? 'git.exe' : 'git';
-      const systemRoot = process.env.SystemRoot || process.env.WINDIR || 'C:\\Windows';
-      const safePath = isWin
-        ? `${path.join(systemRoot, 'System32')};${path.join(systemRoot, 'System32', 'Wbem')};${path.dirname(process.execPath)}`
-        : `${path.dirname(process.execPath)}:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin`;
-      const env = {
-        PATH: safePath,
-        SystemRoot: systemRoot,
-        WINDIR: process.env.WINDIR || systemRoot
-      };
+      const env = getSafeEnv();
 
       execFileSync(gitPath, ['-C', this.targetRepo, 'rev-parse', '--verify', 'refs/heads/main'], {
         stdio: 'pipe',
