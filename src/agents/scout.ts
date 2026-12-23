@@ -76,7 +76,7 @@ const executeStryker: StrykerRunner = targetRepo => {
     SystemRoot: systemRoot,
     WINDIR: process.env.WINDIR || systemRoot
   };
-  execFileSync(process.execPath, [getNpmCliPath(), 'exec', 'stryker', 'run', '--reporters', 'json'], {
+  execFileSync(process.execPath, [getNpmCliPath(), 'exec', '--', 'stryker', 'run', '--reporters', 'json'], {
     cwd: targetRepo,
     stdio: 'inherit',
     windowsHide: true,
