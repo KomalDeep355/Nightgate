@@ -7,8 +7,30 @@ import { VerifierGuard } from './guards/verifier';
 import { ReporterAgent } from './agents/reporter';
 import { OmegaCoordinator } from './agents/omega-coordinator';
 import * as fs from 'fs';
+import { syncBuiltinESMExports } from 'module';
 import * as path from 'path';
 import { DEFAULT_TARGET_REPO_PATH, getSafeEnv } from './utils/safeEnv';
+
+function installWindowsDirectorySyncGuard(): void {
+  if (process.platform !== 'win32') return;
+
+  const originalOpen = fs.promises.open;
+  fs.promises.open = async (...args) => {
+    const handle = await originalOpen(...args);
+    const originalSync = handle.sync.bind(handle);
+    handle.sync = async () => {
+      try {
+        await originalSync();
+      } catch (error) {
+        const code = (error as NodeJS.ErrnoException).code;
+        if (code !== 'EPERM' && code !== 'EINVAL') throw error;
+        if (!(await handle.stat()).isDirectory()) throw error;
+      }
+    };
+    return handle;
+  };
+  syncBuiltinESMExports();
+}
 
 function git(targetRepo: string, args: string[], allowFailure: boolean = false): string {
   try {
@@ -18,7 +40,7 @@ function git(targetRepo: string, args: string[], allowFailure: boolean = false):
       stdio: ['ignore', 'pipe', allowFailure ? 'ignore' : 'pipe'],
       windowsHide: true,
       env: getSafeEnv(),
-      shell: process.platform === 'win32'
+      shell: false
     }).trim();
   } catch (error) {
     if (allowFailure) {
@@ -56,7 +78,7 @@ function branchIsMerged(targetRepo: string, branch: string): boolean {
       stdio: 'ignore',
       windowsHide: true,
       env: getSafeEnv(),
-      shell: process.platform === 'win32'
+      shell: false
     });
     return true;
   } catch (error) {
@@ -313,6 +335,7 @@ async function main(): Promise<void> {
   const warden = new WardenGuard(targetRepo);
   const verifier = new VerifierGuard(targetRepo);
   const omega = new OmegaCoordinator();
+  installWindowsDirectorySyncGuard();
   await omega.start();
 
   try {

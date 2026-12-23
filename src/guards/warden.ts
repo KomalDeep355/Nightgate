@@ -73,19 +73,19 @@ export class WardenGuard {
       execFileSync(gitPath, ['-C', this.targetRepo, 'rev-parse', '--verify', 'refs/heads/main'], {
         stdio: 'pipe',
         env,
-        shell: isWin ? true : false
+        shell: false
       });
 
       const trackedDiff = execFileSync(
         gitPath,
         ['-C', this.targetRepo, 'diff', '--name-status', '-z', '--find-renames', 'main', '--'],
-        { encoding: 'utf8', env, shell: isWin ? true : false }
+        { encoding: 'utf8', env, shell: false }
       );
       const changedPaths = this.parseNameStatus(trackedDiff);
       const untracked = execFileSync(
         gitPath,
         ['-C', this.targetRepo, 'ls-files', '--others', '--exclude-standard', '-z'],
-        { encoding: 'utf8', env, shell: isWin ? true : false }
+        { encoding: 'utf8', env, shell: false }
       ).split('\0').filter(Boolean).map(file => ({ status: '??', file }));
       const allChanges = [...changedPaths, ...untracked];
       changedFiles = [...new Set(allChanges.map(change => change.file))];

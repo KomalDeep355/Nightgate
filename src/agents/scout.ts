@@ -2,6 +2,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { createHash } from 'crypto';
 import { execFileSync } from 'child_process';
+import { getNpmCliPath } from '../utils/safeEnv';
 import { writeJsonAtomically } from './checkpoint';
 
 interface Mutant {
@@ -65,7 +66,6 @@ interface MutationReportMutant {
 type StrykerRunner = (targetRepo: string) => void;
 
 const executeStryker: StrykerRunner = targetRepo => {
-  const npmCliPath = process.platform === 'win32' ? 'npm.cmd' : 'npm';
   const systemRoot = process.env.SystemRoot || process.env.WINDIR || 'C:\\Windows';
   const safePath = process.platform === 'win32'
     ? `${path.join(systemRoot, 'System32')};${path.join(systemRoot, 'System32', 'Wbem')};${path.dirname(process.execPath)}`
@@ -76,12 +76,12 @@ const executeStryker: StrykerRunner = targetRepo => {
     SystemRoot: systemRoot,
     WINDIR: process.env.WINDIR || systemRoot
   };
-  execFileSync(npmCliPath, ['exec', 'stryker', 'run', '--reporters', 'json'], {
+  execFileSync(process.execPath, [getNpmCliPath(), 'exec', 'stryker', 'run', '--reporters', 'json'], {
     cwd: targetRepo,
     stdio: 'inherit',
     windowsHide: true,
     env,
-    shell: process.platform === 'win32'
+    shell: false
   });
 };
 

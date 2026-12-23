@@ -2,6 +2,11 @@ import * as path from 'path';
 
 export const DEFAULT_TARGET_REPO_PATH = 'D:\\Projects\\target-app';
 
+export function getNpmCliPath(): string {
+  return process.env.npm_execpath ||
+    path.join(path.dirname(process.execPath), 'node_modules', 'npm', 'bin', 'npm-cli.js');
+}
+
 export function getSafeEnv(): NodeJS.ProcessEnv {
   const systemRoot = process.env.SystemRoot || process.env.WINDIR || 'C:\\Windows';
   const fixedWindowsPath = [

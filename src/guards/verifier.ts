@@ -2,7 +2,7 @@ import * as fs from 'fs';
 import * as path from 'path';
 import * as https from 'https';
 import { execFileSync } from 'child_process';
-import { DEFAULT_TARGET_REPO_PATH, getSafeEnv } from '../utils/safeEnv';
+import { DEFAULT_TARGET_REPO_PATH, getNpmCliPath, getSafeEnv } from '../utils/safeEnv';
 
 interface SonarCondition {
   metricKey?: string;
@@ -59,14 +59,12 @@ export class VerifierGuard {
 
       this.log('Executing target test suite in sanitized environment...');
       try {
-        const isWin = process.platform === 'win32';
-        const npmCliPath = isWin ? 'npm.cmd' : 'npm';
-        execFileSync(npmCliPath, ['test'], {
+        execFileSync(process.execPath, [getNpmCliPath(), 'test'], {
           cwd: this.targetRepo,
           env: sanitizedEnv,
           stdio: 'pipe',
           timeout: 30 * 60 * 1000,
-          shell: isWin ? true : false
+          shell: false
         });
       } catch (testError) {
         const reason = `Test suite failed in stripped environment: ${testError}`;
