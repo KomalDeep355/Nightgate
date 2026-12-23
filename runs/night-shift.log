@@ -230,3 +230,22 @@
 [2026-12-23T11:15:27.141Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
 [2026-12-23T11:15:27.301Z] [VERIFIER] Executing target test suite in sanitized environment...
 [2026-12-23T11:16:55.462Z] [VERIFIER] Test suite passed and SonarQube Cloud reports OK with zero new bugs and vulnerabilities.
+[2026-12-23T11:34:31.682Z] [WARDEN] Inspecting mutant/test-branch against main with deterministic AST policies.
+[2026-12-23T11:34:31.703Z] [WARDEN] Warden inspection failed closed: Error: spawnSync git.exe ENOENT
+[2026-12-23T11:34:32.586Z] [WARDEN] Inspecting mutant/env-branch against main with deterministic AST policies.
+[2026-12-23T11:34:32.588Z] [WARDEN] Warden inspection failed closed: Error: spawnSync git.exe ENOENT
+[2026-12-23T11:34:35.008Z] [WARDEN] Inspecting mutant/single-commit against main with deterministic AST policies.
+[2026-12-23T11:34:35.010Z] [WARDEN] Warden inspection failed closed: Error: spawnSync git.exe ENOENT
+[2026-12-23T11:34:36.278Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:34:36.283Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:34:36.285Z] [VERIFIER] Test suite failed in stripped environment: Error: spawnSync npm.cmd EINVAL
+[2026-12-23T11:34:36.901Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:34:36.902Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:34:36.904Z] [VERIFIER] Test suite failed in stripped environment: Error: spawnSync npm.cmd EINVAL
+[2026-12-23T11:34:37.585Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:34:37.598Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:34:37.600Z] [VERIFIER] Test suite failed in stripped environment: Error: spawnSync npm.cmd EINVAL
+[2026-12-23T11:34:38.221Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:34:38.854Z] [VERIFIER] Running tests in a stripped environment and checking SonarQube Cloud
+[2026-12-23T11:34:38.856Z] [VERIFIER] Executing target test suite in sanitized environment...
+[2026-12-23T11:34:38.857Z] [VERIFIER] Test suite failed in stripped environment: Error: spawnSync npm.cmd EINVAL
